@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản đồ toàn khóa — Nhà Lãnh đạo Huấn luyện | XLEADER ACADEMY</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C22620;--gold:#D4AF37;--ink:#1A1A1A;--gray:#595959;--lgray:#F2F2F2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Aptos Display','Segoe UI',Arial,sans-serif;background:#fff;color:var(--ink);padding:0 0 40px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+h1,h2,h3,.os{font-family:'Oswald','Bahnschrift',sans-serif}
+.hero{background:linear-gradient(135deg,#A81E19,var(--red) 55%,#D93832);color:#fff;padding:38px 0 30px;margin-bottom:18px}
+.hero .brand{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-family:'Oswald','Bahnschrift';font-weight:600;margin-bottom:10px}
+.hero .htag{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 11px;margin-bottom:10px}
+.hero h1{font-size:33px;font-weight:700;text-transform:uppercase;line-height:1.2}
+.hero h1 span{color:var(--gold);font-size:14px;display:block;letter-spacing:.16em;margin-bottom:5px}
+.hero p{margin-top:12px;font-size:15px;color:rgba(255,255,255,.92);max-width:960px;line-height:1.55}
+.daytag{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.15);color:#fff;padding:4px 12px;margin-top:12px}
+.nav{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:8px}
+.nav a{font-family:'Oswald','Bahnschrift';font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);border:1px solid var(--red);padding:7px 12px;text-decoration:none}
+.nav a:hover{background:var(--red);color:#fff}
+.nav a.home{background:var(--ink);border-color:var(--ink);color:#fff}
+.sec{display:flex;gap:15px;align-items:flex-start;margin:44px 0 14px;padding-top:20px;border-top:3px solid var(--ink)}
+.sec .num{flex:none;width:50px;height:50px;background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sec .tx{flex:1;padding-top:1px}
+.sec .kicker{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:2px}
+.sec h2{font-size:25px;font-weight:700;text-transform:uppercase;color:var(--ink);line-height:1.14}
+.sec h2 span{color:var(--red)}
+.sec .lead{font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55;max-width:920px}
+.sub{font-family:'Oswald','Bahnschrift';font-size:15.5px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);border-left:5px solid var(--gold);background:var(--lgray);padding:8px 14px;margin:20px 0 11px}
+.rutlabel{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:30px 0 7px;padding-top:16px;border-top:3px solid var(--gold)}
+.rutlabel small{display:block;font-family:'Aptos Display','Segoe UI',Arial;font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--gray);margin-top:3px}
+.myrut{border:2px dashed var(--gold);background:#FFFDF3;padding:15px 17px;margin:0 0 8px;min-height:90px;font-size:13.5px;line-height:1.65;color:var(--ink);outline:none}
+.myrut:empty:before{content:attr(data-ph);color:#B58900;font-style:italic}
+.myrut:focus{border:2px solid var(--red);background:#fff}
+.savebar{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;gap:8px}
+.savebar button{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--red);padding:11px 15px;cursor:pointer;color:#fff;background:var(--red)}
+.savebar button.g{background:#fff;color:var(--ink);border-color:var(--ink)}
+.grid{display:grid;gap:13px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid #E2E2E2;border-top:4px solid var(--gold);padding:13px 15px;background:#fff}
+.card.red{border-top-color:var(--red)}
+.card h3{font-size:14.5px;font-weight:600;text-transform:uppercase;color:var(--red);line-height:1.3}
+.card p{font-size:12.4px;color:var(--gray);line-height:1.5;margin-top:5px}
+.card .src{display:block;font-family:'Oswald','Bahnschrift';font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#9A9A9A;margin-top:7px}
+.chain{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap}
+.chain .oc{flex:1;min-width:120px;border:1px solid #E2E2E2;border-bottom:4px solid var(--gold);padding:11px 10px;background:#fff}
+.chain .oc.r{border-bottom-color:var(--red)}
+.chain .oc .os{font-family:'Oswald','Bahnschrift';font-size:12.5px;font-weight:600;text-transform:uppercase;color:var(--red);text-align:center;display:block}
+.chain .oc p{font-size:11.3px;color:var(--gray);margin-top:4px;line-height:1.42;text-align:center}
+.chain .arr{display:flex;align-items:center;font-size:18px;color:var(--gold);font-weight:700}
+.tbl{width:100%;border-collapse:collapse;font-size:12.4px}
+.tbl th,.tbl td{border:1px solid #E2E2E2;padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45}
+.tbl th{background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:600;text-transform:uppercase;font-size:11px}
+.tbl td.a{color:#fff;font-weight:600;background:var(--ink);font-family:'Oswald','Bahnschrift';text-transform:uppercase;font-size:11.5px}
+.tbl td.hl{border:2px solid var(--red);background:#FCF3F2;color:var(--ink)}
+.tbl td.hl b{color:var(--red)}
+.scroll{overflow-x:auto}
+.quote{border-left:5px solid var(--gold);padding:10px 16px;margin:10px 0;font-size:13.5px;color:var(--ink);font-style:italic;line-height:1.6;background:#FBF6E4}
+.quote b{color:var(--red);font-style:normal;font-family:'Oswald','Bahnschrift';font-size:11.5px;text-transform:uppercase;display:block;margin-top:5px}
+.sowhat{background:var(--ink);color:#fff;border-left:6px solid var(--gold);padding:13px 18px;margin:12px 0}
+.sowhat .l{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:5px}
+.sowhat p{font-size:12.8px;color:rgba(255,255,255,.92);line-height:1.6}
+.note{border-left:5px solid var(--gold);background:#FBF6E4;padding:11px 15px;margin:10px 0;font-size:12.7px;color:var(--ink);line-height:1.6}
+.note b{color:var(--red)}
+.vd{display:block;margin:10px 0;padding:9px 14px 9px 13px;border-left:3px solid var(--gold);background:#FBF6E4;font-style:italic;font-size:12.4px;color:#4A4A4A;line-height:1.58}
+.vd .l{font-style:normal;font-family:'Oswald','Bahnschrift';font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red);display:inline-block;margin-right:7px}
+.lg{font-style:normal;font-family:'Oswald','Bahnschrift';font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--gold);padding:1px 6px;margin-right:4px;vertical-align:1px}
+
+/* ===== Dải xuyên suốt ===== */
+.spine4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sp{border:1px solid #E2E2E2;border-left:6px solid var(--gold);padding:14px 16px;background:#fff}
+.sp .t{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gray)}
+.sp h3{font-size:17px;font-weight:700;text-transform:uppercase;color:var(--red);margin:2px 0 10px}
+.sp .cap{font-size:12px;color:var(--gray);line-height:1.5;margin-top:9px}
+.fx{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}
+.fx .bx{flex:1;min-width:64px;text-align:center;border:1px solid #E2E2E2;padding:8px 4px;background:var(--lgray)}
+.fx .bx b{display:block;font-family:'Oswald','Bahnschrift';font-size:24px;color:var(--red);line-height:1}
+.fx .bx span{font-size:10.8px;color:var(--gray)}
+.fx .bx.p{background:var(--ink)}.fx .bx.p b{color:var(--gold)}.fx .bx.p span{color:#ddd}
+.fx .op{display:flex;align-items:center;font-family:'Oswald','Bahnschrift';font-size:20px;color:var(--gold);font-weight:700}
+.spec{display:flex;gap:2px;flex-wrap:wrap}
+.spec span{flex:1 1 auto;font-size:10px;line-height:1.25;padding:6px 4px;text-align:center;color:#fff;min-width:58px}
+.spec .pu{background:var(--red)}.spec .mi{background:#8C8C8C}.spec .pl{background:var(--ink);color:var(--gold)}
+.specax{display:flex;justify-content:space-between;font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+.specax .a1{color:var(--red)}.specax .a2{color:var(--gray)}.specax .a3{color:var(--ink)}
+.grow{display:flex;gap:5px}
+.grow div{flex:1;text-align:center;background:var(--red);color:#fff;padding:8px 3px;position:relative}
+.grow div:nth-child(2){background:#A81E19}.grow div:nth-child(3){background:var(--ink)}.grow div:nth-child(4){background:#3A3A3A}
+.grow b{display:block;font-family:'Oswald','Bahnschrift';font-size:22px;color:var(--gold);line-height:1}
+.grow i{font-style:normal;display:block;font-size:10.5px;margin-top:3px;line-height:1.3}
+.hats{display:flex;gap:5px}
+.hats div{flex:1;text-align:center;border:1px solid #E2E2E2;padding:8px 3px;background:var(--lgray)}
+.hats div.on{background:var(--red);border-color:var(--red)}
+.hats b{display:block;font-family:'Oswald','Bahnschrift';font-size:22px;color:var(--red);line-height:1}
+.hats div.on b{color:var(--gold)}
+.hats i{font-style:normal;display:block;font-size:10.5px;color:var(--gray);margin-top:3px;line-height:1.3}
+.hats div.on i{color:#fff}
+
+/* ===== Sơ đồ 4 buổi ===== */
+.bflow{display:flex;flex-direction:column;gap:0}
+.bk{display:grid;grid-template-columns:200px 1fr;border:1px solid #E2E2E2;border-top:5px solid var(--gold);background:#fff}
+.bk .hd{background:var(--ink);color:#fff;padding:16px 16px;display:flex;flex-direction:column;gap:6px}
+.bk .hd .no{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.bk .hd h3{font-size:19px;font-weight:700;text-transform:uppercase;line-height:1.2}
+.bk .hd .tag{align-self:flex-start;font-family:'Oswald','Bahnschrift';font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 9px}
+.bk .hd .q{font-size:11.5px;color:rgba(255,255,255,.8);line-height:1.45;font-style:italic}
+.bk .bd{padding:14px 16px;display:flex;flex-direction:column;gap:11px}
+.bk .items{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk .it{border:1px solid #E2E2E2;border-top:3px solid var(--red);padding:9px 10px;background:#FCFCFC}
+.bk .it .n{font-family:'Oswald','Bahnschrift';font-size:18px;font-weight:700;color:var(--red);line-height:1}
+.bk .it .os{display:block;font-size:12.5px;font-weight:600;text-transform:uppercase;color:var(--ink);margin:4px 0 3px;line-height:1.25}
+.bk .it p{font-size:11.4px;color:var(--gray);line-height:1.42}
+.bk .btn{align-self:flex-end;font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);padding:8px 14px;text-decoration:none}
+.bk .btn:hover{background:#A81E19}
+.link{display:flex;flex-direction:column;align-items:center;padding:8px 0}
+.link .ar{color:var(--gold);font-size:24px;line-height:1;font-weight:700}
+.link .lt{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;letter-spacing:.03em;color:var(--ink);background:#FBF6E4;border:1px solid var(--gold);padding:6px 14px;text-align:center;max-width:720px;line-height:1.35}
+.link .lt small{display:block;font-family:'Aptos Display','Segoe UI',Arial;font-weight:400;font-size:11.3px;color:var(--gray);letter-spacing:0;margin-top:2px}
+
+/* ===== Workflow ===== */
+.wf{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}
+.wf .st{flex:1;min-width:200px;border:1px solid #E2E2E2;border-top:5px solid var(--red);padding:12px 14px;background:#fff}
+.wf .st .k{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.wf .st h3{font-size:16px;font-weight:700;text-transform:uppercase;color:var(--ink);margin:2px 0 7px}
+.wf .st ol,.wf .st ul{padding-left:17px}
+.wf .st li{font-size:11.8px;color:var(--gray);line-height:1.45;margin-bottom:3px}
+.wf .st li b{color:var(--ink)}
+.wf .ar{display:flex;align-items:center;color:var(--gold);font-size:24px;font-weight:700}
+.ojt{display:flex;flex-direction:column;gap:0}
+.ojt .lv{display:flex;gap:12px;align-items:center;border:1px solid #E2E2E2;padding:10px 14px;background:#fff}
+.ojt .lv .big{flex:none;width:42px;height:42px;background:var(--ink);color:var(--gold);font-family:'Oswald','Bahnschrift';font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ojt .lv.top .big{background:var(--red);color:#fff}
+.ojt .lv .os{font-size:14px;font-weight:600;text-transform:uppercase;color:var(--ink)}
+.ojt .dn{text-align:center;color:var(--gold);font-size:20px;font-weight:700;line-height:1.3}
+.ojt .s3{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.ojt .s3 div{border:1px solid #E2E2E2;border-top:4px solid var(--gold);padding:9px 10px;background:#FFFDF3}
+.ojt .s3 .os{display:block;font-size:12.5px;font-weight:600;text-transform:uppercase;color:var(--red);line-height:1.3;margin-bottom:5px}
+.ojt .s3 ul{padding-left:15px}
+.ojt .s3 li{font-size:11.4px;color:var(--gray);line-height:1.42;margin-bottom:2px}
+.ojt .s3 .out{font-size:11.4px;color:var(--ink);font-weight:600;margin-top:5px}
+
+/* ===== Nguyên tắc ===== */
+.stop{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stop div{border:2px solid var(--red);padding:12px 13px;background:#FCF3F2}
+.stop .os{display:block;font-size:13.5px;font-weight:700;text-transform:uppercase;color:var(--red);line-height:1.25}
+.stop .to{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:2px 8px;margin:7px 0 5px}
+.stop p{font-size:11.8px;color:var(--gray);line-height:1.45}
+
+/* ===== Thư viện slide ===== */
+.galhd{font-family:'Oswald','Bahnschrift';font-size:14px;font-weight:600;text-transform:uppercase;color:#fff;background:var(--ink);padding:7px 13px;margin:20px 0 10px;border-left:5px solid var(--gold)}
+.galhd small{font-family:'Aptos Display','Segoe UI',Arial;font-weight:400;font-size:11.5px;text-transform:none;color:#ccc;margin-left:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.gal a{display:block;border:1px solid #E2E2E2;text-decoration:none;background:#fff}
+.gal a:hover{border-color:var(--red)}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;max-width:100%;height:110px;object-fit:cover;object-position:top;background:var(--lgray)}
+.gal figcaption{font-size:11px;color:var(--ink);line-height:1.35;padding:6px 7px;border-top:3px solid var(--gold)}
+.gal figcaption b{color:var(--red);font-family:'Oswald','Bahnschrift';font-weight:600}
+
+footer{margin-top:34px;border-top:1px solid #E2E2E2;padding-top:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-family:'Oswald','Bahnschrift';font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+footer .b{color:var(--red);font-weight:600}
+@media(max-width:820px){
+  .hero h1{font-size:24px}.sec h2{font-size:21px}
+  .spine4,.g2{grid-template-columns:1fr}.g3,.g4,.stop{grid-template-columns:1fr 1fr}
+  .bk{grid-template-columns:1fr}.bk .items{grid-template-columns:1fr 1fr}
+  .ojt .s3{grid-template-columns:1fr 1fr}
+  .wf .ar,.chain .arr{width:100%;justify-content:center;transform:rotate(90deg);height:22px}
+  .chain .oc{min-width:100%}
+}
+@media(max-width:520px){
+  .wrap{padding:0 16px}
+  .g3,.g4,.stop,.bk .items,.ojt .s3{grid-template-columns:1fr}
+  .grow i,.hats i{font-size:9.5px}
+  .gal{grid-template-columns:1fr 1fr}
+  .fx{flex-wrap:nowrap;gap:3px}.fx .bx{min-width:0;padding:7px 2px}.fx .bx b{font-size:20px}.fx .bx span{font-size:9.8px}.fx .op{font-size:15px}
+  .scroll .tbl{min-width:560px}
+  .savebar button{padding:9px 10px;font-size:11px}
+}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.nav,.savebar{display:none}.myrut{border:1px solid #ccc;background:#fff}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand">XLEADER ACADEMY · LDP.HLKC</div>
+  <span class="htag">Bản đồ toàn khóa</span>
+  <h1><span>Tư duy Quản trị gốc · GV cô Thủy</span>Nhà Lãnh đạo Huấn luyện</h1>
+  <p>Chẩn đoán đúng <b>Muốn làm / Biết làm</b> (P = M × A × O), rồi chọn đúng nấc hội thoại trên phổ <b>Push ↔ Pull</b>, đội đúng chiếc mũ (Manager · Trainer · OJT Trainer · Coach), lặp lại mỗi ngày cho đến khi thành <b>văn hóa Coaching</b>.</p>
+  <span class="daytag">2 Ngày · 4 Buổi · Vì sao → Nói thế nào → Khi nào &amp; hỏi vào đâu → Thực chiến &amp; OJT</span>
+</div></div>
+
+<div class="wrap">
+  <div class="nav"><a class="home" href="#">Bản đồ tổng</a><a href="buoi-1.html">Buổi 1</a><a href="buoi-2.html">Buổi 2</a><a href="buoi-3.html">Buổi 3</a><a href="buoi-4.html">Buổi 4</a><a href="#thu-vien">Thư viện slide</a></div>
+
+  <!-- ===== 1. DẢI XUYÊN SUỐT ===== -->
+  <div class="sec"><div class="num">1</div><div class="tx"><span class="kicker">Dải xuyên suốt</span><h2>Bốn khung đi suốt <span>cả 4 buổi</span></h2><div class="lead">Buổi nào cũng quay về bốn khung này: chẩn đoán bằng P = M × A × O, chọn cách nói trên phổ Push ↔ Pull, dẫn hội thoại bằng GROW, và nhớ rằng coaching chỉ là một trong các chiếc mũ.</div></div></div>
+  <div class="spine4">
+    <div class="sp">
+      <div class="t">Chẩn đoán · Buổi 1</div><h3>P = M × A × O</h3>
+      <div class="fx">
+        <div class="bx p"><b>P</b><span>Hiệu suất</span></div><div class="op">=</div>
+        <div class="bx"><b>M</b><span>Động lực<br>(Muốn làm)</span></div><div class="op">×</div>
+        <div class="bx"><b>A</b><span>Năng lực<br>(Biết làm)</span></div><div class="op">×</div>
+        <div class="bx"><b>O</b><span>Tổ chức<br>(hệ thống)</span></div>
+      </div>
+      <div class="cap"><b>Dấu nhân</b>: một thừa số = 0 thì kết quả = 0. <b>Training nâng A, Coaching giải phóng M</b> — sống song song. Phần O thì trả về hệ thống. <i>(Một ảnh ghi O = "Cơ hội", slide gốc chưa xác nhận.)</i></div>
+    </div>
+    <div class="sp">
+      <div class="t">Chọn cách nói · Buổi 1 → 2</div><h3>Phổ Push ↔ Pull · 13 nấc</h3>
+      <div class="spec">
+        <span class="pu">Chỉ thị</span><span class="pu">Chỉ bảo</span><span class="pu">Hướng dẫn</span><span class="pu">Cho lời khuyên</span>
+        <span class="mi">Định hướng</span><span class="mi">Phản hồi</span><span class="mi">Gợi ý</span>
+        <span class="pl">Hỏi nâng nhận thức</span><span class="pl">Tóm lược</span><span class="pl">Diễn đạt lại</span><span class="pl">Phản chiếu</span><span class="pl">Lắng nghe để hiểu</span><span class="pl">Đi theo mối quan tâm</span>
+      </div>
+      <div class="specax"><span class="a1">← Push · gấp, khủng hoảng</span><span class="a2">ở giữa</span><span class="a3">Pull · phát triển dài hạn →</span></div>
+      <div class="cap">Không để chấm đúng/sai mà để <b>biết mình đang nói ở nấc nào</b>, xét theo chức năng câu nói chứ không theo hình thức. "13 nấc không cấm nấc nào."</div>
+    </div>
+    <div class="sp">
+      <div class="t">Dẫn hội thoại · Buổi 2 → 4</div><h3>GROW</h3>
+      <div class="grow">
+        <div><b>G</b><i>Goal<br>"Bạn muốn đạt gì?"</i></div>
+        <div><b>R</b><i>Reality<br>"Đang ở đâu?"</i></div>
+        <div><b>O</b><i>Options<br>"Có những cách nào?"</i></div>
+        <div><b>W</b><i>Way forward<br>"Sẽ làm gì, khi nào?"</i></div>
+      </div>
+      <div class="cap">Coach dẫn dắt theo bốn bước; <b>coachee đưa ra nội dung và giải pháp</b>. GROW là vòng lặp, G và R có thể quay lại nhiều lần. Buổi 3 đào sâu R thành 3 tầng: Sự việc → Mẫu lặp → Lối tư duy.</div>
+    </div>
+    <div class="sp">
+      <div class="t">Vai trò · Buổi 1 → 4</div><h3>5 chiếc mũ P · O · L · C · E</h3>
+      <div class="hats">
+        <div><b>P</b><i>Chiến lược</i></div>
+        <div><b>O</b><i>Tổ chức</i></div>
+        <div class="on"><b>L</b><i>Dẫn dắt</i></div>
+        <div><b>C</b><i>Kiểm soát</i></div>
+        <div><b>E</b><i>Chuyên môn</i></div>
+      </div>
+      <div class="cap"><span class="lg">Lời giảng</span>Bị cuốn vào sự cố hằng ngày → bỏ trống mũ L → tổ chức "khập khiễng". Trong mũ L, buổi 4 tách tiếp thành các mũ hội thoại: <b>Manager · Trainer · OJT Trainer · Coach</b> (+ Mentor).</div>
+    </div>
+  </div>
+
+  <!-- ===== 2. SƠ ĐỒ 4 BUỔI ===== -->
+  <div class="sec"><div class="num">2</div><div class="tx"><span class="kicker">Sơ đồ 4 buổi</span><h2>Từ <span>vì sao</span> đến <span>làm được</span></h2><div class="lead">Mỗi buổi trả lời một câu hỏi, câu trả lời của buổi trước mở ra câu hỏi của buổi sau. Bấm "Xem chi tiết" để vào từng buổi.</div></div></div>
+  <div class="bflow">
+    <div class="bk">
+      <div class="hd"><span class="no">Buổi 1 · Sáng ngày 1</span><h3>Vì sao &amp; Chẩn đoán</h3><span class="tag">Lực đẩy</span><span class="q">Vì sao lãnh đạo phải huấn luyện, và người này thiếu "muốn làm" hay "biết làm"?</span></div>
+      <div class="bd">
+        <div class="items">
+          <div class="it"><div class="n">①</div><span class="os">Bối cảnh TUNA + siêu nguồn lực</span><p>Biến động · Bất định · Mới lạ · Mơ hồ. Con người vừa là nguồn lực vừa điều phối nguồn lực khác; 5 rào cản.</p></div>
+          <div class="it"><div class="n">②</div><span class="os">5 chiếc mũ, Oxygen</span><p>P·O·L·C·E, dồn sức cho mũ L. Google Oxygen: coach giỏi là hành vi số 1.</p></div>
+          <div class="it"><div class="n">③</div><span class="os">P = M×A×O, 4 chân dung, Brock</span><p>Ann · Peter · Andrew · John. Brock Kelly: năng lực không đổi, động lực được khai mở.</p></div>
+          <div class="it"><div class="n">④</div><span class="os">S1–S4, Push ↔ Pull</span><p>Chỉ đạo · Huấn luyện · Hỗ trợ · Ủy quyền. Từ telling sang asking.</p></div>
+        </div>
+        <a class="btn" href="buoi-1.html">Xem chi tiết Buổi 1 &rarr;</a>
+      </div>
+    </div>
+    <div class="link"><span class="ar">▼</span><span class="lt">Phần chìm phải HỎI mới thấy<small>Động lực không đo trực tiếp được → mũ L sống bằng hội thoại hằng ngày; phổ Push ↔ Pull mở thành 13 nấc.</small></span></div>
+
+    <div class="bk">
+      <div class="hd"><span class="no">Buổi 2 · Chiều ngày 1</span><h3>Nói thế nào</h3><span class="tag">Kỹ năng</span><span class="q">Đứng ở nấc nào, ô nào để người kia tự thấy, tự chọn, tự làm?</span></div>
+      <div class="bd">
+        <div class="items">
+          <div class="it"><div class="n">①</div><span class="os">13 nấc</span><p>Nhận diện mình đang Push hay Pull; case CEO Hà – Tuấn, clip chị Loan.</p></div>
+          <div class="it"><div class="n">②</div><span class="os">Hỏi × Giải pháp, điểm B</span><p>Coaching = Hỏi + Giải pháp. "Nếu mình đặt B cho họ thì đấy là giao việc."</p></div>
+          <div class="it"><div class="n">③</div><span class="os">GROW qua Cáo &amp; Cú</span><p>Cú không đưa đáp án, chỉ hỏi đến khi Cáo tự thấy điểm critical.</p></div>
+          <div class="it"><div class="n">④</div><span class="os">At the moment / kế hoạch → phiếu 5 mục</span><p>Pantry, ăn trưa: 1 ý tưởng/1 hành động là đủ. Theo kế hoạch: lịch 1-1, IDP, phiếu 5 mục.</p></div>
+        </div>
+        <a class="btn" href="buoi-2.html">Xem chi tiết Buổi 2 &rarr;</a>
+      </div>
+    </div>
+    <div class="link"><span class="ar">▼</span><span class="lt">Biết hỏi rồi, nhưng KHI NÀO và hỏi VÀO ĐÂU?<small>Mũ khác vẫn đi tới P · "What else" phải gắn nội dung · R không chỉ là sự việc · phiếu 5 mục → coaching map.</small></span></div>
+
+    <div class="bk">
+      <div class="hd"><span class="no">Buổi 3 · Sáng ngày 2</span><h3>Khi nào &amp; Hỏi vào đâu</h3><span class="tag">Độ sâu</span><span class="q">Cả bảy cổng đã mở chưa? Điều gì đang kéo kết quả xa tiềm năng?</span></div>
+      <div class="bd">
+        <div class="items">
+          <div class="it"><div class="n">①</div><span class="os">Cổng vào 7 câu</span><p>Về mình · về việc · về người. Một cổng đóng thì không coach → đổi mũ.</p></div>
+          <div class="it"><div class="n">②</div><span class="os">Hỏi đúng chỗ</span><p>Tình huống 1 (chị Thu): What else, câu soi gương, coach nhận phần mình.</p></div>
+          <div class="it"><div class="n">③</div><span class="os">Gỡ cản trở</span><p>Niềm tin coach · Kết quả = Tiềm năng − Cản trở · Event → Đe doạ → Perf · SCARF.</p></div>
+          <div class="it"><div class="n">④</div><span class="os">Facts → Pattern → Lối tư duy</span><p>Đổi lối tư duy chứ không sửa hành vi; soạn coaching map trước khi vào.</p></div>
+        </div>
+        <a class="btn" href="buoi-3.html">Xem chi tiết Buổi 3 &rarr;</a>
+      </div>
+    </div>
+    <div class="link"><span class="ar">▼</span><span class="lt">Coach được rồi; người CHƯA LÀM ĐƯỢC thì sao?<small>Coach không thêm năng lực (đó là việc của Trainer) → cần thêm mũ OJT Trainer bên cạnh việc thật.</small></span></div>
+
+    <div class="bk">
+      <div class="hd"><span class="no">Buổi 4 · Chiều ngày 2</span><h3>Thực chiến &amp; OJT</h3><span class="tag">Hành động</span><span class="q">Người học đã dạy lại được chưa?</span></div>
+      <div class="bd">
+        <div class="items">
+          <div class="it"><div class="n">①</div><span class="os">5 khía cạnh coaching</span><p>Bản chất → Phân biệt → Vai trò → Công cụ → Tiến trình (sổ tay).</p></div>
+          <div class="it"><div class="n">②</div><span class="os">Đóng vai 5 case + luồng tư duy</span><p>Cô chữa bằng A–M–Belief, P = M×A×O; luồng: O hay I, M nông hay sâu.</p></div>
+          <div class="it"><div class="n">③</div><span class="os">Mũ OJT</span><p>3 mũ (Trainer · Coach · OJT Trainer), video Fred, "nhỏ nhưng có võ".</p></div>
+          <div class="it"><div class="n">④</div><span class="os">OJT Trainer 1→2→3 + Bảy bước</span><p>Bóc tách thao tác, làm mẫu "mồm nói tay làm", teach-back trước khi kết thúc.</p></div>
+        </div>
+        <a class="btn" href="buoi-4.html">Xem chi tiết Buổi 4 &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 3. WORKFLOW ===== -->
+  <div class="sec"><div class="num">3</div><div class="tx"><span class="kicker">Học xong làm được</span><h2>Hai quy trình <span>mang về dùng ngay</span></h2><div class="lead">Quy trình A dùng khi người kia <b>làm được mà chưa làm</b> (mũ Coach). Quy trình B dùng khi người kia <b>chưa làm được</b> (mũ OJT Trainer).</div></div></div>
+
+  <div class="sub">A · Một cuộc coaching: Cổng vào → Phiếu 5 mục → Coaching map</div>
+  <div class="wf">
+    <div class="st"><span class="k">Bước 1 · Buổi 3</span><h3>Cổng vào 7 câu</h3>
+      <ol>
+        <li><b>Về mình:</b> đủ bình tĩnh, không mang chương trình riêng?</li>
+        <li><b>Về việc:</b> còn thời gian, không rủi ro an toàn, pháp lý?</li>
+        <li>Không vi phạm nguyên tắc, kỷ luật?</li>
+        <li>Kết quả, cách làm còn để mở cho họ chọn?</li>
+        <li><b>Về người:</b> họ đủ an toàn để nghĩ?</li>
+        <li>Họ muốn nói chuyện này, và tin mình?</li>
+        <li>Việc thuộc công việc, nghề nghiệp?</li>
+      </ol>
+      <p style="font-size:11.5px;color:var(--red);margin-top:5px;font-weight:600">Một câu "Không" → hoãn hoặc đổi mũ.</p>
+    </div>
+    <div class="ar">&rarr;</div>
+    <div class="st"><span class="k">Bước 2 · Buổi 2</span><h3>Phiếu 5 mục</h3>
+      <table class="tbl" style="font-size:11.5px">
+        <tr><th>Mục</th><th>Ứng với</th></tr>
+        <tr><td>1 Chủ điểm</td><td>chủ đề</td></tr>
+        <tr><td>2 Quan sát (fact)</td><td>R</td></tr>
+        <tr><td>3 Mục tiêu "tự nhận ra"</td><td>G</td></tr>
+        <tr><td>4 Gợi ý khả thi</td><td>O (dự phòng)</td></tr>
+        <tr><td>5 Quan điểm coachee</td><td>niềm tin, phòng thủ</td></tr>
+      </table>
+      <p style="font-size:11.3px;color:var(--gray);margin-top:6px;line-height:1.45">Mục 2 và 4 là góc nhìn của coach; mục 5 chỉ là lời/niềm tin của coachee.</p>
+    </div>
+    <div class="ar">&rarr;</div>
+    <div class="st"><span class="k">Bước 3 · Buổi 3–4</span><h3>Coaching map</h3>
+      <ul>
+        <li>Mỗi lượt ghi: <b>câu định hỏi → dự đoán câu đáp → nấc hội thoại → GROW · tầng</b>.</li>
+        <li>Câu đầu đặt coachee làm trung tâm: "Bạn muốn giải quyết vấn đề nào?"</li>
+        <li>Chuyện công việc: Tiềm năng − Cản trở → O (trả hệ thống) / I (coach quay về I) → M nông / M sâu.</li>
+        <li>Chọn hướng: Training · at the moment · coaching plan nhiều vòng · tạm đội mũ Manager.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sub">B · Quy trình OJT Trainer: 1 → 2 → 3 (ghi chép tay của chị)</div>
+  <div class="ojt">
+    <div class="lv"><div class="big">1</div><div class="os">Hướng dẫn / Trình bày bằng lời nói</div></div>
+    <div class="dn">▼</div>
+    <div class="lv"><div class="big">2</div><div class="os">Hướng dẫn có hành động: làm mẫu một lần</div></div>
+    <div class="dn">▼</div>
+    <div class="lv top"><div class="big">3</div><div class="os">OJT Trainer thật sự</div></div>
+    <div class="s3">
+      <div><span class="os">3.1 Có sự chuẩn bị</span><ul><li>Tìm hiểu người giỏi đang làm như thế nào → đóng gói cho mình</li><li>Tìm hiểu người mới "có gì"</li><li>Sắp đặt các công cụ ngay tại điểm chỉ dẫn</li><li>Tạo không khí thoải mái</li></ul></div>
+      <div><span class="os">3.2 Vừa nói + vừa làm + giải thích từng bước</span><ul><li>Làm mẫu</li><li>Có quy trình rõ ràng, dễ thấy, dễ hiểu → dễ "hấp thu"</li><li>Giải đáp bản chất "vì sao" song song cùng hành động</li></ul></div>
+      <div><span class="os">3.3 Người mới thử làm</span><ul><li>Tự làm</li><li>Nói được tại sao cần làm như vậy</li></ul><div class="out">➜ Nhân sự thao tác được và nắm được bản chất ngay từ đầu</div></div>
+      <div><span class="os">3.4 Ghi nhận + làm việc thật + theo dõi quá trình làm việc</span><ul><li>Khích lệ tinh thần người mới</li><li>Theo dõi người mới tiến độ</li><li>Kiểm tra lại: từ dày chuyển sang thưa dần</li><li>Bổ sung – tối ưu cách làm tốt hơn</li></ul></div>
+    </div>
+  </div>
+  <div class="note"><b>Khớp Bảy bước (buổi 4):</b> người kèm làm bậc 1–3 (làm mẫu toàn bộ → cùng xem lại điểm quan trọng → làm mẫu lại, theo trình tự tôi nói → tôi làm → tôi vừa nói vừa làm); <span class="lg">Lời giảng</span>bậc 4–7 là <b>teach-back</b>: người học dạy lại cho người kèm. "Teach-back phải xuất hiện trước khi kết thúc." (Cô không đọc riêng từng bậc 4–7.)</div>
+
+  <!-- ===== 4. CHỌN MŨ ===== -->
+  <div class="sec"><div class="num">4</div><div class="tx"><span class="kicker">Bảng chọn mũ</span><h2>Người này đang ở đâu → <span>đội mũ nào?</span></h2><div class="lead">Coaching chỉ là một mũ. Trước khi mở lời, chẩn đoán người kia và tình huống, rồi chọn mũ. "Đã đội mũ OJT thì phải thật sự là OJT."</div></div></div>
+  <div class="scroll">
+    <table class="tbl">
+      <tr><th>Người kia / tình huống</th><th>Đội mũ</th><th>Tác động vào</th><th>Làm thế nào</th><th>Nguồn</th></tr>
+      <tr><td class="a">Chưa biết</td><td class="hl"><b>Trainer</b></td><td>Kiến thức</td><td>Dạy ở lớp, nâng A (năng lực).</td><td>Sổ tay "Ba chiếc mũ" (so-do-39)</td></tr>
+      <tr><td class="a">Chưa làm được</td><td class="hl"><b>OJT Trainer</b></td><td>Kỹ năng thao tác</td><td>Bên cạnh việc thật: bóc tách thao tác, làm mẫu "mồm nói tay làm", teach-back.</td><td>so-do-39 · one-page OJT · buổi 4</td></tr>
+      <tr><td class="a">Làm được mà chưa làm</td><td class="hl"><b>Coach</b></td><td>Nhận thức, động lực</td><td>Qua Cổng vào → GROW → gỡ cản trở bên trong, đổi lối tư duy.</td><td>so-do-39 · buổi 2–3</td></tr>
+      <tr><td class="a">Gấp · chỉ 1 cách đúng · vi phạm</td><td class="hl"><b>Manager</b></td><td>Kết quả, kỷ luật</td><td>Chỉ thị, nói thẳng, quy trình kỷ luật; "48 giờ sau hỏi gốc".</td><td>Coachable moment (so-do-47) · Cổng vào câu 2–4</td></tr>
+    </table>
+  </div>
+  <div class="note"><b>Thêm Mentor:</b> kể trải nghiệm của mình ("ngày trước chị làm thế này") để hướng tới tương lai của người kia; thường là người cấp cao hơn, phòng khác. <span class="lg">Lời giảng</span>"Mình đừng có cố ép coach, mình có nhiều con đường để đi."</div>
+
+  <!-- ===== 5. NGUYÊN TẮC ===== -->
+  <div class="sec"><div class="num">5</div><div class="tx"><span class="kicker">Nguyên tắc vận dụng</span><h2>Khi nào <span>KHÔNG</span> coach</h2><div class="lead">Coach đúng lúc quan trọng ngang coach giỏi. Bốn trường hợp dừng lại và đổi đường.</div></div></div>
+  <div class="stop">
+    <div><span class="os">Một cổng đóng</span><span class="to">→ Hoãn / đổi mũ</span><p>Mình đang nóng, họ chưa an toàn, chưa tin mình… thì hẹn lại, "không coach cũng không sao". G quá lớn thì giao về nghĩ.</p></div>
+    <div><span class="os">Việc chỉ 1 cách đúng</span><span class="to">→ Chỉ dẫn</span><p>Một cách đúng, cần ngay, mang tính kỹ thuật → Manager chỉ dẫn. Hỏi trước: "ở đây có nhiều cách đúng không?" Không vững chuyên môn thì chỉ thị.</p></div>
+    <div><span class="os">Vấn đề thuộc O</span><span class="to">→ Trả về hệ thống</span><p>"Vấn đề của hệ thống là chữ O thì nó phải trả về hệ thống." Coach chỉ phần coachee tự lo được (I).</p></div>
+    <div><span class="os">Chuyện cá nhân</span><span class="to">→ Chỉ nghe</span><p>Tình cảm, sức khỏe, gia đình: chỉ lắng nghe, "đừng có vào gì thêm nữa". Niềm tin sâu (M sâu) thì đừng mong một buổi xong.</p></div>
+  </div>
+  <div class="note"><b>Và:</b> chỉ thiếu Ability (năng lực) → chọn đào tạo, không coach. Coaching không thay training — cùng một người, lúc này coaching, lúc kia training.</div>
+  <div class="quote">"Một cổng đóng là chúng ta không coaching."<b>— Cô Thủy · Buổi 3</b></div>
+
+  <!-- ===== 6. THƯ VIỆN SLIDE ===== -->
+  <div class="sec" id="thu-vien"><div class="num">6</div><div class="tx"><span class="kicker">Thư viện slide</span><h2>Slide &amp; sơ đồ <span>đã vẽ lại</span></h2><div class="lead">Bấm vào ảnh để mở bản lớn. Xếp theo buổi; slide 14–19 dùng chung cho cuối buổi 1 và đầu buổi 2.</div></div></div>
+  <div class="galhd">Tổng hợp<small>infographic toàn khóa · 2 ảnh</small></div>
+  <div class="gal">
+    <a href="slides/infographic-tong-hop.png" target="_blank"><figure><img loading="lazy" src="slides/infographic-tong-hop.png" alt="Infographic tổng hợp"><figcaption>Infographic tổng hợp</figcaption></figure></a>
+    <a href="slides/infographic-tu-duy-den-van-hoa-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/infographic-tu-duy-den-van-hoa-coaching.png" alt="Từ tư duy đến văn hóa coaching"><figcaption>Từ tư duy đến văn hóa coaching</figcaption></figure></a>
+  </div>
+  <div class="galhd">Buổi 1<small>Vì sao &amp; Chẩn đoán · 20 ảnh</small></div>
+  <div class="gal">
+    <a href="slides/so-do-phan-tang-lanh-dao.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-phan-tang-lanh-dao.png" alt="Phân tầng công việc lãnh đạo"><figcaption>Phân tầng công việc lãnh đạo</figcaption></figure></a>
+    <a href="slides/so-do-2-cac-chiec-mu.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-2-cac-chiec-mu.png" alt="Các chiếc mũ P·O·L·C·E"><figcaption><b>2</b> · Các chiếc mũ P·O·L·C·E</figcaption></figure></a>
+    <a href="slides/so-do-3-tuna.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-3-tuna.png" alt="Thế giới TUNA"><figcaption><b>3</b> · Thế giới TUNA</figcaption></figure></a>
+    <a href="slides/so-do-4-yeu-to-con-nguoi.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-4-yeu-to-con-nguoi.png" alt="Yếu tố con người"><figcaption><b>4</b> · Yếu tố con người</figcaption></figure></a>
+    <a href="slides/so-do-5-buc-tranh-voi-nuoc.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-5-buc-tranh-voi-nuoc.png" alt="Bức tranh vòi nước"><figcaption><b>5</b> · Bức tranh vòi nước</figcaption></figure></a>
+    <a href="slides/so-do-6-google-oxygen.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-6-google-oxygen.png" alt="Google Oxygen"><figcaption><b>6</b> · Google Oxygen</figcaption></figure></a>
+    <a href="slides/so-do-7-coaching-culture.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-7-coaching-culture.png" alt="Coaching culture"><figcaption><b>7</b> · Coaching culture</figcaption></figure></a>
+    <a href="slides/so-do-8-ma-tran-dong-luc-nang-luc.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-8-ma-tran-dong-luc-nang-luc.png" alt="Ma trận Động lực × Năng lực"><figcaption><b>8</b> · Ma trận Động lực × Năng lực</figcaption></figure></a>
+    <a href="slides/so-do-9-bon-chan-dung-nhan-tai.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-9-bon-chan-dung-nhan-tai.png" alt="Bốn chân dung nhân tài"><figcaption><b>9</b> · Bốn chân dung nhân tài</figcaption></figure></a>
+    <a href="slides/so-do-10-bon-kieu-nhan-su.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-10-bon-kieu-nhan-su.png" alt="Bốn kiểu nhân sự"><figcaption><b>10</b> · Bốn kiểu nhân sự</figcaption></figure></a>
+    <a href="slides/so-do-11-dieu-gi-khien-brock.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-11-dieu-gi-khien-brock.png" alt="Điều gì khiến Brock…"><figcaption><b>11</b> · Điều gì khiến Brock…</figcaption></figure></a>
+    <a href="slides/so-do-12-situational-leadership.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-12-situational-leadership.png" alt="Lãnh đạo tình huống S1–S4"><figcaption><b>12</b> · Lãnh đạo tình huống S1–S4</figcaption></figure></a>
+    <a href="slides/so-do-13-coaching-culture-van-hoa-huan-luyen.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-13-coaching-culture-van-hoa-huan-luyen.png" alt="Văn hóa huấn luyện"><figcaption><b>13</b> · Văn hóa huấn luyện</figcaption></figure></a>
+    <a href="slides/so-do-14-tu-telling-toi-asking.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-14-tu-telling-toi-asking.png" alt="Từ Telling tới Asking"><figcaption><b>14</b> · Từ Telling tới Asking</figcaption></figure></a>
+    <a href="slides/so-do-15-push-sang-pull.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-15-push-sang-pull.png" alt="Push sang Pull"><figcaption><b>15</b> · Push sang Pull</figcaption></figure></a>
+    <a href="slides/so-do-16-telling-mentoring-asking.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-16-telling-mentoring-asking.png" alt="Telling · Mentoring · Asking"><figcaption><b>16</b> · Telling · Mentoring · Asking</figcaption></figure></a>
+    <a href="slides/so-do-17-push-pull-managing-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-17-push-pull-managing-coaching.png" alt="Push/Pull · Managing/Coaching"><figcaption><b>17</b> · Push/Pull · Managing/Coaching</figcaption></figure></a>
+    <a href="slides/so-do-18-phan-biet-tinh-huong-hoi-thoai.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-18-phan-biet-tinh-huong-hoi-thoai.png" alt="Phân biệt tình huống hội thoại"><figcaption><b>18</b> · Phân biệt tình huống hội thoại</figcaption></figure></a>
+    <a href="slides/so-do-18b-phan-biet-tinh-huong-dap-an.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-18b-phan-biet-tinh-huong-dap-an.png" alt="Phân biệt tình huống — đáp án"><figcaption><b>18b</b> · Phân biệt tình huống — đáp án</figcaption></figure></a>
+    <a href="slides/so-do-19-nhom3-performance-coach.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-19-nhom3-performance-coach.png" alt="Nhóm 3 · Performance coach"><figcaption><b>19</b> · Nhóm 3 · Performance coach</figcaption></figure></a>
+  </div>
+  <div class="galhd">Buổi 2<small>Nói thế nào · 8 ảnh</small></div>
+  <div class="gal">
+    <a href="slides/so-do-20-22-flipchart-gop.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-20-22-flipchart-gop.png" alt="Flipchart 20–22 (gộp)"><figcaption><b>20–22</b> · Flipchart (gộp)</figcaption></figure></a>
+    <a href="slides/so-do-23-hoi-thoai-coaching-8-buoc.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-23-hoi-thoai-coaching-8-buoc.png" alt="Hội thoại coaching 8 bước"><figcaption><b>23</b> · Hội thoại coaching 8 bước</figcaption></figure></a>
+    <a href="slides/so-do-24-flipchart-brock.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-24-flipchart-brock.png" alt="Flipchart Brock"><figcaption><b>24</b> · Flipchart Brock</figcaption></figure></a>
+    <a href="slides/so-do-25-hoi-thoai-coaching-nutibambies.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-25-hoi-thoai-coaching-nutibambies.png" alt="Hội thoại coaching NutiBambies"><figcaption><b>25</b> · Hội thoại coaching NutiBambies</figcaption></figure></a>
+    <a href="slides/so-do-26-hoi-thoai-coaching-quan-he-sep.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-26-hoi-thoai-coaching-quan-he-sep.png" alt="Coaching quan hệ với sếp"><figcaption><b>26</b> · Coaching quan hệ với sếp</figcaption></figure></a>
+    <a href="slides/so-do-27-thiet-lap-tinh-huong-huan-luyen.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-27-thiet-lap-tinh-huong-huan-luyen.png" alt="Thiết lập tình huống (phiếu 5 mục)"><figcaption><b>27</b> · Thiết lập tình huống (phiếu 5 mục)</figcaption></figure></a>
+    <a href="slides/so-do-28-mo-hinh-grow.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-28-mo-hinh-grow.png" alt="Mô hình GROW"><figcaption><b>28</b> · Mô hình GROW</figcaption></figure></a>
+    <a href="slides/bai-tap-tien-trinh-hoi-content-mkt.png" target="_blank"><figure><img loading="lazy" src="slides/bai-tap-tien-trinh-hoi-content-mkt.png" alt="Bài tập của chị: tiến trình hỏi Content MKT"><figcaption>Bài tập của chị: tiến trình hỏi Content MKT</figcaption></figure></a>
+  </div>
+  <div class="galhd">Buổi 3<small>Khi nào &amp; Hỏi vào đâu · 10 ảnh</small></div>
+  <div class="gal">
+    <a href="slides/so-do-29-flipchart-facts-nl-motivation-belief.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-29-flipchart-facts-nl-motivation-belief.png" alt="Facts · Năng lực · Motivation · Belief"><figcaption><b>29</b> · Facts · Năng lực · Motivation · Belief</figcaption></figure></a>
+    <a href="slides/so-do-30-cong-vao-7-cau-hoi.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-30-cong-vao-7-cau-hoi.png" alt="Cổng vào 7 câu hỏi"><figcaption><b>30</b> · Cổng vào 7 câu hỏi</figcaption></figure></a>
+    <a href="slides/so-do-31-tinh-huong-1-truong-phong-kd.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-31-tinh-huong-1-truong-phong-kd.png" alt="Tình huống 1: trưởng phòng KD"><figcaption><b>31</b> · Tình huống 1: trưởng phòng KD</figcaption></figure></a>
+    <a href="slides/so-do-32-tinh-huong-1-phan-tich.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-32-tinh-huong-1-phan-tich.png" alt="Tình huống 1: phân tích"><figcaption><b>32</b> · Tình huống 1: phân tích</figcaption></figure></a>
+    <a href="slides/so-do-33-tinh-huong-1-grow.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-33-tinh-huong-1-grow.png" alt="Tình huống 1: GROW"><figcaption><b>33</b> · Tình huống 1: GROW</figcaption></figure></a>
+    <a href="slides/so-do-34-niem-tin-cua-coach.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-34-niem-tin-cua-coach.png" alt="Niềm tin của coach"><figcaption><b>34</b> · Niềm tin của coach</figcaption></figure></a>
+    <a href="slides/so-do-35-ket-qua-tiem-nang-can-tro.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-35-ket-qua-tiem-nang-can-tro.png" alt="Kết quả = Tiềm năng − Cản trở"><figcaption><b>35</b> · Kết quả = Tiềm năng − Cản trở</figcaption></figure></a>
+    <a href="slides/so-do-36-flipchart-event-belief.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-36-flipchart-event-belief.png" alt="Event → Đe doạ → Perf"><figcaption><b>36</b> · Event → Đe doạ → Perf</figcaption></figure></a>
+    <a href="slides/so-do-37-flipchart-pattern-mental-model.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-37-flipchart-pattern-mental-model.png" alt="Facts → Pattern → Mental model"><figcaption><b>37</b> · Facts → Pattern → Mental model</figcaption></figure></a>
+    <a href="slides/so-do-38-scarf.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-38-scarf.png" alt="SCARF"><figcaption><b>38</b> · SCARF</figcaption></figure></a>
+  </div>
+  <div class="galhd">Buổi 4<small>Thực chiến &amp; OJT · xếp theo 5 khía cạnh → OJT · 22 ảnh</small></div>
+  <div class="gal">
+    <a href="slides/so-do-56-khia-canh-1-ban-chat.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-56-khia-canh-1-ban-chat.png" alt="Khía cạnh 1: Bản chất"><figcaption><b>56</b> · Khía cạnh 1: Bản chất</figcaption></figure></a>
+    <a href="slides/so-do-57-coaching-la-gi.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-57-coaching-la-gi.png" alt="Coaching là gì?"><figcaption><b>57</b> · Coaching là gì?</figcaption></figure></a>
+    <a href="slides/so-do-58-ket-qua-cua-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-58-ket-qua-cua-coaching.png" alt="Kết quả của coaching"><figcaption><b>58</b> · Kết quả của coaching</figcaption></figure></a>
+    <a href="slides/so-do-54-khia-canh-2-phan-biet.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-54-khia-canh-2-phan-biet.png" alt="Khía cạnh 2: Phân biệt"><figcaption><b>54</b> · Khía cạnh 2: Phân biệt</figcaption></figure></a>
+    <a href="slides/so-do-53-manager-va-coach.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-53-manager-va-coach.png" alt="Manager và Coach"><figcaption><b>53</b> · Manager và Coach</figcaption></figure></a>
+    <a href="slides/so-do-55-vi-du-chi-dao-va-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-55-vi-du-chi-dao-va-coaching.png" alt="Ví dụ chỉ đạo và coaching"><figcaption><b>55</b> · Ví dụ chỉ đạo và coaching</figcaption></figure></a>
+    <a href="slides/so-do-52-coaching-qua-trinh-tao-dieu-kien.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-52-coaching-qua-trinh-tao-dieu-kien.png" alt="Coaching: quá trình tạo điều kiện"><figcaption><b>52</b> · Coaching: quá trình tạo điều kiện</figcaption></figure></a>
+    <a href="slides/so-do-51-coaching-va-mentoring.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-51-coaching-va-mentoring.png" alt="Coaching và Mentoring"><figcaption><b>51</b> · Coaching và Mentoring</figcaption></figure></a>
+    <a href="slides/so-do-50-nguyen-ly-con-ca-hay-can-cau.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-50-nguyen-ly-con-ca-hay-can-cau.png" alt="Con cá hay cần câu"><figcaption><b>50</b> · Con cá hay cần câu</figcaption></figure></a>
+    <a href="slides/so-do-49-vai-tro-cua-coach.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-49-vai-tro-cua-coach.png" alt="Vai trò của coach"><figcaption><b>49</b> · Vai trò của coach</figcaption></figure></a>
+    <a href="slides/so-do-48-mo-hinh-quan-ly-mcleod.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-48-mo-hinh-quan-ly-mcleod.png" alt="Mô hình quản lý McLeod"><figcaption><b>48</b> · Mô hình quản lý McLeod</figcaption></figure></a>
+    <a href="slides/so-do-47-coachable-moment.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-47-coachable-moment.png" alt="Coachable moment"><figcaption><b>47</b> · Coachable moment</figcaption></figure></a>
+    <a href="slides/so-do-46-khung-cau-hoi-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-46-khung-cau-hoi-coaching.png" alt="Khung câu hỏi coaching"><figcaption><b>46</b> · Khung câu hỏi coaching</figcaption></figure></a>
+    <a href="slides/so-do-45-vi-du-ap-dung-grow.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-45-vi-du-ap-dung-grow.png" alt="Ví dụ áp dụng GROW"><figcaption><b>45</b> · Ví dụ áp dụng GROW</figcaption></figure></a>
+    <a href="slides/so-do-44-cong-cu-chinh-cua-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-44-cong-cu-chinh-cua-coaching.png" alt="Công cụ chính của coaching"><figcaption><b>44</b> · Công cụ chính của coaching</figcaption></figure></a>
+    <a href="slides/so-do-43-cac-buoc-cua-hoi-thoai-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-43-cac-buoc-cua-hoi-thoai-coaching.png" alt="Các bước hội thoại coaching"><figcaption><b>43</b> · Các bước hội thoại coaching</figcaption></figure></a>
+    <a href="slides/so-do-42-vi-du-bon-loai-cau-hoi-coaching.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-42-vi-du-bon-loai-cau-hoi-coaching.png" alt="Ví dụ bốn loại câu hỏi"><figcaption><b>42</b> · Ví dụ bốn loại câu hỏi</figcaption></figure></a>
+    <a href="slides/so-do-41-ung-dung-cau-hoi-trong-grow.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-41-ung-dung-cau-hoi-trong-grow.png" alt="Ứng dụng câu hỏi trong GROW"><figcaption><b>41</b> · Ứng dụng câu hỏi trong GROW</figcaption></figure></a>
+    <a href="slides/so-do-40-mo-hinh-phan-hoi-oils.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-40-mo-hinh-phan-hoi-oils.png" alt="Mô hình phản hồi OILS"><figcaption><b>40</b> · Mô hình phản hồi OILS</figcaption></figure></a>
+    <a href="slides/so-do-39-ba-chiec-mu-nha-lanh-dao-huan-luyen.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-39-ba-chiec-mu-nha-lanh-dao-huan-luyen.png" alt="Ba chiếc mũ"><figcaption><b>39</b> · Ba chiếc mũ</figcaption></figure></a>
+    <a href="slides/so-do-59-bay-buoc-chuyen-dan-viec-tu-tay-lam.png" target="_blank"><figure><img loading="lazy" src="slides/so-do-59-bay-buoc-chuyen-dan-viec-tu-tay-lam.png" alt="Bảy bước chuyển dần việc"><figcaption><b>59</b> · Bảy bước chuyển dần việc</figcaption></figure></a>
+    <a href="slides/one-page-ojt-trainer.png" target="_blank"><figure><img loading="lazy" src="slides/one-page-ojt-trainer.png" alt="One-page OJT Trainer (ghi chép của chị)"><figcaption>One-page OJT Trainer (ghi chép của chị)</figcaption></figure></a>
+  </div>
+
+  <div class="rutlabel">Đúc rút của tôi — Toàn khóa<small>Bấm vào ô bên dưới và gõ suy nghĩ/đúc rút của bạn. Nội dung tự lưu trên trình duyệt này. Muốn đưa lên bản chung cho mọi người xem, bấm nút "Tải bản đã sửa" (góc phải dưới) rồi gửi lại cho trợ lý.</small></div>
+  <div class="myrut" contenteditable="true" data-key="nldhl-ban-do-tong-rut" data-ph="Bấm vào đây và gõ đúc rút của bạn cho cả khóa…"></div>
+
+  <div class="nav" style="margin-top:22px"><a href="buoi-1.html">Bắt đầu: Buổi 1 · Vì sao &amp; Chẩn đoán &rarr;</a></div>
+  <footer><span class="b">XLEADER ACADEMY</span><span>Nhà Lãnh đạo Huấn luyện — Bản đồ toàn khóa</span><span>Tư duy Quản trị gốc</span></footer>
+</div>
+<div class="savebar">
+  <button class="g" onclick="rutClear()">Xóa đúc rút</button>
+  <button onclick="rutDownload()">&darr; Tải bản đã sửa</button>
+</div>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('.myrut');
+  boxes.forEach(function(b){
+    var k=b.getAttribute('data-key');
+    try{var v=localStorage.getItem(k); if(v!==null) b.innerHTML=v;}catch(e){}
+    b.addEventListener('input',function(){try{localStorage.setItem(k,b.innerHTML);}catch(e){}});
+  });
+  window.rutClear=function(){ if(confirm('Xóa toàn bộ đúc rút của bạn trên trang này?')){ boxes.forEach(function(b){ b.innerHTML=''; try{localStorage.removeItem(b.getAttribute('data-key'));}catch(e){} }); } };
+  window.rutDownload=function(){
+    var clone=document.documentElement.cloneNode(true);
+    var sb=clone.querySelector('.savebar'); if(sb) sb.remove();
+    var sc=clone.querySelector('script'); if(sc) sc.remove();
+    clone.querySelectorAll('.myrut').forEach(function(b){ b.setAttribute('data-saved','1'); });
+    var html='<!DOCTYPE html>\n'+clone.outerHTML;
+    var blob=new Blob([html],{type:'text/html;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download='Ban-do-tong (da them duc rut).html';
+    document.body.appendChild(a); a.click(); setTimeout(function(){a.remove();URL.revokeObjectURL(a.href);},100);
+  };
+})();
+</script>
+</body>
+</html>

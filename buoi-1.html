@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buổi 1 — Vì sao &amp; Chẩn đoán | Nhà Lãnh đạo Huấn luyện | XLEADER ACADEMY</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C22620;--gold:#D4AF37;--ink:#1A1A1A;--gray:#595959;--lgray:#F2F2F2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Aptos Display','Segoe UI',Arial,sans-serif;background:#fff;color:var(--ink);padding:0 0 40px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+h1,h2,h3,.os{font-family:'Oswald','Bahnschrift','Arial Narrow',sans-serif}
+.hero{background:linear-gradient(135deg,#A81E19,var(--red) 55%,#D93832);color:#fff;padding:30px 0 26px;margin-bottom:18px}
+.hero .brand{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-family:'Oswald','Bahnschrift';font-weight:600;margin-bottom:8px}
+.hero .htag{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 11px;margin-bottom:10px}
+.hero h1{font-size:29px;font-weight:700;text-transform:uppercase;line-height:1.2}
+.hero h1 span{color:var(--gold);font-size:14px;display:block;letter-spacing:.16em;margin-bottom:5px}
+.hero p{margin-top:10px;font-size:14px;color:rgba(255,255,255,.93);max-width:940px;line-height:1.55}
+.nav{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:8px}
+.nav a{font-family:'Oswald','Bahnschrift';font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);border:1px solid var(--red);padding:7px 12px;text-decoration:none}
+.nav a:hover{background:var(--red);color:#fff}
+.nav a.home{background:var(--ink);border-color:var(--ink);color:#fff}
+.sec{display:flex;gap:15px;align-items:flex-start;margin:44px 0 14px;padding-top:20px;border-top:3px solid var(--ink)}
+.sec .num{flex:none;width:50px;height:50px;background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sec .tx{flex:1;padding-top:1px;min-width:0}
+.sec .kicker{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:2px}
+.sec h2{font-size:25px;font-weight:700;text-transform:uppercase;color:var(--ink);line-height:1.14}
+.sec h2 span{color:var(--red)}
+.sec .lead{font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55;max-width:920px}
+.sub{font-family:'Oswald','Bahnschrift';font-size:15.5px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);border-left:5px solid var(--gold);background:var(--lgray);padding:8px 14px;margin:20px 0 11px}
+.partband{background:var(--red);color:#fff;padding:13px 18px;margin:38px 0 4px;font-family:'Oswald','Bahnschrift';font-weight:700;text-transform:uppercase;font-size:16.5px;letter-spacing:.04em;display:flex;align-items:center;gap:12px;line-height:1.2}
+.partband .pn{flex:none;font-size:11.5px;background:#fff;color:var(--red);padding:3px 11px;letter-spacing:.12em}
+.rutlabel{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:30px 0 7px;padding-top:16px;border-top:3px solid var(--gold)}
+.rutlabel small{display:block;font-family:'Aptos Display','Segoe UI',Arial;font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--gray);margin-top:3px}
+.myrut{border:2px dashed var(--gold);background:#FFFDF3;padding:15px 17px;margin:0 0 8px;min-height:70px;font-size:13.5px;line-height:1.65;color:var(--ink);outline:none}
+.myrut:empty:before{content:attr(data-ph);color:#B58900;font-style:italic}
+.myrut:focus{border:2px solid var(--red);background:#fff}
+.savebar{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;gap:8px}
+.savebar button{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--red);padding:11px 15px;cursor:pointer;color:#fff;background:var(--red)}
+.savebar button.g{background:#fff;color:var(--ink);border-color:var(--ink)}
+@media print{.savebar{display:none}.myrut{border:1px solid #ccc;background:#fff}.rutlabel{border-top-color:#ccc}}
+.banner{background:var(--ink);color:#fff;padding:16px 20px;border-left:6px solid var(--gold)}
+.banner .os{font-family:'Oswald','Bahnschrift';font-size:16px;font-weight:600;text-transform:uppercase;color:var(--gold);line-height:1.3}
+.banner p{font-size:12.8px;color:rgba(255,255,255,.9);margin-top:5px;line-height:1.55}
+.grid{display:grid;gap:13px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{border:1px solid #E2E2E2;border-top:4px solid var(--gold);padding:13px 15px;background:#fff}
+.card.red{border-top-color:var(--red)}
+.card.dark{border-top-color:var(--ink)}
+.card h3{font-size:14.5px;font-weight:600;text-transform:uppercase;color:var(--red);line-height:1.3}
+.card .role{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 9px;margin:7px 0}
+.card p{font-size:12.4px;color:var(--gray);line-height:1.5;margin-top:4px}
+.card b{color:var(--ink)}
+.two{display:flex;gap:12px;flex-wrap:wrap}
+.two>div{flex:1;min-width:230px;border:1px solid #E2E2E2;padding:14px 16px}
+.two .a{border-left:5px solid var(--gold)}.two .b{border-left:5px solid var(--red)}
+.two .os{font-family:'Oswald','Bahnschrift';font-size:14.5px;font-weight:600;text-transform:uppercase;color:var(--ink)}
+.two p{font-size:12.2px;color:var(--gray);margin-top:6px;line-height:1.52}
+.chain{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap}
+.chain .oc{flex:1;min-width:120px;border:1px solid #E2E2E2;border-bottom:4px solid var(--gold);padding:11px 10px}
+.chain .oc.red{border-bottom-color:var(--red);background:#FCF3F2}
+.chain .oc .os{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;text-transform:uppercase;color:var(--red);text-align:center;display:block}
+.chain .oc p{font-size:11px;color:var(--gray);margin-top:4px;line-height:1.38;text-align:center}
+.chain .arr{display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--gold);font-weight:700}
+.tbl{width:100%;border-collapse:collapse;font-size:12.4px}
+.tbl th,.tbl td{border:1px solid #E2E2E2;padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45}
+.tbl th{background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:600;text-transform:uppercase;font-size:11px}
+.tbl td.a{color:#fff;font-weight:600;background:var(--ink);font-family:'Oswald','Bahnschrift';text-transform:uppercase;font-size:11.5px}
+.tbl td.hl{border:2px solid var(--red);background:#FCF3F2;color:var(--ink)}
+.tbl td.hl b{color:var(--red)}
+.scroll{overflow-x:auto}
+.quote{border-left:5px solid var(--gold);padding:10px 16px;margin:10px 0;font-size:13.5px;color:var(--ink);font-style:italic;line-height:1.6;background:#FBF6E4}
+.quote b{color:var(--red);font-style:normal;font-family:'Oswald','Bahnschrift';font-size:11.5px;text-transform:uppercase;display:block;margin-top:5px}
+.sowhat{background:var(--ink);color:#fff;border-left:6px solid var(--gold);padding:13px 18px;margin:12px 0}
+.sowhat .l{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:5px}
+.sowhat p{font-size:12.8px;color:rgba(255,255,255,.92);line-height:1.6}
+.note{border-left:5px solid var(--gold);background:#FBF6E4;padding:11px 15px;margin:10px 0;font-size:12.7px;color:var(--ink);line-height:1.6}
+.note b{color:var(--red)}
+.vd{display:block;margin:10px 0;padding:9px 14px 9px 13px;border-left:3px solid var(--gold);background:#FBF6E4;font-style:italic;font-size:12.4px;color:#4A4A4A;line-height:1.58}
+.vd .l{font-style:normal;font-family:'Oswald','Bahnschrift';font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red);display:inline-block;margin-right:7px}
+.vd b{color:var(--ink)}
+footer{margin-top:34px;border-top:1px solid #E2E2E2;padding-top:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-family:'Oswald','Bahnschrift';font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+footer .b{color:var(--red);font-weight:600}
+/* ===== bổ sung cho khóa Nhà Lãnh đạo Huấn luyện ===== */
+.mic{display:inline-block;font-style:normal;font-size:9.5px;font-family:'Oswald','Bahnschrift';font-weight:600;letter-spacing:.1em;background:var(--gold);color:var(--ink);padding:1px 6px;margin-right:5px;vertical-align:1px}
+.unsure{font-style:normal;font-size:11px;color:#9A6B00;background:#FFF3C4;padding:0 5px}
+figure.sl{margin:14px 0;border:1px solid #E2E2E2;background:#fff}
+figure.sl img{display:block;width:100%;max-width:100%;height:auto}
+figure.sl figcaption{font-size:11.5px;color:var(--gray);padding:7px 12px;border-top:1px solid #E2E2E2;background:var(--lgray)}
+figure.sl figcaption b{font-family:'Oswald','Bahnschrift';font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.06em;font-size:11px;margin-right:6px}
+.figrow{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.figrow figure.sl{margin:6px 0}
+.goal{display:flex;gap:14px;align-items:center;border:2px solid var(--red);padding:13px 17px;margin:14px 0 6px}
+.goal .t{flex:none;font-family:'Oswald','Bahnschrift';font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--red);padding:6px 11px}
+.goal p{font-size:13.5px;line-height:1.55}
+.goal b{color:var(--red)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);margin-top:10px}
+.strip>div{padding:10px 12px;border-right:1px solid #ddd;background:#fff}
+.strip>div:last-child{border-right:none}
+.strip .n{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.strip .t{font-family:'Oswald','Bahnschrift';font-size:14.5px;font-weight:600;text-transform:uppercase;line-height:1.25;margin-top:2px}
+.strip p{font-size:11.5px;color:var(--gray);line-height:1.4;margin-top:3px}
+.tuna{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tuna>div{color:#fff;padding:14px 14px 13px;text-align:center}
+.tuna>div:nth-child(odd){background:var(--red)}.tuna>div:nth-child(even){background:#2B2B2B}
+.tuna .L{font-family:'Oswald','Bahnschrift';font-size:40px;font-weight:700;line-height:1}
+.tuna .e{font-family:'Oswald','Bahnschrift';font-size:15px;font-weight:600;margin-top:4px}
+.tuna .v{font-size:12.5px;opacity:.92}
+.tuna p{font-size:11.8px;margin-top:7px;border-top:2px solid rgba(255,255,255,.7);padding-top:7px;line-height:1.4}
+.formula{font-family:'Oswald','Bahnschrift';font-size:44px;font-weight:700;color:var(--red);text-align:center;letter-spacing:.04em;line-height:1.1}
+.formula small{display:block;font-size:14px;color:var(--gray);font-weight:500;letter-spacing:.02em;margin-top:4px}
+.fx{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:stretch;margin-top:12px}
+.fx .op{display:flex;align-items:center;font-family:'Oswald','Bahnschrift';font-size:28px;color:var(--gold);font-weight:700}
+.fx .f{border:1px solid #E2E2E2;border-top:5px solid var(--red);padding:12px 13px}
+.fx .f .L{font-family:'Oswald','Bahnschrift';font-size:26px;font-weight:700;color:var(--red);line-height:1}
+.fx .f .os{font-family:'Oswald','Bahnschrift';font-size:13.5px;font-weight:600;text-transform:uppercase;margin-top:3px;display:block}
+.fx .f p{font-size:12px;color:var(--gray);line-height:1.48;margin-top:5px}
+.mx{display:grid;grid-template-columns:34px 1fr 1fr;grid-template-rows:auto auto auto;gap:8px;margin-top:6px}
+.mx .ylab{grid-row:1/3;writing-mode:vertical-rl;transform:rotate(180deg);font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);text-align:center;border-right:2px solid var(--ink);padding-left:6px}
+.mx .xlab{grid-column:2/4;font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);text-align:center;border-top:2px solid var(--ink);padding-top:5px}
+.mx .q{padding:13px 15px;background:var(--lgray);border:1px solid #E2E2E2}
+.mx .q.hot{background:var(--red);color:#fff;border-color:var(--red)}
+.mx .q.dk{background:#2B2B2B;color:#fff;border-color:#2B2B2B}
+.mx .q .nm{font-family:'Oswald','Bahnschrift';font-size:19px;font-weight:700;letter-spacing:.06em;color:var(--red);text-transform:uppercase}
+.mx .q.hot .nm,.mx .q.dk .nm{color:var(--gold)}
+.mx .q .st{font-size:12px;margin-top:3px;line-height:1.45}
+.mx .q .act{font-family:'Oswald','Bahnschrift';font-size:14.5px;font-weight:600;margin-top:8px;padding-top:7px;border-top:2px solid var(--red);color:var(--red)}
+.mx .q.hot .act,.mx .q.dk .act{color:#fff;border-top-color:var(--gold)}
+.mx .q .act small{display:block;font-family:'Aptos Display','Segoe UI',Arial;font-weight:400;font-size:11.5px;font-style:italic;opacity:.85}
+.stairs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end}
+.stairs>div{background:var(--lgray);border:1px solid #E2E2E2;padding:12px 13px}
+.stairs>div:nth-child(1){min-height:150px}.stairs>div:nth-child(2){min-height:185px}.stairs>div:nth-child(3){min-height:220px}.stairs>div:nth-child(4){min-height:255px;background:var(--red);color:#fff;border-color:var(--red)}
+.stairs .n{font-family:'Oswald','Bahnschrift';font-size:28px;font-weight:700;color:var(--red);line-height:1}
+.stairs>div:nth-child(4) .n{color:var(--gold)}
+.stairs .t{font-family:'Oswald','Bahnschrift';font-size:15px;font-weight:600;text-transform:uppercase;margin-top:6px;line-height:1.2}
+.stairs .e{font-size:11px;font-style:italic;opacity:.8;margin-top:2px}
+.stairs p{font-size:12px;line-height:1.45;margin-top:6px}
+.hats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.hats>div{border:1px solid #E2E2E2;padding:12px 12px;text-align:center}
+.hats .L{width:46px;height:46px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-family:'Oswald','Bahnschrift';font-size:22px;font-weight:700;border:2px solid var(--red);color:var(--red)}
+.hats>div.on .L{background:var(--red);color:#fff}
+.hats .t{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;text-transform:uppercase;margin-top:7px}
+.hats .e{font-size:10.5px;font-style:italic;color:var(--gray)}
+.hats p{font-size:11.5px;color:var(--gray);margin-top:6px;line-height:1.42;text-align:left}
+.case{border:2px solid var(--ink);margin:14px 0}
+.case .ch{background:var(--ink);color:#fff;padding:10px 15px;font-family:'Oswald','Bahnschrift';font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.case .ch .tg{font-size:10px;letter-spacing:.14em;background:var(--gold);color:var(--ink);padding:2px 8px}
+.case .rw{display:grid;grid-template-columns:130px 1fr;border-top:1px solid #E2E2E2}
+.case .rw .k{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);padding:10px 13px;background:#FCF3F2}
+.case .rw .k.les{background:var(--red);color:#fff}
+.case .rw .v{padding:10px 14px;font-size:12.6px;line-height:1.55;color:#333}
+.case .rw .v b{color:var(--ink)}
+.layer2{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:stretch;margin-top:8px}
+.layer2 .lt{font-family:'Oswald','Bahnschrift';font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ink);padding:10px 12px;display:flex;align-items:center}
+.layer2 .lt.r{background:var(--red)}
+.iceberg{border:1px solid #E2E2E2}
+.iceberg .top{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:13px 14px;background:#FCF3F2}
+.iceberg .top .act{font-size:13px;line-height:1.45}
+.iceberg .top .act small{display:block;font-family:'Oswald','Bahnschrift';font-size:11px;letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.iceberg .top .goalbox{background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:600;text-transform:uppercase;padding:12px;text-align:center;font-size:14px}
+.iceberg .line{border-top:2px dashed var(--red);position:relative;height:0}
+.iceberg .line span{position:absolute;right:10px;top:-19px;font-family:'Oswald','Bahnschrift';font-size:10.5px;letter-spacing:.14em;color:var(--red);background:#FCF3F2;padding:0 5px}
+.iceberg .line span.b{top:4px;color:var(--gray);background:#fff}
+.iceberg .low{padding:22px 14px 14px}
+.iceberg .will{background:var(--red);color:#fff;text-align:center;font-family:'Oswald','Bahnschrift';font-size:18px;font-weight:700;padding:10px;max-width:440px;margin:0 auto}
+.iceberg .will i{font-family:'Aptos Display','Segoe UI';font-weight:400;font-size:13px}
+.iceberg .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.iceberg .feed div{border:1px solid #E2E2E2;background:var(--lgray);text-align:center;padding:9px;font-size:12.5px}
+.iceberg .feed div:before{content:"↑ ";color:var(--red);font-weight:700}
+.iceberg .can{background:#2B2B2B;color:#fff;text-align:center;font-family:'Oswald','Bahnschrift';font-size:17px;font-weight:700;padding:11px}
+.iceberg .can i{font-family:'Aptos Display','Segoe UI';font-weight:400;font-size:13px}
+.spec{display:grid;grid-template-columns:4fr 3fr 6fr;gap:6px;margin-top:8px}
+.spec .grp{border:1px solid #E2E2E2;padding:9px}
+.spec .grp .h{font-family:'Oswald','Bahnschrift';font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.spec .push{background:#2B2B2B}.spec .push .h{color:var(--gold)}
+.spec .mid{background:#F0E2DA}.spec .mid .h{color:var(--ink)}
+.spec .pull{background:var(--red)}.spec .pull .h{color:#fff}
+.chip{display:inline-block;font-size:11.5px;padding:3px 8px;margin:2px 2px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.spec .mid .chip{background:#fff;color:var(--ink);border-color:#D8C3B8}
+.dlg{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.dlg span{font-size:11.5px;padding:4px 8px;border:1px solid #ddd;line-height:1.3}
+.dlg span b{font-family:'Oswald','Bahnschrift';margin-right:4px}
+.dlg .P{background:#2B2B2B;color:#fff;border-color:#2B2B2B}.dlg .P b{color:var(--gold)}
+.dlg .M{background:#F0E2DA}
+.dlg .U{background:var(--red);color:#fff;border-color:var(--red)}.dlg .U b{color:#fff}
+.steps{counter-reset:st;display:grid;gap:8px}
+.steps li{list-style:none;display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start;border:1px solid #E2E2E2;padding:10px 13px}
+.steps li:before{counter-increment:st;content:counter(st);width:34px;height:34px;background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
+.steps li>div>b{font-family:'Oswald','Bahnschrift';font-weight:600;text-transform:uppercase;font-size:13.5px;color:var(--ink);display:block}
+.steps li span{font-size:12.5px;color:var(--gray);line-height:1.5}
+.loop{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;border:2px dashed var(--red);padding:12px;margin:10px 0;font-family:'Oswald','Bahnschrift';font-size:14px;text-transform:uppercase}
+.loop span.s{background:#2B2B2B;color:#fff;padding:6px 11px}
+.loop span.a{color:var(--red);font-weight:700}
+.case .rw .v .dlg span b{color:inherit}.case .rw .v .dlg .P b{color:var(--gold)}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.qgrid .quote{margin:0}
+@media(max-width:820px){.g3,.g4,.g5,.hats{grid-template-columns:1fr 1fr}.hero h1{font-size:23px}.sec h2{font-size:21px}.tuna,.strip,.stairs{grid-template-columns:1fr 1fr}.stairs>div{min-height:0!important}.figrow,.qgrid{grid-template-columns:1fr}.spec{grid-template-columns:1fr}.case .rw{grid-template-columns:100px 1fr}.layer2{grid-template-columns:1fr}.fx{grid-template-columns:1fr}.fx .op{justify-content:center;font-size:22px}}
+@media(max-width:520px){.g3,.g2,.g4,.g5,.hats,.tuna,.strip,.stairs{grid-template-columns:1fr}.chain{flex-direction:column}.chain .arr{transform:rotate(90deg)}.case .rw{grid-template-columns:1fr}.case .rw .k{padding:6px 13px}.wrap{padding:0 16px}.formula{font-size:34px}.iceberg .top{grid-template-columns:1fr}.iceberg .feed{grid-template-columns:1fr}.mx{grid-template-columns:24px 1fr 1fr;gap:5px}.mx .q{padding:9px}.mx .q .nm{font-size:15px}.mx .q .act{font-size:12.5px}.steps li{grid-template-columns:36px 1fr;gap:9px}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.nav{display:none}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand">XLEADER ACADEMY · LDP.HLKC</div>
+  <span class="htag">Buổi 1 · Lực đẩy</span>
+  <h1><span>Nhà Lãnh đạo Huấn luyện · GV cô Thủy</span>Vì sao &amp; Chẩn đoán</h1>
+  <p>Vì sao nhà lãnh đạo hôm nay buộc phải huấn luyện — và trước khi mở miệng, phải chẩn đoán đúng người: thiếu <b>Muốn làm</b> hay thiếu <b>Biết làm</b>, để chọn đúng phong cách trên phổ <b>Push ↔ Pull</b>.</p>
+</div></div>
+
+<div class="wrap">
+  <div class="nav"><a class="home" href="ban-do-tong.html">&larr; Bản đồ tổng</a><a href="buoi-2.html">Buổi 2 &rarr;</a></div>
+
+  <div class="goal"><span class="t">Mục tiêu buổi</span><p>Học xong buổi 1, tôi giải thích được <b>vì sao</b> con người là bài toán khó nhất của lãnh đạo, và <b>chẩn đoán</b> được từng người (P = M × A × O) để chọn đúng cách dẫn (S1–S4, Push ↔ Pull).</p></div>
+
+  <div class="strip">
+    <div><span class="n">Phần ①</span><div class="t">Bối cảnh</div><p>TUNA + con người là siêu nguồn lực</p></div>
+    <div><span class="n">Phần ②</span><div class="t">Vai trò</div><p>5 chiếc mũ · Google Oxygen · Văn hóa Coaching</p></div>
+    <div><span class="n">Phần ③</span><div class="t">Chẩn đoán</div><p>P = M × A × O · 4 chân dung · Brock</p></div>
+    <div><span class="n">Phần ④</span><div class="t">Phong cách</div><p>S1–S4 · Managing → Coaching · Push ↔ Pull</p></div>
+  </div>
+  <div class="note" style="margin-top:10px">Nhãn <span class="mic">LỜI GIẢNG</span> = ý chỉ có trong ghi âm (bản chép lời máy, có thể lệch vài chữ); không có nhãn = có trên slide / tài liệu in. Chỗ <span class="unsure">(chưa chắc)</span> = nguồn chưa xác nhận.</div>
+
+  <!-- ================= PHẦN 1 ================= -->
+  <div class="partband"><span class="pn">Phần ①</span> Bối cảnh: TUNA &amp; Con người là siêu nguồn lực</div>
+
+  <div class="sec"><div class="num">1</div><div class="tx"><span class="kicker">Mục 1</span><h2>Thế giới <span>TUNA</span></h2><div class="lead">Không mô hình cũ nào còn đúng trọn vẹn. Lãnh đạo phải ra quyết định trong những tình huống chưa từng xảy ra → sức ép với mọi tổ chức, lãnh đạo, cá nhân về <b>năng lực học tập &amp; thích ứng</b>.</div></div></div>
+  <div class="tuna">
+    <div><div class="L">T</div><div class="e">Turbulent</div><div class="v">Biến động</div><p>Thay đổi nhanh, dồn dập, không báo trước.</p></div>
+    <div><div class="L">U</div><div class="e">Uncertain</div><div class="v">Bất định</div><p>Dữ liệu quá khứ không đủ để dự đoán tương lai.</p></div>
+    <div><div class="L">N</div><div class="e">Novel</div><div class="v">Mới lạ</div><p>Vấn đề mới, mô hình mới chưa từng có tiền lệ.</p></div>
+    <div><div class="L">A</div><div class="e">Ambiguous</div><div class="v">Mơ hồ</div><p>Thông tin ngập tràn nhưng thiếu rõ ràng.</p></div>
+  </div>
+  <div class="vd"><span class="l">Lời giảng</span>Thế giới phi tuyến tính — chiến sự, thuế quan, AI mới khoảng 3 năm đã đổi luật chơi. "Bối cảnh chơi mới" (luật chơi mới, tiêu chuẩn chơi mới, cách thức chơi mới) phải được đưa thẳng vào kế hoạch kinh doanh, không để ngoài lề.</div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-3-tuna.png" alt="Slide TUNA: thế giới đang vận hành"><figcaption><b>Slide</b>TUNA: Thế giới đang vận hành</figcaption></figure>
+  <div class="quote">"Tổ chức nào sở hữu được năng lực học tập thì tổ chức đó sống sót. Chắc chắn luôn."<b>— Cô Thủy · lời giảng phần TUNA</b></div>
+
+  <div class="sec"><div class="num">2</div><div class="tx"><span class="kicker">Mục 2</span><h2>Con người — <span>Siêu nguồn lực</span></h2><div class="lead">Trong tổ chức, con người giữ <b>vị thế kép</b>: vừa là nguồn lực đầu vào, vừa là <b>chủ thể điều phối</b> (meta resource) quyết định hiệu suất mọi nguồn lực còn lại — vốn, quy trình, công nghệ, AI. Sai / hỏng / yếu ở yếu tố con người → thách thức lớn nhất.</div></div></div>
+  <div class="two">
+    <div class="a"><div class="os">Tài sản (vốn, máy móc, quy trình)</div><p>Là hệ thống, vận hành theo <b>thiết kế cố định</b>. Bấm nút thì chạy, không tự đổi ý.</p></div>
+    <div class="b"><div class="os">Tài sản con người</div><p>Hệ thống phức hợp có <b>ý thức, cảm xúc, tính xã hội</b>, chịu tác động của môi trường xung quanh → tạo ra <b>rào cản quản trị đặc thù</b>.</p></div>
+  </div>
+  <div class="sub">5 rào cản quản trị đặc thù của "tài sản con người"</div>
+  <div class="chain">
+    <div class="oc red"><span class="os">01 · Không thể sở hữu</span><p>Không "mua đứt" được con người như mua máy.</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">02 · Đầu ra phụ thuộc ý chí</span><p>Phụ thuộc ý chí, nhận thức, năng lực.</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">03 · Khó đo phần chìm</span><p>Động lực, niềm tin… không nhìn thấy trực tiếp.</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">04 · Biến thiên theo thời gian</span><p>Hôm nay khác hôm qua.</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">05 · Phản ứng ngược, lây lan</span><p>Lây lan tâm lý trong đội.</p></div>
+  </div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-4-yeu-to-con-nguoi.png" alt="Slide Yếu tố con người - Siêu nguồn lực"><figcaption><b>Slide</b>Yếu tố con người — Siêu nguồn lực: "Quản trị bài toán Sai/Hỏng/Yếu nhất của NLĐ"</figcaption></figure>
+  <div class="sowhat"><span class="l">Vì sao quan trọng</span><p>5 rào cản này là "đề bài" của cả khóa. Phần ② sẽ cho thấy Google Oxygen trả lời chúng bằng hành vi nào; phần ③ trả lời rào cản số 02–03 bằng cách chẩn đoán Muốn làm / Biết làm.</p></div>
+
+  <div class="sec"><div class="num">3</div><div class="tx"><span class="kicker">Mục 3</span><h2>Lời giải <span>2 vế</span> <span class="mic" style="font-size:11px;vertical-align:4px">LỜI GIẢNG</span></h2><div class="lead">Con người khó quản trị như vậy thì làm gì? Cô Thủy đưa lời giải hai vế song song — và nhấn: học tập là năng lực nền của mọi năng lực.</div></div></div>
+  <div class="two">
+    <div class="a"><div class="os">Vế 1 · Tiêu chuẩn hóa hệ thống</div><p>Để tổ chức <b>không phụ thuộc</b> vào một vài người. Quy trình, dữ liệu, công nghệ gánh phần việc lặp lại.</p></div>
+    <div class="b"><div class="os">Vế 2 · Xây văn hóa</div><p>Giúp con người <b>khỏe từ bên trong</b> — tự học, tự giải quyết vấn đề của mình.</p></div>
+  </div>
+  <div class="sub">Vòng luẩn quẩn cần phá</div>
+  <div class="loop"><span class="s">Bận</span><span class="a">&rarr;</span><span class="s">Không đào tạo</span><span class="a">&rarr;</span><span class="s">Loanh quanh sự cố</span><span class="a">&rarr;</span><span class="s">Càng bận</span><span class="a">&#8635;</span></div>
+  <div class="quote">"Một good organization có thể làm cho một not good person trở thành good person."<b>— Cô Thủy · lời giảng</b></div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span> Học viên — Giám đốc trung tâm tiếng Đức <span class="mic">LỜI GIẢNG</span></div>
+    <div class="rw"><div class="k">Bài toán</div><div class="v">Ngành biến động mạnh, phải <b>cắt giảm</b> và <b>chuyển đổi AI</b>. Đào tạo nhân viên thì sợ họ đi; không đào tạo thì tổ chức yếu.</div></div>
+    <div class="rw"><div class="k">Cách xử lý</div><div class="v">Vẫn đào tạo — với tinh thần: <b>ở lại thì tốt lên, đi thì vẫn tự sống được</b>. Dịch tỷ lệ người – hệ thống từ <b>80-20 sang 50-50</b>.</div></div>
+    <div class="rw"><div class="k les">Bài học</div><div class="v">Đúng "lời giải 2 vế": vừa đẩy phần việc sang hệ thống, vừa nâng con người. Câu đúc rút của học viên: <i>"Chỗ nào nhiều sai sót có lẽ ở đó quá nhiều con người."</i></div></div>
+    <div class="rw"><div class="k">Ai nói</div><div class="v">Học viên chia sẻ trong lớp (theo ghi âm buổi 1).</div></div>
+  </div>
+
+  <!-- ================= PHẦN 2 ================= -->
+  <div class="partband"><span class="pn">Phần ②</span> Vai trò: 5 chiếc mũ · Google Oxygen · Văn hóa Coaching</div>
+
+  <div class="sec"><div class="num">4</div><div class="tx"><span class="kicker">Mục 4</span><h2>Phân tầng <span>công việc nhà lãnh đạo</span></h2><div class="lead">Toàn cảnh việc của một nhà lãnh đạo: tầng trên là định hướng và đo lường, tầng dưới là thiết kế bộ máy để tạo giá trị cho khách hàng — tất cả quy về P&amp;L so với mục tiêu.</div></div></div>
+  <div class="layer2"><div class="lt r">Tầng trên · Mũ P</div>
+    <div class="chain">
+      <div class="oc"><span class="os">Chiến lược KD</span></div><div class="arr">&harr;</div>
+      <div class="oc"><span class="os">Mục tiêu</span><p>Doanh thu, thị phần, lợi nhuận, khách hàng</p></div><div class="arr">&harr;</div>
+      <div class="oc"><span class="os">Kế hoạch KD</span><p>Kinh doanh · nhân sự · nguồn lực · tài chính</p></div><div class="arr">&harr;</div>
+      <div class="oc red"><span class="os">KPIs</span><p>Phân rã tới từng người; Dashboard → đo lường → Correction, Control</p></div>
+    </div></div>
+  <div class="layer2"><div class="lt">Tầng dưới · Mũ O</div>
+    <div class="chain">
+      <div class="oc"><span class="os">Nguồn lực đầu vào</span><p>Nhân sự (bộ máy), công nghệ, hạ tầng tổ chức, vốn, nhà xưởng</p></div><div class="arr">&rarr;</div>
+      <div class="oc"><span class="os">Chuỗi giá trị</span><p>R&amp;D · SP · sản xuất · marketing · bán hàng · CSKH</p></div><div class="arr">&rarr;</div>
+      <div class="oc"><span class="os">Khách hàng (CX)</span><p>QH khách hàng, đối tác, nhà đầu tư, cộng đồng</p></div><div class="arr">&rarr;</div>
+      <div class="oc red"><span class="os">P&amp;L</span><p>Doanh thu, lợi nhuận so với mục tiêu</p></div>
+    </div></div>
+  <div class="note"><b>Thiết kế:</b> tiêu chuẩn hóa công việc → tự động hóa công việc. Workflow = SOP / cơ cấu tổ chức, hạ tầng công nghệ, hạ tầng dữ liệu, thẩm quyền – pháp lý, quản trị rủi ro; thực thi bởi <b>Người · AI Agent · Máy</b>.</div>
+  <div class="vd"><span class="l">Lời giảng</span>Chuỗi giá trị phải được <b>thiết kế</b> liên kết logic, không "lắp ghép" theo kinh nghiệm cá nhân. Tài sản tích lũy sau mỗi kỳ = con người khỏe hơn, quy trình tốt hơn, dữ liệu sạch, khách hàng.</div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-phan-tang-lanh-dao.png" alt="Slide Phân tầng công việc Nhà Lãnh đạo"><figcaption><b>Slide</b>Phân tầng công việc Nhà Lãnh đạo (tầng P và tầng O)</figcaption></figure>
+
+  <div class="sec"><div class="num">5</div><div class="tx"><span class="kicker">Mục 5</span><h2>5 chiếc mũ <span>P · O · L · C · E</span></h2><div class="lead">Trên trục thời gian một kỳ (đầu kỳ 10.2026 → cuối kỳ T12.2027), nhà lãnh đạo phải đội đủ 5 chiếc mũ. Câu hỏi soi mình: tôi đang đội mũ nào nhiều nhất — và bỏ trống mũ nào?</div></div></div>
+  <div class="hats">
+    <div><div class="L">P</div><div class="t">Chiến lược</div><div class="e">Strategic planning</div><p>Lập kế hoạch, mục tiêu, định hướng đi.</p></div>
+    <div><div class="L">O</div><div class="t">Tổ chức</div><div class="e">Organisation</div><p>Chương trình/dự án: khách hàng, sản phẩm, bán hàng, hệ thống, đội ngũ.</p></div>
+    <div class="on"><div class="L">L</div><div class="t">Dẫn dắt</div><div class="e">Leading</div><p>Mũ Lead → dẫn dắt đội ngũ. <b>Trọng tâm của khóa này.</b></p></div>
+    <div><div class="L">C</div><div class="t">Kiểm soát</div><div class="e">Control</div><p>Đo lường, kiểm soát → điều chỉnh; mũ quản trị rủi ro.</p></div>
+    <div><div class="L">E</div><div class="t">Chuyên môn</div><div class="e">Execute</div><p>Việc khó, đòi hỏi chuyên môn, tư duy cao; việc chưa có tiền lệ.</p></div>
+  </div>
+  <div class="vd"><span class="l">Lời giảng</span>Bị cuốn vào sự cố hằng ngày (mũ E, C) → bỏ trống các tầng khác → tổ chức "khập khiễng". Làm xong P, O thì <b>dồn sức cho L</b>; dành quỹ thời gian khoảng <b>3 năm</b> để xây tài sản đội ngũ.</div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-2-cac-chiec-mu.png" alt="Slide các chiếc mũ trên trục thời gian"><figcaption><b>Slide</b>Các chiếc mũ của nhà lãnh đạo trên trục thời gian một kỳ</figcaption></figure>
+
+  <div class="sub">Bài soi mình: "Bức tranh này đang nói gì?" — một cái đầu, nhiều vòi nước</div>
+  <ol class="steps">
+    <li><div><b>Anh chị đang gánh những vai trò, trách nhiệm nào?</b><span>Liệt kê từng "vòi nước" đang chảy vào đầu mình.</span></div></li>
+    <li><div><b>Mỗi vai trò đè lên anh chị một áp lực bao nhiêu?</b><span>Ước lượng độ mạnh của từng dòng chảy.</span></div></li>
+    <li><div><b>Ai có thể giúp điều tiết dòng chảy của từng vai trò?</b><span>Người nào, hệ thống nào có thể khóa bớt / chia bớt vòi.</span></div></li>
+    <li><div><b>Các dòng chảy có độc lập không? Có thể cùng mở một lúc không?</b><span>Vai nào đang mở chồng lên vai nào.</span></div></li>
+    <li><div><b>Cảm giác thế nào?</b><span>Gọi tên cảm xúc của chính mình khi mọi vòi cùng mở.</span></div></li>
+  </ol>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-5-buc-tranh-voi-nuoc.png" alt="Slide Bức tranh này đang nói gì - vòi nước"><figcaption><b>Slide</b>Bức tranh này đang nói gì? — 5 câu hỏi tự soi (slide chỉ có câu hỏi, không có đáp án)</figcaption></figure>
+
+  <div class="sec"><div class="num">6</div><div class="tx"><span class="kicker">Mục 6</span><h2>Google Oxygen — <span>Quản lý rào cản?</span></h2><div class="lead">Bằng chứng dữ liệu cho câu hỏi "quản lý có cần không, và quản lý giỏi làm gì?" — kết quả đặt <b>coaching</b> lên hành vi số 1.</div></div></div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span> Google Project Oxygen</div>
+    <div class="rw"><div class="k">Bài toán</div><div class="v"><span class="mic">LỜI GIẢNG</span>Google gốc kỹ sư, thử mô hình <b>không có quản lý trung gian</b> → lãnh đạo ngập trong việc vận hành, không còn thời gian cho chiến lược. Câu hỏi: quản lý có thực sự cần không?</div></div>
+    <div class="rw"><div class="k">Cách xử lý</div><div class="v">Khảo sát dữ liệu nhiều năm → trả lời "bắt buộc phải có quản lý" → đi tiếp câu hỏi "quản lý giỏi làm gì?" → xây bộ <b>8, sau thành 10 hành vi</b> của nhà quản lý; đo và đào tạo liên tục.</div></div>
+    <div class="rw"><div class="k">Kết quả</div><div class="v"><b>"Là huấn luyện viên giỏi" thành hành vi số 1</b>, vượt cả chuyên môn kỹ thuật → Google chọn <b>coaching culture</b> làm năng lực tổ chức.</div></div>
+    <div class="rw"><div class="k les">Bài học</div><div class="v">3 hành vi đứng đầu — <b>T1, T2, T3</b> — trả lời được <b>4/5 rào cản</b> con người. Nghĩa là: muốn giải bài toán con người, bắt đầu từ năng lực huấn luyện của người quản lý.</div></div>
+  </div>
+  <div class="scroll">
+    <table class="tbl">
+      <tr><th>Rào cản</th><th>Hành vi Oxygen trả lời</th></tr>
+      <tr><td class="a">01 · Không thể sở hữu</td><td>T6 Hỗ trợ phát triển sự nghiệp · <b>T3 Quan tâm thành công và sự an khang</b></td></tr>
+      <tr><td class="a">02 · Đầu ra phụ thuộc ý chí</td><td class="hl"><b>T1 Là huấn luyện viên giỏi</b> · T7 Tầm nhìn rõ, truyền cảm hứng</td></tr>
+      <tr><td class="a">03 · Khó đo phần chìm</td><td>T5 Lắng nghe, chia sẻ thông tin · T3 Môi trường hòa nhập, an toàn tâm lý</td></tr>
+      <tr><td class="a">04 · Biến thiên theo thời gian</td><td>T6 Thảo luận hiệu suất định kỳ · T4 Định hướng kết quả, đo lường xuyên suốt</td></tr>
+      <tr><td class="a">05 · Phản ứng ngược, lây lan</td><td><b>T2 Trao quyền, không quản vi mô</b> · T10 Quyết định dứt khoát, chặn domino sớm</td></tr>
+    </table>
+  </div>
+  <div class="sub">Lộ trình của Google: từ good coach tới coaching culture</div>
+  <div class="stairs">
+    <div><div class="n">01</div><div class="t">Hành vi số 1</div><div class="e">Behavior #1: be a good coach</div><p>Trong 10 hành vi Oxygen, nhà quản lý giỏi trước hết là người huấn luyện giỏi.</p></div>
+    <div><div class="n">02</div><div class="t">Đo được, dạy được</div><div class="e">Measured, then trained</div><p>Mỗi tiêu chí thành hành vi đo được. Mọi chương trình phát triển lãnh đạo xoay quanh nó.</p></div>
+    <div><div class="n">03</div><div class="t">Coaching habit</div><div class="e">Each leader, every day</div><p>Mỗi nhà lãnh đạo ưu tiên hội thoại pull và thực hành nó hằng ngày.</p></div>
+    <div><div class="n">04</div><div class="t">Coaching culture</div><div class="e">Everyone pulls, every day</div><p>Khi mọi lãnh đạo đều có coaching habit, coaching thành chiến lược và DNA của tổ chức.</p></div>
+  </div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-6-google-oxygen.png" alt="Slide Google Oxygen quản lý rào cản"><figcaption><b>Slide</b>Google Oxygen: Quản lý rào cản?</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-7-coaching-culture.png" alt="Slide Google từ good coach tới coaching culture"><figcaption><b>Slide</b>Google: từ good coach tới coaching culture</figcaption></figure>
+  </div>
+
+  <div class="sec"><div class="num">7</div><div class="tx"><span class="kicker">Mục 7</span><h2>Văn hóa Coaching — <span>Coaching Culture</span></h2><div class="lead">Môi trường doanh nghiệp nơi việc Hướng dẫn / Huấn luyện &amp; Kèm cặp phát triển nhân viên được <b>ưu tiên hàng đầu</b>, giúp họ đạt tiềm năng tối đa. Google tin huấn luyện không phải "bẩm sinh" mà có thể học hỏi.</div></div></div>
+  <div class="grid g5">
+    <div class="card red"><h3>Hội thoại có cấu trúc</h3><p>Trò chuyện có khung, không tùy hứng.</p></div>
+    <div class="card red"><h3>Phản hồi xây dựng</h3><p>Hội thoại phản hồi để phát triển, không bắt lỗi.</p></div>
+    <div class="card red"><h3>Trao quyền – cho phép sai</h3><p>Không có quyền sai thì không có học.</p></div>
+    <div class="card red"><h3>Huấn luyện – kèm cặp</h3><p>Kèm nhân viên phát triển.</p></div>
+    <div class="card red"><h3>An toàn tâm lý</h3><p>Quan tâm để người ta dám nói thật.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:9px">
+    <div class="card dark"><h3 style="color:var(--ink)">Song song: Giao việc / Yêu cầu</h3><p>Văn hóa coaching <b>không bỏ</b> giao việc — hai thứ đi cùng nhau.</p></div>
+    <div class="card dark"><h3 style="color:var(--ink)">Song song: Kiểm soát / Thúc đẩy</h3><p>Vẫn kiểm soát, vẫn thúc đẩy kết quả.</p></div>
+  </div>
+  <div class="sub">Lộ trình hình thành văn hóa</div>
+  <div class="chain">
+    <div class="oc"><span class="os">Tư duy</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Năng lực</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Thực hành</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Thói quen</span></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">DNA tổ chức</span></div>
+  </div>
+  <div class="vd"><span class="l">Lời giảng</span><b>Network of conversations</b> — bên dưới sơ đồ tổ chức là một mạng lưới hội thoại: họp, phản hồi, giải quyết mâu thuẫn, truyền thông chiến lược, OJT… Coaching là một loại trong đó. Trước mỗi cuộc nói chuyện, định vị <b>vai – mục đích – cảm xúc – nguyên tắc</b>: vào vai coach là rời ghế manager.</div>
+  <div class="vd"><span class="l">Lời giảng</span>Văn hóa = "the way we do things around here". Coaching không phải kỹ năng học một lớp là xong mà là <b>nhận thức, triết lý, phong cách quản trị</b>; xây văn hóa mất nhiều năm, cần môi trường an toàn và chấp nhận sai.</div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-13-coaching-culture-van-hoa-huan-luyen.png" alt="Slide Coaching Culture - Văn hóa Huấn luyện"><figcaption><b>Slide</b>Coaching Culture – Văn hóa Huấn luyện (5 khối đỏ + 2 khối đen song song)</figcaption></figure>
+  <div class="quote">"Văn hóa không có xấu hay tốt, chỉ là nó có tạo được lợi nhuận một cách chính đáng, tăng trưởng bền vững hay không."<b>— Cô Thủy · lời giảng</b></div>
+
+  <!-- ================= PHẦN 3 ================= -->
+  <div class="partband"><span class="pn">Phần ③</span> Chẩn đoán: P = M × A × O · 4 chân dung · Brock</div>
+
+  <div class="sec"><div class="num">8</div><div class="tx"><span class="kicker">Mục 8</span><h2>Hiệu suất là <span>phép nhân</span></h2><div class="lead">Trước khi chọn cách tác động, phải chẩn đoán đúng: kết quả chưa có là do thiếu <b>M (muốn làm)</b>, thiếu <b>A (biết làm)</b>, hay vấn đề nằm ở <b>O (hệ thống)</b>?</div></div></div>
+  <div class="formula">P = M × A × O<small>Hiệu suất = Động lực × Năng lực × Tổ chức</small></div>
+  <div class="fx">
+    <div class="f"><div class="L">M</div><span class="os">Motivation · Muốn làm</span><p>Will do. Phần chìm — không đo trực tiếp được. Coaching <b>giải phóng</b> M.</p></div>
+    <div class="op">×</div>
+    <div class="f"><div class="L">A</div><span class="os">Ability · Biết làm</span><p>Can do / Learn to do. Training <b>phát triển</b> A.</p></div>
+    <div class="op">×</div>
+    <div class="f"><div class="L">O</div><span class="os">Tổ chức / Cơ hội</span><p>Hạ tầng, dữ liệu, bộ máy, phần mềm — có thể là AI. <span class="unsure">(chưa chắc: một nguồn ghi O = "Tổ chức", một nguồn ghi "Cơ hội"; slide gốc chưa xác nhận)</span></p></div>
+  </div>
+  <div class="note"><b>Dấu nhân:</b> một thừa số bằng 0 thì kết quả bằng 0. Người giỏi mấy mà không muốn làm → 0; muốn làm mấy mà hệ thống không cho làm → 0.</div>
+  <div class="two">
+    <div class="a"><div class="os">Training (Đào tạo)</div><p>Phát triển <b>Ability</b> — năng lực chuyên môn. Dùng khi người ta <b>chưa biết làm</b>.</p></div>
+    <div class="b"><div class="os">Coaching (Huấn luyện)</div><p>Giải phóng <b>Motivation</b> — động lực bên trong. Dùng khi người ta <b>biết làm mà chưa muốn làm</b>; "enable" vì tin con người vốn có "vàng bên trong".</p></div>
+  </div>
+  <div class="vd"><span class="l">Lời giảng</span>Coaching <b>không thay</b> training — hai thứ sống song song; cùng một người, lúc này coaching, lúc kia training. Động lực không đo trực tiếp được: quan sát <b>pattern hành vi</b>, thu thập dữ liệu (lý do nghỉ việc, từ ngữ hay dùng…).</div>
+  <div class="qgrid">
+    <div class="quote">"Nếu biết làm mà không muốn làm thì phải xử lý kiểu khác."<b>— Lời giảng</b></div>
+    <div class="quote">"Coaching không thay training, và training phải sống cùng coaching."<b>— Lời giảng</b></div>
+    <div class="quote">"Tìm đúng cái chìa khóa ra để mở khóa thôi."<b>— Lời giảng</b></div>
+  </div>
+
+  <div class="sec"><div class="num">9</div><div class="tx"><span class="kicker">Mục 9</span><h2>Case Brock Kelly — <span>Facing the Giants</span></h2><div class="lead">Một clip phim cho thấy: năng lực không đổi, chỉ cần động lực được khai mở, kết quả nhân lên gấp 10.</div></div></div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span> Brock Kelly — đội bóng thua liên tục</div>
+    <div class="rw"><div class="k">Bài toán</div><div class="v">Đội thua liên tục, tinh thần đi xuống. Đội trưởng Brock tiêu cực: "đối thủ mạnh hơn". Lượt tập 1 (bò cõng người): <b>giao 10 yard thì làm đúng 10</b> — có sức nhưng thiếu động lực.</div></div>
+    <div class="rw"><div class="k">Cách xử lý</div><div class="v">HLV <b>bịt mắt</b> Brock, cho <b>cõng Jeremy</b> trên lưng, yêu cầu "give me your best", không cho bỏ cuộc. <span class="mic">LỜI GIẢNG</span>Thầy đổi lời nói từ <b>vấn đề</b> sang <b>mục tiêu</b>, khích lệ từng bước, "Brock, I need you".</div></div>
+    <div class="rw"><div class="k">Kết quả</div><div class="v">Brock bò hết sân <b>100 yard</b> (bò không chạm gối + cõng Jeremy). Cả đội đứng dậy: "Who's next?"</div></div>
+    <div class="rw"><div class="k les">Bài học</div><div class="v">Năng lực không đổi, <b>động lực được khai mở → kết quả ×10</b>. <span class="mic">LỜI GIẢNG</span>Vòng lặp tích cực lan từ 1 cá nhân (champion) → quick win → niềm tin đội → chuyển hóa tổ chức.</div></div>
+    <div class="rw"><div class="k">Ai nói</div><div class="v">Clip mở đầu bằng câu "Thái độ là mùi hương của trái tim, và nếu nó khó chịu thì nó sẽ bốc mùi" — cô Thủy dẫn lại khi phân tích <span class="unsure">(chưa chắc ai nói câu này trong phim)</span>.</div></div>
+  </div>
+  <div class="sub">Điều gì khiến Brock làm được? — phần nổi &amp; phần chìm</div>
+  <div class="iceberg">
+    <div class="top">
+      <div class="act"><small>Làm gì đó · hành động, hành vi</small><b>Bò không chạm gối + cõng Jeremy trên lưng</b></div>
+      <div style="font-size:22px;color:var(--red);font-weight:700;text-align:center">&rarr;</div>
+      <div class="goalbox">Để đạt kết quả, mục tiêu</div>
+    </div>
+    <div class="line"><span>PHẦN NỔI</span><span class="b">PHẦN CHÌM</span></div>
+    <div class="low">
+      <div class="will">MUỐN LÀM <i>(will do)</i></div>
+      <div style="text-align:center;font-size:11.5px;font-style:italic;color:var(--gray);margin-top:4px">được tác động, kích thích bằng tác nhân nào đó</div>
+      <div class="feed"><div>Chỉ đạo, yêu cầu</div><div>Khuyến khích, động viên</div><div>Các yếu tố tác động khác</div></div>
+      <div class="can">NĂNG LỰC THỰC HIỆN, SẴN CÓ <i>(can do)</i></div>
+    </div>
+  </div>
+  <div class="sub">Đặt bài tập lên ma trận Động lực × Năng lực</div>
+  <div class="mx">
+    <div class="ylab">Động lực ↑</div>
+    <div class="q"><div class="nm">M<small style="font-size:12px">A</small></div><div class="st">Động lực cao, năng lực thấp</div></div>
+    <div class="q hot"><div class="nm">MA</div><div class="st">Động lực cao, năng lực cao</div><div class="act">Brock, lượt 2</div></div>
+    <div class="q"><div class="nm" style="color:#999">MA</div><div class="st">Động lực thấp, năng lực thấp</div><div class="act">Đội ngũ đang thua liên tục<small>Không ai can thiệp thì trượt xuống ô thấp</small></div></div>
+    <div class="q dk"><div class="nm">A<small style="font-size:12px">M</small></div><div class="st">Năng lực cao, động lực thấp</div><div class="act">Đội bóng lượt 1 · Brock lượt 1<small>Giao 10 thì làm đúng 10</small></div></div>
+    <div></div><div class="xlab">Năng lực →</div>
+  </div>
+  <div class="sowhat"><span class="l">Kết quả của coach</span><p>Chuyển được bao nhiêu người từ <b style="color:#fff">ô đen</b> (năng lực cao, động lực thấp) sang <b style="color:var(--gold)">ô đỏ</b>.</p></div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-8-ma-tran-dong-luc-nang-luc.png" alt="Slide Ma trận Động lực và Năng lực"><figcaption><b>Slide</b>Ma trận Động lực &amp; Năng lực — ai đang ở ô nào?</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-11-dieu-gi-khien-brock.png" alt="Slide Điều gì khiến Brock làm được"><figcaption><b>Slide</b>Điều gì khiến Brock làm được?</figcaption></figure>
+  </div>
+  <div class="quote">"Thái độ là mùi hương của trái tim, và nếu nó khó chịu thì nó sẽ bốc mùi."<b>— Câu mở đầu clip, cô Thủy dẫn lại</b></div>
+
+  <div class="sec"><div class="num">10</div><div class="tx"><span class="kicker">Mục 10</span><h2>4 chân dung nhân tài &amp; <span>4 kiểu nhân sự</span></h2><div class="lead">Hai lưới để chẩn đoán đội ngũ. Lưới 1 chọn <b>hành động</b> cho từng người; lưới 2 nhìn <b>mức gắn bó</b>.</div></div></div>
+  <div class="sub">Lưới 1 · Bốn chân dung nhân tài (Năng lực × Động lực)</div>
+  <div class="mx">
+    <div class="ylab">Năng lực · Can do ↑</div>
+    <div class="q"><div class="nm">Peter</div><div class="st">Năng lực hiệu quả · Động lực dao động</div><div class="act">Khích lệ, tạo động lực<small>Motivate</small></div></div>
+    <div class="q hot"><div class="nm">Ann</div><div class="st">Năng lực hiệu quả · Động lực nhiệt tình</div><div class="act">Quy hoạch phát triển lên<small>Develop and promote</small></div></div>
+    <div class="q"><div class="nm">John</div><div class="st">Năng lực thấp · Động lực thấp</div><div class="act">Xem xét dừng hợp tác<small>Consider parting ways</small></div></div>
+    <div class="q"><div class="nm">Andrew</div><div class="st">Năng lực thấp · Động lực nhiệt tình</div><div class="act">Đào tạo, kèm cặp<small>Train and coach</small></div></div>
+    <div></div><div class="xlab">Động lực · Will do →</div>
+  </div>
+  <div class="sub">Lưới 2 · Bốn kiểu nhân sự (Đóng góp × Ý định nghỉ việc)</div>
+  <div class="mx">
+    <div class="ylab">Đóng góp, tham gia ↑</div>
+    <div class="q hot"><div class="nm">Labrador</div><div class="st"><i>Chú chó trung thành.</i> Cam kết với công ty, yêu công việc, có trách nhiệm; trung thành, hài lòng, có ý thức đóng góp để công ty phát triển.</div></div>
+    <div class="q dk"><div class="nm">Treasure-hunter</div><div class="st"><i>Người săn kho báu.</i> Có năng lực, trách nhiệm, đóng góp — nhưng luôn tìm cơ hội mới, muốn phát triển hơn, mong đợi thách thức mới.</div></div>
+    <div class="q"><div class="nm">Vampires</div><div class="st"><i>Ma cà rồng.</i> Không còn nhiệt huyết nhưng định ở lại trong mọi hoàn cảnh; tiêu sản, gây ảnh hưởng tiêu cực cho tổ chức.</div></div>
+    <div class="q"><div class="nm" style="color:var(--ink)">Bored dinner-guest</div><div class="st"><i>Vị khách chán bữa tiệc.</i> Không còn nhiệt huyết; trong đầu coi như đã bỏ tổ chức, như người khách chờ tới khi tìm được việc mới.</div></div>
+    <div></div><div class="xlab">Có ý định nghỉ việc →</div>
+  </div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-9-bon-chan-dung-nhan-tai.png" alt="Slide Bốn chân dung nhân tài"><figcaption><b>Slide</b>Bốn chân dung nhân tài</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-10-bon-kieu-nhan-su.png" alt="Slide Bốn kiểu nhân sự"><figcaption><b>Slide</b>Bốn kiểu nhân sự theo đóng góp và ý định nghỉ việc</figcaption></figure>
+  </div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span> Bảng nhóm 3 — chị Hiền: gom cả buổi vào một trang</div>
+    <div class="rw"><div class="k">Bài toán</div><div class="v">Nhóm được giao vẽ lại cách hiểu của mình về hiệu suất, coaching và phổ Push ↔ Pull.</div></div>
+    <div class="rw"><div class="k">Cách xử lý</div><div class="v"><b>Performance = Motivation (COACH) × A (TRAIN) × Organization support / AI</b> · P = Will do × Can do / Learn to do · Will do ← <b>Enable</b> ← chìa khóa "Find" ← triết lý <i>"people are naturally creative, resourceful, whole"</i> · Why ← Do → How · Soul (Trust, Belief, Faith) ← Win → Brain (Action, Try, Learn) · Pull = Non Direct ↔ Push = Direct (Captain), dải Help – Ask – Direct – Advice – Solve – Tell.</div></div>
+    <div class="rw"><div class="k les">Bài học</div><div class="v">Con người vốn đầy đủ — việc của lãnh đạo là <b>tìm chìa khóa để enable</b>, không phải nhồi. Thắng cần cả "Soul" (niềm tin) lẫn "Brain" (hành động – thử – học).</div></div>
+    <div class="rw"><div class="k">Ai nói</div><div class="v">Nhóm 3, chị Hiền trình bày trên bảng.</div></div>
+  </div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-19-nhom3-performance-coach.png" alt="Bảng nhóm 3 chị Hiền"><figcaption><b>Bảng nhóm</b>Nhóm 3 – chị Hiền: Performance = Motivation × A × Organization support</figcaption></figure>
+
+  <!-- ================= PHẦN 4 ================= -->
+  <div class="partband"><span class="pn">Phần ④</span> Phong cách: S1–S4 · Managing → Coaching · Push ↔ Pull</div>
+
+  <div class="sec"><div class="num">11</div><div class="tx"><span class="kicker">Mục 11</span><h2>Lãnh đạo <span>theo tình huống</span></h2><div class="lead">Situational Leadership: hai trục <b>Directive</b> (chỉ đạo, yêu cầu) × <b>Supportive</b> (khuyến khích, hỗ trợ, huấn luyện, kèm cặp). Cùng một sếp, bốn cách dẫn.</div></div></div>
+  <div class="mx">
+    <div class="ylab">Directive · Chỉ đạo ↑</div>
+    <div class="q hot"><div class="nm">S1 Chỉ đạo</div><div class="st">Chỉ đạo cao · Hỗ trợ thấp</div><div class="act">Andrew → S1</div></div>
+    <div class="q dk"><div class="nm">S2 Huấn luyện</div><div class="st">Chỉ đạo cao · Hỗ trợ cao</div><div class="act">John → S2</div></div>
+    <div class="q dk"><div class="nm">S4 Ủy quyền</div><div class="st">Chỉ đạo thấp · Hỗ trợ thấp</div><div class="act">Ann → S4</div></div>
+    <div class="q hot"><div class="nm">S3 Hỗ trợ</div><div class="st">Chỉ đạo thấp · Hỗ trợ cao</div><div class="act">Peter → S3</div></div>
+    <div></div><div class="xlab">Supportive · Hỗ trợ →</div>
+  </div>
+  <div class="two" style="margin-top:10px">
+    <div class="b"><div class="os">Trục dọc cao</div><p><i>Can not do goal or task without direction</i> — không thể thực hiện mục tiêu, tác nghiệp mà không có sự chỉ dẫn.</p></div>
+    <div class="a"><div class="os">Trục dọc thấp</div><p><i>Can do goal or task without direction</i> — có thể thực hiện mục tiêu, tác nghiệp mà không có chỉ dẫn.</p></div>
+  </div>
+  <div class="note">Trục ngang: phía trái = <b>có khả năng tự tạo động lực cao</b>; phía phải = <b>cần sự khuyến khích, khích lệ</b>.</div>
+  <div class="vd"><span class="l">Lời giảng</span>Không dùng một phong cách cho mọi người, mọi bối cảnh. Người đủ năng lực + động lực: chỉ cần <b>giao ý nghĩa, giao quyền, giao mục tiêu</b>. "Leader, sometimes manager, sometimes coach."</div>
+  <figure class="sl"><img loading="lazy" src="slides/so-do-12-situational-leadership.png" alt="Slide Situational Leadership"><figcaption><b>Slide</b>Situational Leadership: lãnh đạo theo tình huống — cùng một sếp, bốn cách dẫn</figcaption></figure>
+
+  <div class="sec"><div class="num">12</div><div class="tx"><span class="kicker">Mục 12</span><h2>Từ Managing <span>sang Coaching</span></h2><div class="lead">From telling to asking — sáu điểm trên một đường cong. Càng sang phải, lãnh đạo càng ít "nói hộ", nhân viên càng tự giải quyết vấn đề của chính mình.</div></div></div>
+  <div class="chain">
+    <div class="oc" style="background:#2B2B2B"><span class="os" style="color:#fff">Bảo cần làm gì</span><p style="color:#ccc">Telling what to do</p></div><div class="arr">&rarr;</div>
+    <div class="oc" style="background:#2B2B2B"><span class="os" style="color:#fff">Giải quyết thay</span><p style="color:#ccc">Solving someone's problem</p></div><div class="arr">&rarr;</div>
+    <div class="oc" style="background:#5C5552"><span class="os" style="color:#fff">Cho lời khuyên</span><p style="color:#ddd">Giving advice</p></div><div class="arr">&rarr;</div>
+    <div class="oc" style="background:#5C5552"><span class="os" style="color:#fff">Định hướng (gợi ý)</span><p style="color:#ddd">Offering guidance</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">Đặt câu hỏi</span><p>Asking questions</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">Giúp tự giải quyết</span><p>Helping another solve their own problems</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:10px">
+    <div class="card dark"><h3 style="color:var(--ink)">Telling (Directive)</h3><p>Bảo người khác cần làm gì · Giải quyết vấn đề thay.</p></div>
+    <div class="card"><h3 style="color:#5C5552">Mentoring (Kèm cặp)</h3><p>Cho lời khuyên · Định hướng, gợi ý.</p></div>
+    <div class="card red"><h3>Asking (Non-directive)</h3><p>Đặt câu hỏi · Giúp người khác tự giải quyết vấn đề.</p></div>
+  </div>
+  <div class="vd"><span class="l">Lời giảng</span>Coaching luôn bắt đầu từ <b>hiện trạng (Reality)</b> — dựng hiện trạng rồi mới tới tương lai. Đích: <b>ngắn hạn là performance, dài hạn là independence</b> (người kia tự giải quyết được vấn đề của chính mình).</div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-14-tu-telling-toi-asking.png" alt="Slide Lãnh đạo theo tình huống from telling to asking"><figcaption><b>Slide</b>Managing → Coaching: from telling to asking</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-16-telling-mentoring-asking.png" alt="Slide Telling Mentoring Asking"><figcaption><b>Slide</b>From telling, through mentoring, to asking</figcaption></figure>
+  </div>
+  <div class="qgrid">
+    <div class="quote">"Coaching: ngắn hạn là performance, dài hạn là independence."<b>— Lời giảng</b></div>
+    <div class="quote">"Người ta sẽ tự tìm thấy giải pháp của chính mình, mà không phải giải pháp người khác đưa cho họ."<b>— Lời giảng</b></div>
+    <div class="quote">"Chúng ta sẽ không đối xử với coaching như một kỹ năng, mà là một nhận thức sâu sắc – một phong cách quản trị."<b>— Lời giảng</b></div>
+  </div>
+
+  <div class="sec"><div class="num">13</div><div class="tx"><span class="kicker">Mục 13</span><h2>Push <span>↔</span> Pull — <span>khi nào dùng gì?</span></h2><div class="lead">Hai cực của hội thoại huấn luyện. Không cực nào sai — sai là dùng nhầm bối cảnh. Hội thoại hằng ngày của lãnh đạo đang nghiêng về Push, nên phải có ý thức thực hành dịch sang Pull.</div></div></div>
+  <div class="two">
+    <div class="b"><div class="os">1 · Push (Directive) — phong cách chỉ đạo</div><p>Lãnh đạo là trọng tâm, người dẫn dắt giải quyết vấn đề, trực tiếp can thiệp và cung cấp giải pháp.</p><p>Phù hợp khi: cần <b>kết quả nhanh</b>; nhân viên <b>chưa có nhiều kinh nghiệm</b> hoặc chưa có kỹ năng tự xử lý; vấn đề <b>chưa có tiền lệ, khó</b>.</p>
+      <div class="vd"><span class="l">Ví dụ</span>Sự cố khủng hoảng truyền thông, sự cố tai nạn lao động, phòng chống Covid…</div></div>
+    <div class="a"><div class="os">2 · Pull (Non-directive) — chỉ dẫn, không chỉ thị</div><p>Lãnh đạo khuyến khích nhân viên <b>tự khám phá</b> và giải quyết vấn đề.</p><p>Tập trung <b>lắng nghe và khơi gợi</b>; phù hợp để phát triển lâu dài, trao quyền cho nhân viên.</p>
+      <div class="vd"><span class="l">Ví dụ</span>Lập kế hoạch tăng trưởng KPI bán hàng, triển khai các hoạt động gắn kết đội ngũ, tạo động lực cho đội ngũ…</div></div>
+  </div>
+  <div class="scroll" style="margin-top:12px">
+    <table class="tbl">
+      <tr><th>Tiêu chí</th><th>Push (Managing / Directing)</th><th>Pull (Coaching / Asking)</th></tr>
+      <tr><td class="a">Phong cách</td><td>Chỉ đạo, mệnh lệnh, áp đặt</td><td>Chỉ dẫn, khơi gợi, không chỉ thị</td></tr>
+      <tr><td class="a">Trọng tâm</td><td>Lãnh đạo làm trung tâm, trực tiếp giải quyết</td><td>Nhân viên làm trung tâm, tự khám phá giải pháp</td></tr>
+      <tr><td class="a">Phương pháp</td><td>Bảo người khác làm gì (Telling), cho lời khuyên</td><td>Đặt câu hỏi (Asking), lắng nghe và định hướng</td></tr>
+      <tr><td class="a">Bối cảnh áp dụng</td><td>Cần kết quả gấp, sự cố khủng hoảng, việc chưa tiền lệ</td><td>Phát triển dài hạn, giao quyền, lập kế hoạch tăng trưởng</td></tr>
+      <tr><td class="a">Mục đích cuối</td><td>Đạt performance ngắn hạn</td><td class="hl"><b>Performance ngắn hạn &amp; Độc lập (Independence) dài hạn</b></td></tr>
+    </table>
+  </div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-15-push-sang-pull.png" alt="Slide Push sang Pull"><figcaption><b>Slide</b>Hội thoại huấn luyện: dịch chuyển từ Push sang Pull</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-17-push-pull-managing-coaching.png" alt="Slide Push Pull Managing Coaching"><figcaption><b>Slide</b>Push = giải quyết thay · Pull = giúp người khác tự giải quyết</figcaption></figure>
+  </div>
+
+  <div class="sub">Phổ hội thoại: Push · Ở giữa · Pull (chi tiết 13 nấc học ở Buổi 2)</div>
+  <div class="spec">
+    <div class="grp push"><div class="h">Push</div><span class="chip">Chỉ thị</span><span class="chip">Chỉ bảo</span><span class="chip">Hướng dẫn</span><span class="chip">Cho lời khuyên</span></div>
+    <div class="grp mid"><div class="h">Ở giữa</div><span class="chip">Định hướng</span><span class="chip">Phản hồi</span><span class="chip">Gợi ý</span></div>
+    <div class="grp pull"><div class="h">Pull</div><span class="chip">Hỏi để nâng nhận thức</span><span class="chip">Tóm lược</span><span class="chip">Diễn đạt lại</span><span class="chip">Phản chiếu</span><span class="chip">Lắng nghe để hiểu</span><span class="chip">Đi theo mối quan tâm</span></div>
+  </div>
+  <div class="note"><b>Nguyên tắc nhận diện:</b> xác định nấc theo <b>chức năng</b> câu nói, không theo hình thức — câu có dấu hỏi chưa chắc là Hỏi; câu mở "tóm lại" chưa chắc là Tóm lược.</div>
+  <div class="figrow">
+    <figure class="sl"><img loading="lazy" src="slides/so-do-18-phan-biet-tinh-huong-hoi-thoai.png" alt="Slide Phân biệt các tình huống hội thoại huấn luyện"><figcaption><b>Bài tập</b>Phân biệt các tình huống hội thoại huấn luyện (đề)</figcaption></figure>
+    <figure class="sl"><img loading="lazy" src="slides/so-do-18b-phan-biet-tinh-huong-dap-an.png" alt="Slide Phân biệt tình huống hội thoại - đáp án"><figcaption><b>Đáp án</b>Xếp vào Push · Ở giữa · Pull</figcaption></figure>
+  </div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span> Bài tập: CEO Hà – GĐKD Tuấn (công ty Hưng Phát)</div>
+    <div class="rw"><div class="k">Bài toán</div><div class="v">Công ty Hưng Phát doanh thu 620 tỷ. Đại lý Phát Đạt — chiếm <b>12% doanh thu</b> — chuyển sang đối thủ; <b>2 trưởng nhóm xin nghỉ</b>. CEO Hà nói chuyện với GĐKD Tuấn qua 15 lượt lời; học viên gắn nhãn từng lượt vào phổ hội thoại.</div></div>
+    <div class="rw"><div class="k">Cách xử lý</div><div class="v">Đáp án trợ lý đề xuất <span class="unsure">(chưa chắc — chị Vân đã nhận, chưa đối chiếu đáp án giảng viên)</span>:
+      <div class="dlg">
+        <span class="U"><b>1</b>Lắng nghe để hiểu</span><span class="U"><b>2</b>Diễn đạt lại</span><span class="U"><b>3</b>Phản chiếu</span><span class="U"><b>4</b>Đi theo mối quan tâm</span><span class="U"><b>5</b>Hỏi nâng nhận thức</span>
+        <span class="P"><b>6</b>Chỉ bảo</span><span class="P"><b>7</b>Chỉ bảo đội lốt hỏi</span><span class="M"><b>8</b>Phản hồi</span><span class="P"><b>9</b>Hướng dẫn</span><span class="P"><b>10</b>Cho lời khuyên</span>
+        <span class="M"><b>11</b>Định hướng</span><span class="M"><b>12</b>Gợi ý</span><span class="U"><b>13</b>Tóm lược</span><span class="P"><b>14</b>Chỉ bảo (bẫy "tóm lại")</span><span class="P"><b>15</b>Chỉ thị</span>
+      </div></div></div>
+    <div class="rw"><div class="k les">Bài học</div><div class="v"><b>Pull ở đầu</b> (lượt 1–5) → Tuấn mở lòng, tự nói ra gốc vấn đề. <b>Push ở lượt 6–7</b> → Tuấn khép lại. Lượt 8 — <b>Phản hồi về chính hành vi của mình</b> — là điểm xoay.</div></div>
+    <div class="rw"><div class="k">Bẫy cần nhớ</div><div class="v">Hỏi câu đã gài sẵn lời giải ("Anh có định giao cho Long không?") = <b>Chỉ bảo đội lốt câu hỏi</b> → người kia chỉ "em sẽ tính". "Tóm lại…" rồi đưa quyết định mới của mình = <b>Chỉ bảo</b>, không phải Tóm lược — cướp quyền tự chủ.</div></div>
+  </div>
+  <div class="note">Video <b>Cáo và Cú</b> (khai vấn là gì) — mổ theo GROW ở <a href="buoi-2.html" style="color:var(--red)">Buổi 2</a>.</div>
+
+  <!-- ================= WORKFLOW ================= -->
+  <div class="partband"><span class="pn">Học xong</span> Làm được gì — Workflow chẩn đoán trước mỗi cuộc nói chuyện</div>
+  <ol class="steps" style="margin-top:12px">
+    <li><div><b>Soi bối cảnh</b><span>Có yếu tố TUNA / chưa tiền lệ / khủng hoảng không? → quyết định mức Push được phép.</span></div></li>
+    <li><div><b>Soi mũ của mình</b><span>Mình đang bỏ trống mũ nào (P/O/L/C/E)? Vấn đề có phải do <b>O</b> (hệ thống) chứ không phải do người?</span></div></li>
+    <li><div><b>Chẩn đoán từng người</b><span>Thiếu M hay thiếu A? Đặt vào ma trận Ann / Peter / Andrew / John → chọn Training hay Coaching.</span></div></li>
+    <li><div><b>Chọn phong cách S1–S4</b><span>Theo đúng người đó, ở đúng việc đó — không một phong cách cho tất cả.</span></div></li>
+    <li><div><b>Chọn nấc hội thoại</b><span>Gấp / khủng hoảng → Push (Chỉ thị, Hướng dẫn). Phát triển dài hạn → dịch về Pull, bắt đầu từ hiện trạng.</span></div></li>
+    <li><div><b>Kiểm tra câu nói theo chức năng</b><span>Tránh hỏi gài, tránh "tóm lại" áp đặt.</span></div></li>
+    <li><div><b>Nhắm đích kép</b><span>Performance ngắn hạn + independence dài hạn; lặp lại hằng ngày cho đến khi thành thói quen → văn hóa.</span></div></li>
+  </ol>
+  <div class="sub">Việc làm ngay sau buổi 1</div>
+  <div class="grid g3">
+    <div class="card red"><h3>Soi chính mình</h3><p>Xem lại phổ hội thoại, tự đánh dấu những nấc mình hay dùng nhất trong tuần (giảng viên giao cuối buổi sáng).</p></div>
+    <div class="card red"><h3>Chẩn đoán đội</h3><p>Xếp từng người vào ma trận Động lực × Năng lực, ghi rõ vấn đề là "Muốn làm" hay "Biết làm" rồi mới chọn Coaching hay Training.</p></div>
+    <div class="card red"><h3>Trước mỗi 1-1</h3><p>Định vị vai (manager hay coach) và mục đích; bắt đầu bằng hiện trạng, thử dịch ít nhất một bước từ Push sang Pull.</p></div>
+  </div>
+
+  <!-- ================= NGUYÊN TẮC ================= -->
+  <div class="partband"><span class="pn">Nguyên tắc</span> Vận dụng — và khi nào KHÔNG dùng</div>
+  <div class="scroll" style="margin-top:12px">
+    <table class="tbl">
+      <tr><th>Đừng làm</th><th>Vì sao</th><th>Làm thay</th></tr>
+      <tr><td class="a">Chỉ đội mũ E/C, chạy sự cố cả ngày</td><td>Bỏ trống P, O, L → tổ chức khập khiễng, vòng luẩn quẩn "bận → không đào tạo → sự cố → càng bận" <span class="mic">LỜI GIẢNG</span></td><td>Làm xong P, O rồi dồn sức cho L.</td></tr>
+      <tr><td class="a">Push "cố lên" với người chưa biết làm</td><td>Thiếu A thì động viên không ra kết quả <span class="mic">LỜI GIẢNG</span></td><td>Training, kèm cặp (Andrew → S1).</td></tr>
+      <tr><td class="a">Đào tạo thêm cho người biết làm mà không muốn làm</td><td>Vấn đề là M, không phải A</td><td>Coaching, khơi động lực (Peter → S3).</td></tr>
+      <tr><td class="a">Đổ lỗi cho người khi vấn đề thuộc O</td><td>Hệ thống không cho làm thì P = 0 dù M, A đủ</td><td>Sửa hạ tầng, quy trình, dữ liệu trước.</td></tr>
+      <tr><td class="a">Dùng 1 phong cách cho mọi người, mọi bối cảnh</td><td>Trái Situational Leadership</td><td>Chọn S1–S4 theo từng người.</td></tr>
+      <tr><td class="a">Pull khi đang khủng hoảng</td><td>Cần kết quả nhanh, việc chưa tiền lệ</td><td>Push (Chỉ thị, Hướng dẫn) — xong khủng hoảng mới quay lại Pull.</td></tr>
+      <tr><td class="a">Hỏi câu đã gài sẵn lời giải</td><td>Là Chỉ bảo đội lốt câu hỏi → người kia khép lại</td><td>Hỏi khi mình thật sự không biết trước câu trả lời.</td></tr>
+      <tr><td class="a">"Tóm lại…" rồi đưa quyết định của mình</td><td>Là Chỉ bảo, cướp quyền tự chủ</td><td>Tóm lược = gom ý <b>của người kia</b>, không thêm ý mới.</td></tr>
+      <tr><td class="a">Coi coaching là kỹ năng học 1 lớp là xong</td><td>Coaching là triết lý; văn hóa mất nhiều năm <span class="mic">LỜI GIẢNG</span></td><td>Thực hành hằng ngày → thói quen → DNA.</td></tr>
+      <tr><td class="a">Hội thoại bắt lỗi</td><td>Coaching tập trung phản hồi, định hướng, enable <span class="mic">LỜI GIẢNG</span></td><td>Phản hồi xây dựng, an toàn tâm lý.</td></tr>
+    </table>
+  </div>
+
+  <!-- ================= TRÍCH ================= -->
+  <div class="sub">Câu trích giữ lại (theo ghi âm, chép lời máy — có thể lệch vài chữ)</div>
+  <div class="qgrid">
+    <div class="quote">"Chúng ta đang ở trong một bối cảnh chơi mới – luật chơi mới, tiêu chuẩn chơi mới, cách thức chơi mới."<b>— Lời giảng · TUNA</b></div>
+    <div class="quote">"Chúng ta sẽ không dùng từ training, đào tạo; chúng ta dùng từ huấn luyện – coaching."<b>— Lời giảng</b></div>
+    <div class="quote">"Leader, sometimes manager, sometimes coach."<b>— Lời giảng · Lãnh đạo tình huống</b></div>
+  </div>
+
+  <div class="rutlabel">Đúc rút của tôi — Buổi 1<small>Bấm vào ô bên dưới và gõ suy nghĩ/đúc rút của bạn. Nội dung tự lưu trên trình duyệt này. Muốn đưa lên bản chung cho mọi người xem, bấm nút "Tải bản đã sửa" (góc phải dưới) rồi gửi lại cho trợ lý.</small></div>
+  <div class="myrut" contenteditable="true" data-key="nldhl-buoi-1-rut" data-ph="Bấm vào đây và gõ đúc rút của bạn cho Buổi 1…"></div>
+
+  <div class="nav" style="margin-top:22px"><a class="home" href="ban-do-tong.html">&larr; Bản đồ tổng</a><a href="buoi-2.html">Buổi 2: Nói thế nào &rarr;</a></div>
+  <footer><span class="b">XLEADER ACADEMY</span><span>Buổi 1 — Vì sao &amp; Chẩn đoán</span><span>Nhà Lãnh đạo Huấn luyện</span></footer>
+</div>
+<div class="savebar">
+  <button class="g" onclick="rutClear()">Xóa đúc rút</button>
+  <button onclick="rutDownload()">&darr; Tải bản đã sửa</button>
+</div>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('.myrut');
+  boxes.forEach(function(b){
+    var k=b.getAttribute('data-key');
+    try{var v=localStorage.getItem(k); if(v!==null) b.innerHTML=v;}catch(e){}
+    b.addEventListener('input',function(){try{localStorage.setItem(k,b.innerHTML);}catch(e){}});
+  });
+  window.rutClear=function(){ if(confirm('Xóa toàn bộ đúc rút của bạn trên trang này?')){ boxes.forEach(function(b){ b.innerHTML=''; try{localStorage.removeItem(b.getAttribute('data-key'));}catch(e){} }); } };
+  window.rutDownload=function(){
+    var clone=document.documentElement.cloneNode(true);
+    var sb=clone.querySelector('.savebar'); if(sb) sb.remove();
+    var sc=clone.querySelector('script'); if(sc) sc.remove();
+    clone.querySelectorAll('.myrut').forEach(function(b){ b.setAttribute('data-saved','1'); });
+    var html='<!DOCTYPE html>\n'+clone.outerHTML;
+    var blob=new Blob([html],{type:'text/html;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download='Buoi-1 (da them duc rut).html';
+    document.body.appendChild(a); a.click(); setTimeout(function(){a.remove();URL.revokeObjectURL(a.href);},100);
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buổi 2 — Nói thế nào | Nhà Lãnh đạo Huấn luyện | XLEADER ACADEMY</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C22620;--gold:#D4AF37;--ink:#1A1A1A;--gray:#595959;--lgray:#F2F2F2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Aptos Display','Segoe UI',Arial,sans-serif;background:#fff;color:var(--ink);padding:0 0 40px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+h1,h2,h3,.os{font-family:'Oswald','Bahnschrift','Arial Narrow',sans-serif}
+.hero{background:linear-gradient(135deg,#A81E19,var(--red) 55%,#D93832);color:#fff;padding:30px 0 26px;margin-bottom:18px}
+.hero .brand{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-family:'Oswald','Bahnschrift';font-weight:600;margin-bottom:8px}
+.hero .htag{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 11px;margin-bottom:10px}
+.hero h1{font-size:29px;font-weight:700;text-transform:uppercase;line-height:1.2}
+.hero h1 span{color:var(--gold);font-size:14px;display:block;letter-spacing:.16em;margin-bottom:5px}
+.hero p{margin-top:10px;font-size:14px;color:rgba(255,255,255,.93);max-width:980px;line-height:1.55}
+.nav{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:8px}
+.nav a{font-family:'Oswald','Bahnschrift';font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);border:1px solid var(--red);padding:7px 12px;text-decoration:none}
+.nav a:hover{background:var(--red);color:#fff}
+.nav a.home{background:var(--ink);border-color:var(--ink);color:#fff}
+.sec{display:flex;gap:15px;align-items:flex-start;margin:44px 0 14px;padding-top:20px;border-top:3px solid var(--ink)}
+.sec .num{flex:none;width:50px;height:50px;background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sec .tx{flex:1;padding-top:1px}
+.sec .kicker{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:2px}
+.sec h2{font-size:25px;font-weight:700;text-transform:uppercase;color:var(--ink);line-height:1.14}
+.sec h2 span{color:var(--red)}
+.sec .lead{font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55;max-width:920px}
+.sub{font-family:'Oswald','Bahnschrift';font-size:15.5px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--ink);border-left:5px solid var(--gold);background:var(--lgray);padding:8px 14px;margin:20px 0 11px}
+.partband{background:var(--red);color:#fff;padding:13px 18px;margin:38px 0 4px;font-family:'Oswald','Bahnschrift';font-weight:700;text-transform:uppercase;font-size:16.5px;letter-spacing:.04em;display:flex;align-items:center;gap:12px;line-height:1.2}
+.partband .pn{flex:none;font-size:11.5px;background:#fff;color:var(--red);padding:3px 11px;letter-spacing:.12em}
+.rutlabel{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:30px 0 7px;padding-top:16px;border-top:3px solid var(--gold)}
+.rutlabel small{display:block;font-family:'Aptos Display','Segoe UI',Arial;font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--gray);margin-top:3px}
+.myrut{border:2px dashed var(--gold);background:#FFFDF3;padding:15px 17px;margin:0 0 8px;min-height:70px;font-size:13.5px;line-height:1.65;color:var(--ink);outline:none}
+.myrut:empty:before{content:attr(data-ph);color:#B58900;font-style:italic}
+.myrut:focus{border:2px solid var(--red);background:#fff}
+.savebar{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;gap:8px}
+.savebar button{font-family:'Oswald','Bahnschrift';font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--red);padding:11px 15px;cursor:pointer;color:#fff;background:var(--red)}
+.savebar button.g{background:#fff;color:var(--ink);border-color:var(--ink)}
+@media print{.savebar{display:none}.myrut{border:1px solid #ccc;background:#fff}.rutlabel{border-top-color:#ccc}}
+.banner{background:var(--ink);color:#fff;padding:16px 20px;border-left:6px solid var(--gold)}
+.banner .os{font-size:16px;font-weight:600;text-transform:uppercase;color:var(--gold);line-height:1.3}
+.banner p{font-size:12.8px;color:rgba(255,255,255,.9);margin-top:5px;line-height:1.55}
+.grid{display:grid;gap:13px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid #E2E2E2;border-top:4px solid var(--gold);padding:13px 15px;background:#fff}
+.card.red{border-top-color:var(--red)}
+.card h3{font-size:14.5px;font-weight:600;text-transform:uppercase;color:var(--red);line-height:1.3}
+.card .role{display:inline-block;font-family:'Oswald','Bahnschrift';font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 9px;margin:7px 0}
+.card p,.card li{font-size:12.4px;color:var(--gray);line-height:1.5}
+.card p+p{margin-top:5px}
+.card ul{padding-left:17px;margin-top:5px}
+.card b{color:var(--ink)}
+.two{display:flex;gap:12px;flex-wrap:wrap}
+.two>div{flex:1;min-width:230px;border:1px solid #E2E2E2;padding:14px 16px}
+.two .a{border-left:5px solid var(--gold)}.two .b{border-left:5px solid var(--red)}
+.two .os{font-size:14.5px;font-weight:600;text-transform:uppercase;color:var(--ink)}
+.two p,.two li{font-size:12.2px;color:var(--gray);margin-top:6px;line-height:1.52}
+.two ul{padding-left:17px}
+.chain{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap}
+.chain .oc{flex:1;min-width:120px;border:1px solid #E2E2E2;border-bottom:4px solid var(--gold);padding:11px 10px}
+.chain .oc.red{border-bottom-color:var(--red);background:#FCF3F2}
+.chain .oc .os{font-size:12px;font-weight:600;text-transform:uppercase;color:var(--red);text-align:center;display:block}
+.chain .oc p{font-size:11px;color:var(--gray);margin-top:4px;line-height:1.38;text-align:center}
+.chain .arr{display:flex;align-items:center;font-size:18px;color:var(--gold);font-weight:700}
+.tbl{width:100%;border-collapse:collapse;font-size:12.4px}
+.tbl th,.tbl td{border:1px solid #E2E2E2;padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45}
+.tbl th{background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:600;text-transform:uppercase;font-size:11px}
+.tbl td.a{color:#fff;font-weight:600;background:var(--ink);font-family:'Oswald','Bahnschrift';text-transform:uppercase;font-size:11.5px}
+.tbl td.hl{border:2px solid var(--red);background:#FCF3F2;color:var(--ink)}
+.tbl td.hl b{color:var(--red)}
+.scroll{overflow-x:auto}
+.quote{border-left:5px solid var(--gold);padding:10px 16px;margin:10px 0;font-size:13.5px;color:var(--ink);font-style:italic;line-height:1.6;background:#FBF6E4}
+.quote b{color:var(--red);font-style:normal;font-family:'Oswald','Bahnschrift';font-size:11.5px;text-transform:uppercase;display:block;margin-top:5px}
+.sowhat{background:var(--ink);color:#fff;border-left:6px solid var(--gold);padding:13px 18px;margin:12px 0}
+.sowhat .l{font-family:'Oswald','Bahnschrift';font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:5px}
+.sowhat p{font-size:12.8px;color:rgba(255,255,255,.92);line-height:1.6}
+.note{border-left:5px solid var(--gold);background:#FBF6E4;padding:11px 15px;margin:10px 0;font-size:12.7px;color:var(--ink);line-height:1.6}
+.note b{color:var(--red)}
+.vd{display:block;margin:10px 0;padding:9px 14px 9px 13px;border-left:3px solid var(--gold);background:#FBF6E4;font-style:italic;font-size:12.4px;color:#4A4A4A;line-height:1.58}
+.vd .l{font-style:normal;font-family:'Oswald','Bahnschrift';font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red);display:inline-block;margin-right:7px}
+.vd b{color:var(--ink)}
+.mic{display:inline-block;font-style:normal;font-size:9.5px;font-family:'Oswald','Bahnschrift';font-weight:600;letter-spacing:.1em;background:var(--gold);color:var(--ink);padding:1px 6px;margin-right:5px;vertical-align:1px}
+.unsure{color:#9A6B00;font-style:italic;font-size:.95em}
+figure{margin:14px 0;border:1px solid #E2E2E2;padding:8px;background:#fff}
+figure img{display:block;max-width:min(100%,900px);height:auto;margin:0 auto}
+figcaption{font-size:11.5px;color:var(--gray);margin-top:6px;line-height:1.45}
+figcaption b{color:var(--red);font-family:'Oswald','Bahnschrift';font-weight:600;letter-spacing:.04em}
+/* case: Bài toán ↔ Cách xử lý ↔ Bài học */
+.case{border:1px solid #E2E2E2;border-left:6px solid var(--red);margin:14px 0;background:#fff}
+.case .ch{font-family:'Oswald','Bahnschrift';font-size:14.5px;font-weight:600;text-transform:uppercase;padding:9px 14px;background:var(--lgray);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.case .ch .tg{font-size:10px;letter-spacing:.12em;background:var(--red);color:#fff;padding:2px 8px}
+.case .ch .who{font-family:'Aptos Display','Segoe UI',Arial;font-size:11.5px;font-weight:400;text-transform:none;color:var(--gray)}
+.case .cb{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr}
+.case .cb>div{padding:11px 13px}
+.case .cb .ar{display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:16px;padding:0}
+.case .cb .k{font-family:'Oswald','Bahnschrift';font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:4px}
+.case .cb p,.case .cb li{font-size:12.3px;color:#444;line-height:1.52}
+.case .cb ul,.case .cb ol{padding-left:17px}
+.case .cb .les{background:#FBF6E4}
+/* ma trận 2x2 */
+.mx{display:grid;grid-template-columns:110px 1fr 1fr;gap:6px;max-width:820px}
+.mx div{padding:10px 12px;font-size:12.3px;line-height:1.45;border:1px solid #E2E2E2;color:#444}
+.mx .h{background:var(--ink);color:#fff;font-family:'Oswald','Bahnschrift';text-transform:uppercase;font-size:12px;display:flex;align-items:center;border-color:var(--ink)}
+.mx .e{border:none;background:none}
+.mx .win{background:var(--red);color:#fff;border-color:var(--red)}
+.mx .win b{color:var(--gold)}
+/* phổ 13 nấc */
+.spec{display:grid;grid-template-columns:4fr 3fr 6fr;gap:8px}
+.spec .col{border:1px solid #E2E2E2}
+.spec .hd{font-family:'Oswald','Bahnschrift';font-weight:700;text-transform:uppercase;font-size:14px;padding:8px 12px;color:#fff}
+.spec .push .hd{background:#2B2B2B}.spec .mid .hd{background:#CDB8AE;color:var(--ink)}.spec .pull .hd{background:var(--red)}
+.spec .it{padding:8px 12px;border-top:1px solid #EEE;font-size:12px;line-height:1.45;color:#444}
+.spec .it b{display:block;font-family:'Oswald','Bahnschrift';font-size:13px;color:var(--ink);font-weight:600}
+.specbar{display:flex;justify-content:space-between;font-family:'Oswald','Bahnschrift';font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);margin:6px 2px 0}
+/* GROW */
+.gw{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gw .h{color:#fff;padding:0 12px;height:50px;display:flex;align-items:center;gap:10px}
+.gw .h b{font-family:'Oswald','Bahnschrift';font-size:30px;line-height:1}
+.gw .h span{font-family:'Oswald','Bahnschrift';font-size:13px;letter-spacing:.03em;line-height:1.15}
+.gw .qq{font-style:italic;font-weight:700;font-size:13.5px;margin:7px 0 3px}
+.gw ul{padding-left:17px;font-size:12.3px;color:#444;line-height:1.5}
+.gw .cc{margin-top:8px;border-top:1px dashed #DDD;padding-top:7px;font-size:12px;color:#444;line-height:1.5}
+.gw .cc .k{font-family:'Oswald','Bahnschrift';font-size:10px;letter-spacing:.12em;color:var(--red);display:block}
+.gwbar{margin-top:8px;border-left:4px solid var(--red);background:#FBEAEA;padding:6px 12px;font-size:12.8px;font-weight:600}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;counter-reset:st}
+.steps .st{border:1px solid #E2E2E2;border-top:4px solid var(--gold);padding:10px 12px;position:relative}
+.steps .st .n{font-family:'Oswald','Bahnschrift';font-size:22px;font-weight:700;color:var(--gold);line-height:1}
+.steps .st .t{font-family:'Oswald','Bahnschrift';font-size:13px;font-weight:600;text-transform:uppercase;color:var(--red);margin:3px 0 4px}
+.steps .st p{font-size:12px;color:#444;line-height:1.48;font-style:italic}
+/* hội thoại */
+.dlg td.s{white-space:nowrap;font-family:'Oswald','Bahnschrift';font-size:11.5px;font-weight:600}
+.dlg td.co{color:#fff;background:#2B2B2B}
+.dlg td.ce{color:#fff;background:var(--red)}
+.dlg td.n{font-size:11.5px;color:var(--red);font-weight:600}
+/* checklist */
+.ck{list-style:none;counter-reset:ck}
+.ck li{counter-increment:ck;position:relative;padding:9px 12px 9px 46px;border:1px solid #E2E2E2;margin-bottom:6px;font-size:12.8px;line-height:1.5;color:#333}
+.ck li:before{content:counter(ck);position:absolute;left:0;top:0;bottom:0;width:34px;background:var(--red);color:#fff;font-family:'Oswald','Bahnschrift';font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+.ck li b{color:var(--ink)}
+.phieu td.lab{width:210px;font-weight:600;color:var(--ink);background:#FCF3F2}
+.phieu td.lab small{display:block;font-weight:400;color:var(--gray);font-size:11px}
+.fill{background:#FFF3C4;padding:0 4px;font-style:italic}
+footer{margin-top:34px;border-top:1px solid #E2E2E2;padding-top:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-family:'Oswald','Bahnschrift';font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+footer .b{color:var(--red);font-weight:600}
+@media(max-width:860px){.g3,.g4{grid-template-columns:1fr 1fr}.hero h1{font-size:23px}.sec h2{font-size:21px}}
+@media(max-width:820px){
+  .wrap{padding:0 16px}
+  .gw,.steps{grid-template-columns:1fr 1fr}
+  .spec{grid-template-columns:1fr}
+  .case .cb{grid-template-columns:1fr}
+  .case .cb .ar{transform:rotate(90deg);height:20px}
+  .mx{grid-template-columns:80px 1fr 1fr}
+  .chain .arr{width:100%;justify-content:center;transform:rotate(90deg);height:18px}
+  .chain .oc{min-width:100%}
+  .phieu td.lab{width:120px}
+}
+@media(max-width:520px){.g3,.g2,.g4,.gw,.steps{grid-template-columns:1fr}.sec .num{width:40px;height:40px;font-size:19px}.savebar button{padding:9px 10px;font-size:11px}}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.nav{display:none}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand">XLEADER ACADEMY · LDP.HLKC · GV cô Thủy</div>
+  <span class="htag">Ngày 1 · Buổi 2 (chiều)</span>
+  <h1><span>Nhà Lãnh đạo Huấn luyện</span>Nói thế nào — từ phổ 13 nấc đến hội thoại coaching thực chiến</h1>
+  <p>Buổi 1 trả lời <b>VÌ SAO</b> và <b>AI</b> cần coaching. Buổi 2 trả lời <b>NÓI THẾ NÀO</b>: nhận ra mình đang dùng nấc nào → đứng ở ô <b>Hỏi × Giải pháp</b> → dẫn bằng câu hỏi theo <b>GROW</b> để người kia <b>tự</b> thấy, <b>tự</b> chọn, <b>tự</b> làm → áp dụng <b>ngay lúc đó</b> hoặc <b>theo kế hoạch</b>, chuẩn bị bằng <b>phiếu 5 mục</b>.</p>
+</div></div>
+
+<div class="wrap">
+  <div class="nav"><a class="home" href="ban-do-tong.html">&larr; Bản đồ tổng</a><a href="buoi-1.html">&larr; Buổi 1</a><a href="buoi-3.html">Buổi 3 &rarr;</a></div>
+
+  <div class="banner" style="margin-top:14px"><div class="os">Mục tiêu buổi</div><p>Học xong, tôi <b style="color:#fff">gọi tên được nấc mình đang nói</b>, biết <b style="color:#fff">đứng ở ô Hỏi × Giải pháp</b>, dẫn được một cuộc hội thoại <b style="color:#fff">theo GROW</b> mà điểm B là của người kia, và <b style="color:#fff">chuẩn bị được phiếu 5 mục</b> trước khi coach.</p></div>
+
+  <div class="sub">Vị trí trong khóa</div>
+  <div class="chain">
+    <div class="oc"><span class="os">Buổi 1 · Vì sao &amp; chẩn đoán</span><p>TUNA · 5 chiếc mũ · P = M × A × O · S1–S4 · Push ↔ Pull</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">Buổi 2 · Nói thế nào</span><p>① 13 nấc ② Hỏi × Giải pháp, điểm B ③ GROW qua Cáo &amp; Cú ④ At the moment / kế hoạch → phiếu 5 mục</p></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Buổi 3 · Khi nào &amp; hỏi vào đâu</span><p>Cổng vào 7 câu · hỏi đúng chỗ · gỡ cản trở · lối tư duy</p></div>
+  </div>
+  <div class="note"><b>Cầu nối từ buổi 1:</b> rào cản "phần chìm" → phải <b>hỏi</b> mới thấy · mũ L = hội thoại hằng ngày · Cáo có A nhưng thiếu nhìn đúng mình → tác động vào nhận thức · Push ↔ Pull được chi tiết hóa thành <b>13 nấc</b>.</div>
+
+  <div class="sub">Khởi động đầu giờ · Bài nhóm chia nhân viên theo động lực × kỹ năng</div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Bài nhóm đầu giờ chiều<span class="who">· các nhóm học viên trình bày</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Chia nhân viên của mình vào <b>4 nhóm động lực × kỹ năng</b> (khớp ma trận Ann / Peter / Andrew / John của buổi 1). Câu hỏi khó: làm sao biết một người đang thiếu động lực hay thiếu kỹ năng?</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Biết động lực bằng <b>nghe – quan sát – thử</b>: thử một cách, xem phản ứng, rồi điều chỉnh (<b>test – learn – cải tiến</b>).</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Chẩn đoán buổi 1 không đứng yên trên giấy: muốn biết "phần chìm" thì phải <b>vào hội thoại</b> — đây là lý do buổi 2 học <b>nói thế nào</b>.</p></div>
+    </div>
+  </div>
+  <figure><img loading="lazy" src="slides/so-do-19-nhom3-performance-coach.png" alt="Flipchart nhóm 3 chị Hiền"><figcaption><b>Flipchart nhóm 3 (chị Hiền)</b> — Performance = Motivation × A × Organization support / AI; Motivation → COACH, A → TRAIN; Enable dựa trên triết lý "people are naturally creative, resourceful, whole"; thang Pull (Coach) ↔ Push (Managing). <span class="unsure">(chưa chắc slide này trình bày đầu giờ chiều hay cuối buổi sáng)</span></figcaption></figure>
+
+  <!-- ===================== PHẦN 1 ===================== -->
+  <div class="partband"><span class="pn">Phần ①</span> Nhận diện — mình đang nói ở nấc nào?</div>
+
+  <div class="sec"><div class="num">1</div><div class="tx"><span class="kicker">Mục 1</span><h2>Phổ <span>13 nấc hội thoại</span> — Push · Ở giữa · Pull</h2><div class="lead">Từ "Telling" (Directive — giải quyết vấn đề thay người khác) đến "Asking" (Non-directive — giúp người khác tự giải quyết vấn đề). Ở giữa là vùng Managing ↔ Coaching đan vào nhau.</div></div></div>
+  <figure><img loading="lazy" src="slides/so-do-17-push-pull-managing-coaching.png" alt="Lãnh đạo theo tình huống: from telling to asking"><figcaption><b>Lãnh đạo theo tình huống</b> — Telling (Push) ↔ Asking (Pull); Managing và Coaching là hai mảng của cùng một phổ.</figcaption></figure>
+
+  <div class="spec">
+    <div class="col push"><div class="hd">Push · 4 nấc</div>
+      <div class="it"><b>Chỉ thị</b>Nêu kết quả / thời hạn / phạm vi, không có chỗ để nói "không".</div>
+      <div class="it"><b>Chỉ bảo</b>"Vấn đề là…" — lời giải của lãnh đạo.</div>
+      <div class="it"><b>Hướng dẫn</b>Các bước, thứ tự, mốc.</div>
+      <div class="it"><b>Cho lời khuyên</b>"Nếu là tôi…", "Kinh nghiệm của tôi…"</div>
+    </div>
+    <div class="col mid"><div class="hd">Ở giữa · 3 nấc</div>
+      <div class="it"><b>Định hướng</b>Đưa tiêu chí / khung, người kia tự chọn cách.</div>
+      <div class="it"><b>Phản hồi</b>Về việc đã xảy ra, nói cụ thể kèm tác động.</div>
+      <div class="it"><b>Gợi ý</b>Một phương án + quyền từ chối ("có thể…", "anh thấy sao?").</div>
+    </div>
+    <div class="col pull"><div class="hd">Pull · 6 nấc</div>
+      <div class="it"><b>Hỏi để nâng nhận thức</b>Lãnh đạo không biết trước câu trả lời.</div>
+      <div class="it"><b>Tóm lược</b>Gom ý CỦA NGƯỜI KIA, không thêm ý mới.</div>
+      <div class="it"><b>Diễn đạt lại</b>Ý người kia bằng lời khác, thường kết bằng dấu hỏi.</div>
+      <div class="it"><b>Phản chiếu</b>Gọi tên cảm xúc / ý nghĩa đằng sau.</div>
+      <div class="it"><b>Lắng nghe để hiểu</b>Không lời, chú ý, chờ.</div>
+      <div class="it"><b>Đi theo mối quan tâm</b>Chủ đề do người kia mở, lãnh đạo chọn đi sâu.</div>
+    </div>
+  </div>
+  <div class="specbar"><span>&larr; Giải quyết thay (Directive)</span><span>Giúp tự giải quyết (Non-directive) &rarr;</span></div>
+  <div class="note"><b>Nguyên tắc nhận diện:</b> theo <b>CHỨC NĂNG</b> câu nói, không theo hình thức — câu có dấu hỏi chưa chắc là Hỏi; câu mở "tóm lại" chưa chắc là Tóm lược.</div>
+  <div class="grid g2">
+    <figure><img loading="lazy" src="slides/so-do-18-phan-biet-tinh-huong-hoi-thoai.png" alt="Phân biệt các tình huống hội thoại huấn luyện - đề"><figcaption><b>Đề bài</b> — sắp xếp 13 kỹ năng vào Push / Ở giữa / Pull.</figcaption></figure>
+    <figure><img loading="lazy" src="slides/so-do-18b-phan-biet-tinh-huong-dap-an.png" alt="Phân biệt các tình huống hội thoại huấn luyện - đáp án"><figcaption><b>Đáp án</b> — đen = Push · be = Ở giữa · đỏ = Pull.</figcaption></figure>
+  </div>
+  <div class="card red" style="margin-top:6px"><h3>Mục đích của phổ 13 nấc</h3>
+    <p><span class="mic">LỜI GIẢNG</span>Phổ này <b>không để chấm đúng / sai</b> tuyệt đối mà để <b>ý thức</b> mình đang dùng lối hội thoại nào. Một cuộc coaching dùng nhiều nấc; có lúc <b>buộc phải chỉ thị</b> để hội thoại kết thúc.</p></div>
+  <div class="sowhat"><span class="l">So What?</span><p>Phần lớn lãnh đạo đang Push mà không biết. Trước khi học "hỏi hay", hãy học <b style="color:#fff">nghe lại chính câu mình vừa nói</b> và gọi tên nó.</p></div>
+
+  <div class="sec"><div class="num">2</div><div class="tx"><span class="kicker">Mục 2</span><h2>Hội thoại <span>leo thang</span> &amp; gợi ý trá hình</h2><div class="lead">Chữa bài tập buổi sáng (CEO Hà – GĐKD Tuấn) và xem một clip đóng vai cho thấy: khi Push nối tiếp nhau, hội thoại không đi tới đâu.</div></div></div>
+  <div class="chain">
+    <div class="oc"><span class="os">Giải thích</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Phản bác</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Gợi ý trá hình</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Ra lệnh</span></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">"Không nhìn nhau nữa"</span><p>Xung đột đẩy lên cao trào</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card red"><h3>Cách hạ nhiệt</h3><p><span class="mic">LỜI GIẢNG</span><b>Chỉ hỏi để nghe</b>, hiểu xong mới nói. Người hướng kết quả rất dễ bị cuốn vào Push.</p>
+      <span class="vd"><span class="l">Ví dụ</span>Cô Thủy kể chuyện dạy con: nói "đừng làm…" thì con phản ứng ngược.</span></div>
+    <div class="card"><h3>Gợi ý trá hình (chữa bài CEO Hà)</h3><p>Câu có dấu hỏi nhưng gài sẵn lời giải = thực chất là <b>Push</b>.</p>
+      <span class="vd"><span class="l">Ví dụ</span>"Anh có định giao cho Long…?" — nghe như hỏi, nhưng chức năng là <b>chỉ bảo đội lốt hỏi</b>.</span></div>
+  </div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Clip chị Tạ Bích Loan<span class="who">· đóng vai nhân viên vừa làm hỏng hợp đồng với ngân hàng</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Khoảng 6–10 người lần lượt lên làm "coach", đến cả lãnh đạo tập đoàn, đều bị coachee vặn lại. Coachee đẩy lên cao trào rồi <b>"xin nghỉ việc"</b>.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Vì sao hỏng</span><ul><li>Nhảy vào <b>không chuẩn bị</b></li><li>Xoáy vào <i>problem</i> (bắt giải trình lỗi) thay vì <i>solution</i></li><li>Chất vấn, Push</li><li>Coachee đang tổn thương, tự tôn cao, <b>chưa an toàn</b></li></ul></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học (học viên)</span><p>Việc số 1 là <b>tạo an toàn và cảm giác được đồng hành</b>, sau đó mới dẫn dắt; có thể cần nhiều phiên. Không đúng lúc thì <b>hẹn phiên khác</b>.</p></div>
+    </div>
+  </div>
+
+  <!-- ===================== PHẦN 2 ===================== -->
+  <div class="partband"><span class="pn">Phần ②</span> Bản chất — coach đứng ở đâu trên phổ?</div>
+
+  <div class="sec"><div class="num">3</div><div class="tx"><span class="kicker">Mục 3</span><h2>Ma trận <span>Nói/Hỏi × Vấn đề/Giải pháp</span></h2><div class="lead"><span class="mic">LỜI GIẢNG</span>Coach tập trung vào ô <b>Ask + Solution</b> — hỏi về giải pháp, hướng tới tương lai.</div></div></div>
+  <div class="mx">
+    <div class="e"></div><div class="h">Vấn đề (quá khứ)</div><div class="h">Giải pháp (tương lai)</div>
+    <div class="h">Nói</div><div>Nói về lỗi đã xảy ra — dễ thành phê bình, giải trình.</div><div>Nói lời giải cho người kia — Chỉ bảo / Hướng dẫn / Khuyên.</div>
+    <div class="h">Hỏi</div><div>Hỏi "vì sao sai?" — dễ thành chất vấn (như clip chị Loan).</div><div class="win"><b>COACH ĐỨNG Ở ĐÂY</b><br>Hỏi để người kia tự tìm con đường phía trước.</div>
+  </div>
+  <p class="unsure" style="font-size:11.5px;margin-top:6px">Nội dung 3 ô còn lại là diễn giải theo logic ma trận; ghi âm chỉ nói rõ ô Hỏi × Giải pháp.</p>
+  <div class="vd"><span class="l">Ví dụ</span>Nhắc lại Brock (buổi 1): thầy <b>yêu cầu về problem hay về solution?</b> — thầy không bắt Brock giải thích vì sao đội thua, thầy đặt mục tiêu "give me your best".</div>
+
+  <div class="sec"><div class="num">4</div><div class="tx"><span class="kicker">Mục 4</span><h2>"Vấn đề" có 2 dạng · <span>Điểm B</span> phải là của coachee</h2><div class="lead">Coaching cần đủ hai đầu: hiện trạng (A) và mong muốn (B). Thiếu một trong hai thì không biết coach cái gì.</div></div></div>
+  <div class="two">
+    <div class="b"><div class="os">(a) Sự cố</div><p>Đang <b>dưới chuẩn</b> → kéo lên chuẩn.</p></div>
+    <div class="a"><div class="os">(b) Mong muốn</div><p>Không sai gì, chỉ <b>muốn tốt hơn</b>.</p></div>
+  </div>
+  <div class="quote">"Coaching không phải là cứ có vấn đề mới coach."<b>— Cô Thủy (lời giảng)</b></div>
+  <div class="chain" style="margin-top:10px">
+    <div class="oc"><span class="os">A · Hiện trạng</span><p>Coachee tự kể</p></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Câu hỏi của coach</span><p>Coach chỉ đặt câu hỏi</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">B · Mong muốn</span><p>Coachee quyết định</p></div>
+  </div>
+  <div class="card red" style="margin-top:10px"><h3>Điểm B phải là của coachee</h3><p><span class="mic">LỜI GIẢNG</span><b>"Nếu mình đặt B cho họ thì đấy là mình giao việc rồi."</b> Người coachee quyết định, còn người coach chỉ là người đặt câu hỏi.</p></div>
+
+  <div class="sec"><div class="num">5</div><div class="tx"><span class="kicker">Mục 5</span><h2>3 điều kiện nền &amp; <span>Hành động</span></h2><div class="lead">Hội thoại coaching chỉ "sống" khi có đủ ba điều kiện, và chỉ có giá trị khi đi tới hành động.</div></div></div>
+  <div class="grid g4">
+    <div class="card red"><h3>1. Hai chiều</h3><p><span class="mic">LỜI GIẢNG</span>"Nếu nó là hội thoại một chiều thì không phải coaching."</p></div>
+    <div class="card red"><h3>2. Relationship &amp; Trust</h3><p><span class="mic">LỜI GIẢNG</span>"Nó phải được dựa trên relationship, trên trust." Chưa sẵn sàng nói = chưa đúng lúc.</p></div>
+    <div class="card red"><h3>3. An toàn tâm lý</h3><p><span class="mic">LỜI GIẢNG</span>Nối Google Oxygen (buổi 1). Ép thì không còn là coaching.</p></div>
+    <div class="card"><h3>→ Hành động</h3><p><span class="mic">LỜI GIẢNG</span>"Nếu nó không có hành động thì cái performance ấy sẽ không xảy ra" (nối P = M × A × O).</p></div>
+  </div>
+  <figure><img loading="lazy" src="slides/so-do-20-22-flipchart-gop.png" alt="Ba flipchart buổi chiều"><figcaption><b>3 flipchart lớp</b> — (1) Cáo &amp; Cú: Vấn đề / Mong muốn → Hội thoại [Ask question] → Nguyên nhân bên ngoài / bên trong → Giải pháp → Hành động · (2) Cáo / Coachee — Cú / Coach: vấn đề có "sự cố" và "past + mong muốn", ai cũng có thể chủ động start hội thoại · (3) Coaching at the moment? – Plan | IPP; Dialogue 2 chiều giữa A và B trên nền Relationship – Trust.</figcaption></figure>
+  <div class="note"><span class="mic">LỜI GIẢNG</span><b>"Không phải là coach phải trở nên hoàn hảo để coach."</b> Learning on the process — mọi thứ dài hạn bắt đầu từ những hội thoại nhỏ.</div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Flipchart Brock — vì sao HLV "đúng ngay từ đầu"?<span class="who">· thảo luận lớp, nối phim Facing the Giants</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Trên flipchart: <b>Grant</b> (HLV) ở trên; quanh Brock là <b>Niềm tin</b> (bị gạch), <b>ĐL</b> (động lực, có dấu tích), <b>NL</b> (năng lực). Câu hỏi của lớp: làm sao HLV nhìn ra ngay chỗ tắc để đưa yêu cầu trúng?</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p><span class="mic">LỜI GIẢNG</span>HLV và Brock đã gắn bó lâu, có nền <b>thấu hiểu</b> (understanding each other). Khi chưa hiểu người kia, coach phải đi qua <b>từng khu vực</b> (niềm tin? động lực? năng lực?), thử, loại bỏ dần — "quả bóng phải nảy nhiều lần".</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Business coaching thường là quan hệ quản lý – cấp dưới, nên cần know-how hiểu người. Không có nền hiểu thì sẽ là "a very long conversation". <span class="unsure">(chưa chắc — ghi âm đoạn này nhiễu, ý nghĩa ký hiệu trên flipchart là suy theo lời giảng)</span></p></div>
+    </div>
+  </div>
+  <figure style="max-width:460px"><img loading="lazy" src="slides/so-do-24-flipchart-brock.png" alt="Flipchart Brock"><figcaption><b>Flipchart Brock</b> — Grant · Niềm tin · ĐL · NL.</figcaption></figure>
+
+  <!-- ===================== PHẦN 3 ===================== -->
+  <div class="partband"><span class="pn">Phần ③</span> Quy trình hỏi — GROW qua Cáo &amp; Cú</div>
+
+  <div class="sec"><div class="num">6</div><div class="tx"><span class="kicker">Mục 6</span><h2>Mô hình huấn luyện <span>GROW</span></h2><div class="lead">Slide chính thức. Bắt đầu từ R hay G đều được, miễn đủ cả hai. <span class="mic">LỜI GIẢNG</span>"Mô hình GROW… dùng để business coaching at the moment."</div></div></div>
+  <div class="gw">
+    <div><div class="h" style="background:#E3262E"><b>G</b><span>GOAL<br>Mục tiêu</span></div><div class="qq" style="color:#D7262E">"Bạn muốn đạt gì?"</div>
+      <ul><li>Thống nhất chủ đề thảo luận</li><li>Thống nhất mục tiêu cụ thể của buổi nói chuyện</li><li>Đặt mục tiêu dài hạn nếu có thể</li></ul>
+      <div class="cc"><span class="k">LỜI GIẢNG</span>Mục tiêu của coachee, kéo cho SMART: "cho tôi một ví dụ cụ thể".</div></div>
+    <div><div class="h" style="background:#C8202A"><b>R</b><span>REALITY<br>Thực tế</span></div><div class="qq" style="color:#C8202A">"Đang ở đâu?"</div>
+      <ul><li>Mời coachee tự đánh giá</li><li>Hỏi ví dụ, phản hồi cụ thể</li><li>Không dựa trên giả định, kiểm tra lại</li><li>Bỏ nội dung không liên quan</li></ul>
+      <div class="cc"><span class="k">LỜI GIẢNG</span>"Bạn đã thử gì rồi?" + <b>"What else?"</b> — bày hết ra rồi mới nhìn.</div></div>
+    <div><div class="h" style="background:#3A3A3A"><b>O</b><span>OPTIONS<br>Phương án</span></div><div class="qq">"Có những cách nào?"</div>
+      <ul><li>Tìm hết các lựa chọn khả thi</li><li>Mời coachee đề xuất trước</li><li>Cân nhắc khi gợi ý</li><li>Nhất định phải chọn ra giải pháp</li></ul>
+      <div class="cc"><span class="k">LỜI GIẢNG</span>Các con đường + ưu / nhược; coachee tự so sánh, tự chọn.</div></div>
+    <div><div class="h" style="background:#7D716C"><b>W</b><span>WAY FORWARD<br>Bước tiếp theo</span></div><div class="qq" style="color:#6b5f5a">"Sẽ làm gì, khi nào?"</div>
+      <ul><li>Cam kết thực hiện</li><li>Lường trước chướng ngại</li><li>Thứ tự và thời hạn</li><li>Thống nhất cách hỗ trợ</li></ul>
+      <div class="cc"><span class="k">LỜI GIẢNG</span>What's next: làm gì, khi nào, kết quả gì, với ai, cần gì → theo dõi.</div></div>
+  </div>
+  <div class="gwbar">Coach dẫn dắt theo bốn bước GROW; Coachee là người đưa ra nội dung và giải pháp.</div>
+  <figure><img loading="lazy" src="slides/so-do-28-mo-hinh-grow.png" alt="Mô hình huấn luyện GROW"><figcaption><b>Slide "Mô hình Huấn luyện GROW"</b> (XLeader).</figcaption></figure>
+
+  <div class="sec"><div class="num">7</div><div class="tx"><span class="kicker">Mục 7</span><h2>Mổ <span>Cáo &amp; Cú</span> theo GROW</h2><div class="lead">Cú không tác động gì vào năng lực của Cáo — Cáo có sẵn năng lực. Cú chỉ đặt câu hỏi theo một tiến trình có chủ đích để Cáo tự ra giải pháp.</div></div></div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Cáo &amp; Cú — "Khai vấn là gì?"<span class="who">· video 2:40; lời thoại chi tiết xem Buổi 1</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Cáo muốn qua suối; đã thử bơi như cá, nhảy như chim, đắp đập như hải ly — đều thất bại. Cáo <b>chủ động</b> nhờ Cú. Khi bí, Cáo đòi: "Then tell me!"</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý (theo GROW)</span><ul>
+        <li><b>G</b> — "You want to cross over the stream?"</li>
+        <li><b>R</b> — "What have you tried so far?" … "What else?"</li>
+        <li><b>R sâu</b> — cho Cáo soi mình dưới nước: "a fox trying to act like others"</li>
+        <li><b>O</b> — từ chối đưa đáp án: "What would a fox do? What are your skills?"</li>
+        <li><b>W</b> — "Now show me how you apply them" → Cáo tự quan sát nước rút, đợi rồi qua.</li></ul></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p><span class="mic">LỜI GIẢNG</span>Cáo nhận được 4 thứ: <b>qua sông</b> (ngắn hạn) · <b>tự tin</b> · <b>tự hào</b> về bản thân · <b>cách tư duy</b> tự giải tình huống tương tự → <b>independence</b>.</p>
+        <p style="margin-top:5px">Học viên: giải pháp hướng ra ngoài (học chim, cá) không ăn thua; nhìn vào trong mới ra — như kinh doanh đổ lỗi thị trường. Phải tới điểm coachee nhận <b>ownership</b>.</p></div>
+    </div>
+  </div>
+  <div class="sub">Sơ đồ flipchart lớp · đường đi của một cuộc hỏi</div>
+  <div class="chain">
+    <div class="oc"><span class="os">Vấn đề / Mong muốn</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Hội thoại</span><p>Ask question</p></div><div class="arr">&rarr;</div>
+    <div class="oc red"><span class="os">Nguyên nhân</span><p>bên ngoài / <b>bên trong</b></p></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Giải pháp</span></div><div class="arr">&rarr;</div>
+    <div class="oc"><span class="os">Hành động</span></div>
+  </div>
+  <div class="grid g3" style="margin-top:12px">
+    <div class="card red"><h3>Hỏi đúng câu, không phải hỏi nhiều</h3><p><span class="mic">LỜI GIẢNG</span>Câu hỏi = câu hỏi + <b>đối tượng hỏi</b>. Hỏi nhiều mà sai đối tượng thì coachee vẫn bế tắc.</p></div>
+    <div class="card red"><h3>"What else?"</h3><p><span class="mic">LỜI GIẢNG</span>"What else này là một trong những câu hỏi siêu quan trọng trong coaching." Bày hết ra rồi mới nhìn.</p></div>
+    <div class="card red"><h3>Điểm critical</h3><p><span class="mic">LỜI GIẢNG</span>"Người coach có năng lực nhìn được cái điểm critical" — Cáo không biết mình là cáo. Điểm critical thường nằm ở nguyên nhân <b>bên trong</b> / niềm tin.</p></div>
+  </div>
+
+  <div class="sec"><div class="num">8</div><div class="tx"><span class="kicker">Mục 8</span><h2>Mổ GROW qua case <span>quan hệ với sếp</span></h2><div class="lead">Một đoạn hội thoại mẫu trên slide, lớp dùng để tách ra các bước GROW.</div></div></div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>"Tôi muốn quan hệ với sếp được tốt hơn"<span class="who">· slide Hội thoại coaching</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Coachee từng rất thoải mái trao đổi với sếp, sếp rất lắng nghe; nay "rất khó khăn để nói chuyện và có xu hướng né tránh". Ý định ban đầu: <b>trao đổi thẳng thắn trong cuộc họp giao ban tới</b> và chia sẻ cảm xúc hiện tại.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Coach không phản bác, chỉ hỏi: <b>"Có bao nhiêu người cùng tham gia họp giao ban? Và anh chắc rằng việc góp ý trước đông người sẽ phù hợp với xu hướng tiếp nhận phản hồi của sếp anh chứ?"</b></p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Coachee <b>tự đổi</b> sang hẹn sếp ở quán café gần công ty chiều thứ 2 sau giờ họp giao ban. Một câu hỏi đúng chỗ thay được cả một lời khuyên — và người kia tự sở hữu quyết định.</p></div>
+    </div>
+  </div>
+  <div class="scroll"><table class="tbl dlg">
+    <tr><th>Lượt</th><th>Ai</th><th>Lời thoại (slide)</th><th>Gắn GROW <span class="unsure" style="color:#fff">(chưa chắc)</span></th></tr>
+    <tr><td>1</td><td class="s co">Coach</td><td>Kết quả anh mong muốn sau buổi nói chuyện này là gì?</td><td class="n">G</td></tr>
+    <tr><td>2</td><td class="s ce">Coachee</td><td>Tôi muốn quan hệ với sếp được tốt hơn</td><td class="n">G</td></tr>
+    <tr><td>3</td><td class="s co">Coach</td><td>Cụ thể là anh muốn tốt hơn như nào?</td><td class="n">G · SMART</td></tr>
+    <tr><td>4</td><td class="s ce">Coachee</td><td>Tôi muốn chúng tôi có thể quan hệ thân thiện cởi mở như lúc mới bắt đầu vào công ty</td><td class="n">G</td></tr>
+    <tr><td>5</td><td class="s co">Coach</td><td>Cho tôi ví dụ cụ thể về mối quan hệ lúc ban đầu đó?</td><td class="n">R</td></tr>
+    <tr><td>6</td><td class="s ce">Coachee</td><td>Mọi thứ rất tốt đẹp, tôi rất thoải mái để trao đổi với anh ấy những ý kiến đề xuất, bàn bạc các giải pháp chung cho công việc và anh ấy rất lắng nghe tôi. Còn bây giờ thì rất khó khăn để nói chuyện và có xu hướng né tránh.</td><td class="n">R</td></tr>
+    <tr><td>7</td><td class="s co">Coach</td><td>Anh nghĩ đến việc sẽ làm gì để cải thiện mối quan hệ?</td><td class="n">O</td></tr>
+    <tr><td>8</td><td class="s ce">Coachee</td><td>Tôi sẽ trao đổi thẳng thắn trong cuộc họp giao ban tới và chia sẻ cảm xúc của tôi hiện tại cho anh ấy biết</td><td class="n">O</td></tr>
+    <tr><td>9</td><td class="s co">Coach</td><td>Có bao nhiêu người cùng tham gia họp giao ban? Và anh chắc rằng việc góp ý trước đông người sẽ phù hợp với xu hướng tiếp nhận phản hồi của sếp anh chứ?</td><td class="n">O · cân nhắc</td></tr>
+    <tr><td>10</td><td class="s ce">Coachee</td><td>Một buổi nói chuyện riêng với anh ấy để cởi mở những suy nghĩ của hai bên sẽ làm mối quan hệ tốt lại. Tôi nghĩ thế</td><td class="n">O · chọn</td></tr>
+    <tr><td>11</td><td class="s co">Coach</td><td>Giờ cụ thể anh sẽ làm gì sau đây?</td><td class="n">W</td></tr>
+    <tr><td>12</td><td class="s ce">Coachee</td><td>Tôi dự kiến sẽ hẹn anh ấy ở một quán café gần công ty vào chiều thứ 2 sau giờ họp giao ban. Khi đó thời gian sẽ có thể thoải mái hơn để chúng tôi trò chuyện và có thể có 1 chai bia để dễ dàng trò chuyện.</td><td class="n">W</td></tr>
+  </table></div>
+  <figure><img loading="lazy" src="slides/so-do-26-hoi-thoai-coaching-quan-he-sep.png" alt="Hội thoại coaching quan hệ với sếp"><figcaption><b>Slide Hội thoại coaching — quan hệ với sếp</b>. Chữ trong ngoặc (B, H, K…) là mã thẻ của bài sắp xếp. Cột "Gắn GROW" là em gắn theo slide GROW, ghi âm không nói rõ từng lượt.</figcaption></figure>
+
+  <!-- ===================== PHẦN 4 ===================== -->
+  <div class="partband"><span class="pn">Phần ④</span> Áp dụng — at the moment hay theo kế hoạch?</div>
+
+  <div class="sec"><div class="num">9</div><div class="tx"><span class="kicker">Mục 9</span><h2>Hai hình thức <span>coaching</span></h2><div class="lead">Flipchart "Coaching at the moment? – Plan | IPP". Coachee hoặc coach đều có thể chủ động mở lời ("Chủ động start hội thoại" / "Start conversation").</div></div></div>
+  <div class="two">
+    <div class="b"><div class="os">Coaching at the moment</div>
+      <p><span class="mic">LỜI GIẢNG</span>Ngay khi cơ hội xuất hiện: pantry, ăn trưa, vừa xảy ra việc. Sau một cuộc nói chuyện người ta có <b>một ý tưởng mới / một hành động mới</b> là đủ. GROW dùng cho kiểu này.</p>
+      <p>"Và mọi thứ nó bắt đầu bởi những cái hội thoại nhỏ như vậy."</p></div>
+    <div class="a"><div class="os">Coaching theo kế hoạch</div>
+      <p>Có lịch, theo kế hoạch phát triển cá nhân — <b>IDP</b> (flipchart ghi "IPP"; IDP đã xác nhận qua slide Cổng vào buổi 3: "lịch 1-1, IDP"). Hai bên chủ động nêu mong muốn hoặc chỗ lệch chuẩn. <b>Cần chuẩn bị bằng phiếu 5 mục.</b></p></div>
+  </div>
+
+  <div class="sec"><div class="num">10</div><div class="tx"><span class="kicker">Mục 10</span><h2>Hội thoại coaching <span>8 bước</span> — case Lan</h2><div class="lead">Một cuộc coaching có kế hoạch giữa quản lý và nhân viên Telesale.</div></div></div>
+  <div class="steps">
+    <div class="st"><div class="n">1</div><div class="t">Giới thiệu</div><p>"Chào Lan, rất vui được gặp em."</p></div>
+    <div class="st"><div class="n">2</div><div class="t">Đánh giá tích cực</div><p>"Anh thấy số lượng khách hàng tiềm năng của em đã tăng từ 9 - 15 người/ngày. Em làm rất tốt"</p></div>
+    <div class="st"><div class="n">3</div><div class="t">Xác định vấn đề</div><p>"Tỷ lệ gặp mặt chuyển sang bán hàng của em chỉ đạt 15%. Em có nghĩ lý do tại sao không?"</p></div>
+    <div class="st"><div class="n">4</div><div class="t">Phân tích vấn đề</div><p>"Đừng quá lo ngại, trước đây anh cũng gặp vấn đề này. Em đánh giá về việc đã làm tốt gì, cần làm thêm gì?"</p></div>
+    <div class="st"><div class="n">5</div><div class="t">Xác định mục tiêu</div><p>"Em đặt mục tiêu đạt tỷ lệ gặp mặt chuyển sang bán hàng là bao nhiêu? Em dự kiến đạt được trong vòng bao lâu?"</p></div>
+    <div class="st"><div class="n">6</div><div class="t">Tạo ra các lựa chọn</div><p>"Em sẽ làm thêm gì để đạt được kết quả này? Các bạn trong team có thực hiện những giải pháp nào để học hỏi? Trao đổi với ai đó để có thêm các ý tưởng không?"</p></div>
+    <div class="st"><div class="n">7</div><div class="t">Chương trình hành động</div><p>"Trong tuần này rà soát các thương vụ thất bại, nói chuyện với Hiền..."</p></div>
+    <div class="st"><div class="n">8</div><div class="t">Đúc kết</div><p>"Anh rất tin em sẽ thành công. Chúc em may mắn và hẹn em thứ Năm tuần sau."</p></div>
+  </div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Lan — Telesale<span class="who">· slide Hội thoại coaching</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Khách hàng tiềm năng của Lan tăng 9 → 15 người/ngày, nhưng tỷ lệ gặp mặt chuyển sang bán hàng chỉ <b>15%</b>.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Mở bằng ghi nhận điều làm tốt, rồi <b>hỏi</b> lý do, để Lan tự đặt mục tiêu và thời hạn, tự nghĩ lựa chọn (học từ team, trao đổi với ai), chốt việc trong tuần, hẹn ngày gặp lại.</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>8 bước là GROW có thêm "vỏ" mở – đóng: bắt đầu bằng <b>an toàn</b> (giới thiệu, ghi nhận), kết bằng <b>niềm tin</b> ("Anh rất tin em") và <b>lịch theo dõi</b>.</p></div>
+    </div>
+  </div>
+  <figure><img loading="lazy" src="slides/so-do-23-hoi-thoai-coaching-8-buoc.png" alt="Hội thoại coaching 8 bước"><figcaption><b>Slide Hội thoại coaching 8 bước</b> — case Lan.</figcaption></figure>
+
+  <div class="sec"><div class="num">11</div><div class="tx"><span class="kicker">Mục 11</span><h2>Coaching trong đời sống — <span>các case at the moment</span></h2><div class="lead">Không cần đi tìm vấn đề; coaching xảy ra tự nhiên khi trò chuyện.</div></div></div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>NutiBambies — gặp ở quầy trà<span class="who">· slide Hội thoại coaching</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Người được coach sắp đi châu Âu chuẩn bị cho một chương trình họp: "Tôi cần kéo dài thời gian ra mắt dòng sản phẩm mới NutiBambies sau 6 tháng nữa." Nguyên nhân: "tôi đã quá chủ quan với hệ thống quản lý sản xuất của sản phẩm mới". Đang phân vân: công bố lý do không đáp ứng kỹ thuật của bên sản xuất? Gọi chuyên gia ngoài? Outsourcing?</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Coach chỉ hỏi ngắn: "Hi, mọi việc thế nào?" → "Mục đích bạn muốn đạt được là gì?" → "Đã có chuyện gì xảy ra vậy?" → "Hướng giải quyết của bạn là gì?" → "Tôi đoán rằng bạn đã biết cần làm gì rồi. Bạn là người biết rõ là ngoài việc giải quyết bài toán trước mắt, bạn có cần giữ mối quan hệ này trong 360 ngày còn lại của năm hay không."</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Người kia <b>tự ra chiến lược</b>: có mặt sớm hơn lịch họp, gặp Mr Paul – phụ trách sản xuất – trao đổi giải pháp, rồi tại buổi họp thẳng thắn trình bày vấn đề, lý do và đề xuất giải pháp với Ban Tổng Giám đốc.</p></div>
+    </div>
+  </div>
+  <figure><img loading="lazy" src="slides/so-do-25-hoi-thoai-coaching-nutibambies.png" alt="Hội thoại coaching NutiBambies"><figcaption><b>Slide Hội thoại coaching — NutiBambies</b>. Số = thứ tự lời thoại; chữ trong ngoặc = mã thẻ bài sắp xếp.</figcaption></figure>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Linh — dự án cả năm chưa làm<span class="who">· đóng vai trên lớp</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Linh nghiên cứu một dự án về năng lực lãnh đạo <b>cả năm</b> nhưng chưa làm.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Hỏi: "<b>Một hành vi dễ làm ngay nhất</b> là gì?" → "<b>Why not?</b>" → "<b>Khi nào?</b>"</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Linh chốt làm ngay. <i>Thử nhanh – sai nhanh – học nhanh.</i> At the moment chỉ cần <b>một hành động mới</b>.</p></div>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Case</span>Cô Thủy — được nhờ góp ý chính sách đãi ngộ<span class="who">· cô kể</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Một học viên nhờ cô góp ý chính sách đãi ngộ của công ty mình.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý</span><p>Cô <b>không góp ý</b>, chỉ hỏi: "Kể lại cấu trúc hiện tại", rồi hỏi lần lượt <b>từng ô</b>.</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Học viên tự thấy chỗ hổng: <b>"Em biết phải làm gì rồi."</b> Người giỏi chuyên môn vẫn có thể chọn Pull thay vì cho lời khuyên.</p></div>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="ch"><span class="tg">Phản biện</span>Học viên Việt — "ví dụ quá lý tưởng"<span class="who">· tranh luận trên lớp</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán</span><p>Việt phản biện: các đoạn hội thoại mẫu quá lý tưởng; thực tế nhiều nhân viên <b>thích được chỉ việc</b> hơn là được hỏi.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý (cô Thủy)</span><p>Người <b>không thấy mình có vấn đề</b> thì chưa muốn được coach; coach phải khéo. Cô hẹn <b>làm lại đoạn này</b> vào sáng hôm sau.</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Bài học</span><p>Coaching không phải công thức áp cho mọi người mọi lúc — cần sẵn sàng của coachee (nối Cổng vào ở Buổi 3).</p></div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="num">12</div><div class="tx"><span class="kicker">Mục 12</span><h2>Thiết lập tình huống huấn luyện — <span>phiếu 5 mục</span></h2><div class="lead">Coach nhiều trải nghiệm (như Cú) hỏi gần như tức thì; người mới phải chuẩn bị — "quả bóng phải nảy nhiều lần mới vào lỗ". Phiếu 5 mục nối thẳng vào GROW.</div></div></div>
+  <div class="scroll"><table class="tbl">
+    <tr><th>Mục</th><th>Ứng với</th><th>Điền đúng</th><th>Lỗi hay gặp</th></tr>
+    <tr><td class="a">1. Chủ điểm huấn luyện</td><td>—</td><td>1 chủ đề cụ thể, gắn kết quả công việc (vd "Hiệu quả cuộc gọi Telesale")</td><td>Chủ đề quá rộng ("làm lãnh đạo tốt hơn")</td></tr>
+    <tr><td class="a">2. Quan sát (Vấn đề)</td><td>R – Hiện trạng</td><td><b>Fact về hành vi</b> nhìn / đếm được: ai, làm gì, bao nhiêu</td><td>Ghi cảm nhận, đánh giá ("thái độ kém", "lười")</td></tr>
+    <tr><td class="a">3. Mục tiêu</td><td>G – Mục tiêu</td><td class="hl">Viết dạng <b>"tự nhận ra… / tự đề xuất…"</b>; là điều mình <b>thực sự muốn</b></td><td>Viết thành giải pháp của coach → thành giao việc</td></tr>
+    <tr><td class="a">4. Các gợi ý khả thi</td><td>O – Lựa chọn</td><td>Giả thiết của coach, để dự phòng khi coachee bí; không đọc ra như mệnh lệnh</td><td>Coi là đáp án phải dẫn coachee tới</td></tr>
+    <tr><td class="a">5. Quan điểm Coachee</td><td>Niềm tin, phòng thủ</td><td>Đoán trước họ sẽ đổ lỗi đâu (thường là nguyên nhân <b>bên ngoài</b>) để chuẩn bị câu hỏi đưa về <b>bên trong</b></td><td>Bỏ trống → bị vặn lại như clip chị Loan</td></tr>
+  </table></div>
+  <div class="note"><b>Lưu ý vai:</b> mục 2 và 4 là góc nhìn của <b>COACH</b>; mục 5 chỉ là lời / niềm tin của <b>COACHEE</b> — không trộn nhận xét của coach vào mục 5. Giữa mục 2 và 3 cô hỏi: <b>"Có thực sự mình muốn không?"</b></div>
+  <div class="grid g3">
+    <div class="card"><h3>Mục 4–5 giúp coach linh hoạt</h3><p>Có sẵn giả thiết và lường trước phản ứng, coach không bị cuốn theo khi coachee phòng thủ.</p></div>
+    <div class="card"><h3>Buộc coachee tự nghĩ</h3><p>Gợi ý để dự phòng, không đọc ra trước → coachee có ownership với giải pháp.</p></div>
+    <div class="card"><h3>Thước đo cho coach</h3><p>Coachee có tự nghĩ ra lựa chọn trùng / hơn mục 4 không? Nếu không → lần sau hỏi khác.</p></div>
+  </div>
+  <div class="case">
+    <div class="ch"><span class="tg">Case mẫu</span>Trưởng phòng Telesale<span class="who">· slide "Thiết lập tình huống huấn luyện: bản ví dụ"</span></div>
+    <div class="cb">
+      <div><span class="k">Bài toán (mục 1–2)</span><p><b>Hiệu quả cuộc gọi Telesale - Phòng Telesale.</b> Nhân viên không gọi điện, "tán chuyện"; cho rằng gọi tốn thời gian vì sản phẩm không ổn; Trưởng phòng Sale (Coachee) chưa lập kế hoạch, phân công, thúc đẩy và kiểm soát hiệu quả.</p></div>
+      <div class="ar">&rarr;</div>
+      <div><span class="k">Cách xử lý (mục 3–4)</span><p>Mục tiêu: Trưởng phòng <b>tự nhận ra</b> số cuộc gọi chất lượng quyết định khả năng bán hàng; <b>tự đề xuất</b> cách đôn đốc và quản lý. Gợi ý dự phòng: họp phòng về tầm quan trọng của gọi điện; hoàn thiện quy trình, kịch bản xử lý từ chối; học và thi quy trình, báo cáo cuộc gọi trước 19 giờ; bình chọn nhân viên xuất sắc.</p></div>
+      <div class="ar">&rarr;</div>
+      <div class="les"><span class="k">Lường trước (mục 5)</span><p>Coachee sẽ nói: sản phẩm công ty không tốt; các bạn không tin sản phẩm; "tôi không tạo ra được ảnh hưởng vì… không có hoa hồng, thu nhập thấp, không có động lực". → Toàn nguyên nhân <b>bên ngoài</b> — coach chuẩn bị câu hỏi đưa về <b>bên trong</b>.</p></div>
+    </div>
+  </div>
+  <figure><img loading="lazy" src="slides/so-do-27-thiet-lap-tinh-huong-huan-luyen.png" alt="Thiết lập tình huống huấn luyện bản ví dụ Telesale"><figcaption><b>Slide Thiết lập tình huống huấn luyện: bản ví dụ</b> — trưởng phòng Telesale.</figcaption></figure>
+  <div class="note"><b>Bài tập về nhà (cô Thủy giao):</b> chọn 1 chủ đề <b>chính mình</b> đang muốn được huấn luyện, viết phiếu 5 mục theo mẫu Telesale. <b>Mình là COACHEE</b>; đưa phiếu cho bạn khác đóng coach, mình coach lại phiếu người khác. <b>Sáng mai</b> mang lên lớp đóng vai; làm lại đoạn hội thoại "chưa lý tưởng". Không có tiêu chí chấm chính thức. Vingroup bắt quản lý làm phiếu trước mỗi buổi coaching "cho đến khi sở hữu nó và không cần nó nữa".</div>
+
+  <!-- ===================== TỔNG KẾT ===================== -->
+  <div class="partband"><span class="pn">Tổng kết</span> Học xong làm được · Nguyên tắc vận dụng</div>
+
+  <div class="sec"><div class="num">13</div><div class="tx"><span class="kicker">Workflow</span><h2>Checklist <span>học xong làm được</span></h2><div class="lead">Đi theo thứ tự trước – trong – sau một cuộc hội thoại coaching.</div></div></div>
+  <ol class="ck">
+    <li><b>Có phải đúng lúc không?</b> Coachee an toàn, sẵn sàng; không thì hẹn phiên khác.</li>
+    <li><b>Chuẩn bị phiếu 5 mục</b> (với coaching theo kế hoạch): fact ở mục 2, mục tiêu "tự nhận ra / tự đề xuất" ở mục 3, đoán trước mục 5.</li>
+    <li><b>Điểm B là của ai?</b> — để coachee nói ra; kéo cho cụ thể ("cho tôi một ví dụ").</li>
+    <li><b>Hỏi hiện trạng + "Còn gì nữa?"</b> đến khi bày hết.</li>
+    <li><b>Tìm điểm critical</b> — thường là nguyên nhân bên trong / niềm tin.</li>
+    <li><b>Để coachee tự đưa lựa chọn</b>, tự so sánh; mục 4 chỉ dùng khi họ bí.</li>
+    <li><b>Chốt hành động cụ thể</b> (làm gì, khi nào, với ai, cần gì) + hẹn theo dõi.</li>
+    <li><b>Sau buổi:</b> tự soát mình đã dùng những nấc nào, có gợi ý trá hình không.</li>
+  </ol>
+
+  <div class="sec"><div class="num">14</div><div class="tx"><span class="kicker">Nguyên tắc vận dụng</span><h2>Khi nào <span>KHÔNG</span> dùng / dùng sai</h2><div class="lead">Những biểu hiện "tưởng là coaching" nhưng thực ra không phải.</div></div></div>
+  <div class="scroll"><table class="tbl">
+    <tr><th>Biểu hiện</th><th>Vì sao sai</th><th>Thay bằng</th></tr>
+    <tr><td class="a">Câu hỏi gài sẵn lời giải</td><td>Gợi ý trá hình — thực chất Push</td><td>Hỏi khi mình chưa biết trước câu trả lời</td></tr>
+    <tr><td class="a">Giải thích, phản bác, ra lệnh nối nhau khi đang căng</td><td>Hội thoại leo thang</td><td>Chỉ hỏi để nghe, hiểu xong mới nói</td></tr>
+    <tr><td class="a">Xoáy vào lỗi, bắt giải trình</td><td>Coachee phòng thủ, xin nghỉ việc (clip chị Loan)</td><td>Tạo an toàn, hỏi về giải pháp tương lai</td></tr>
+    <tr><td class="a">Coach khi coachee đang tổn thương / chưa an toàn</td><td>Sai thời điểm</td><td>Hẹn phiên khác</td></tr>
+    <tr><td class="a">Manager đặt sẵn điểm B</td><td>Là giao việc, không phải coaching</td><td>Để coachee nói mong muốn</td></tr>
+    <tr><td class="a">Hỏi nhiều nhưng sai đối tượng</td><td>Coachee vẫn bế tắc</td><td>Tìm điểm critical, hỏi vào bên trong</td></tr>
+    <tr><td class="a">Kết thúc không có hành động</td><td>Không ra performance</td><td>Chốt W: việc · ngày · người · hỗ trợ</td></tr>
+    <tr><td class="a">Ép người chưa sẵn sàng</td><td>Không còn là coaching</td><td>Chuyển vai manager (có lúc buộc phải chỉ thị)</td></tr>
+  </table></div>
+  <div class="sowhat"><span class="l">Nối Buổi 3</span><p>Biết hỏi rồi, nhưng <b style="color:#fff">KHI NÀO</b> và hỏi <b style="color:#fff">VÀO ĐÂU</b>? Buổi 3 gói các điều kiện trên thành <b style="color:var(--gold)">Cổng vào 7 câu</b> và đi sâu vào phần "nguyên nhân bên trong".</p></div>
+
+  <div class="sub">Câu đáng nhớ (theo ghi âm, chép lời máy)</div>
+  <div class="grid g2">
+    <div class="quote">"Coaching không phải là cứ có vấn đề mới coach."<b>— Cô Thủy · Cáo &amp; Cú</b></div>
+    <div class="quote">"Nếu mình đặt B cho họ thì đấy là mình giao việc rồi."<b>— Cô Thủy · Điểm B</b></div>
+    <div class="quote">"Người coachee quyết định, còn người coach chỉ là người đặt câu hỏi."<b>— Cô Thủy · Vai trò</b></div>
+    <div class="quote">"What else này là một trong những câu hỏi siêu quan trọng trong coaching."<b>— Cô Thủy · GROW</b></div>
+    <div class="quote">"Coach sẽ tập trung vào Ask and Solution."<b>— Cô Thủy · Ma trận</b></div>
+    <div class="quote">"Và mọi thứ nó bắt đầu bởi những cái hội thoại nhỏ như vậy."<b>— Cô Thủy · At the moment</b></div>
+  </div>
+
+  <!-- ===================== BÀI TẬP CỦA TÔI ===================== -->
+  <div class="partband"><span class="pn">Bài tập của tôi</span> Tình huống content MKT</div>
+
+  <div class="sec"><div class="num">15</div><div class="tx"><span class="kicker">Bài tập của tôi</span><h2>Phiếu 5 mục · <span>content MKT</span></h2><div class="lead"><b>Coach = chị Vân</b> (người thấy vấn đề, đề xuất phần mềm) · <b>Coachee = trưởng nhóm / đội MKT</b>. Ô vàng = số liệu chị điền.</div></div></div>
+  <div class="two">
+    <div class="b"><div class="os">Góc nhìn của COACH (chị Vân)</div><p>Vấn đề lớn nhất trước mắt là phải xử lý được vấn đề content cho MKT, nếu không thì mới khai thông được vấn đề doanh số. Vì các bạn MKT phần kịch bản và sáng tạo rất kém nên ngoài nguồn Douyin thì các bạn không làm được các content chất lượng và ra chuyển đổi, thêm nữa nếu không có AI vào thì hiệu suất lên bài và hiệu suất ra bài win sẽ rất thấp → Xây phần mềm luyện content.</p><p><i>→ Đi vào phiếu: Mục 2 Quan sát (fact) và Mục 4 Gợi ý khả thi (phần mềm).</i></p></div>
+    <div class="a"><div class="os">Góc nhìn của COACHEE (MKT)</div><ul><li>Tốn thời gian làm trên phần mềm</li><li>Có thể bỏ lỡ các content hot hiện hành</li><li>Lấy Douyin vẫn đang ra bài được, cần gì phải tự viết</li><li>Phần mềm là việc thêm do cấp trên giao, không phải công cụ của mình</li></ul><p><i>→ Đi vào phiếu: Mục 5 Quan điểm của Coachee.</i></p></div>
+  </div>
+  <div class="scroll" style="margin-top:12px"><table class="tbl phieu">
+    <tr><th colspan="2">Thiết lập tình huống huấn luyện · Tên: Phạm Thị Vân · Ngày: ……………</th></tr>
+    <tr><td class="lab">1. Chủ điểm huấn luyện</td><td><b>Nâng chất lượng content của đội MKT để khai thông doanh số</b></td></tr>
+    <tr><td class="lab">2. Quan sát (Vấn đề)<small>góc nhìn của Coach</small></td><td><ul style="padding-left:17px">
+      <li>Ngoài nguồn Douyin, các bạn MKT không làm được các content chất lượng và ra chuyển đổi: <span class="fill">…% bài lấy từ Douyin</span>, <span class="fill">… bài tự viết/tuần</span>, <span class="fill">… bài ra đơn</span></li>
+      <li>Phần kịch bản và sáng tạo của các bạn còn yếu: <span class="fill">ví dụ 1–2 kịch bản gần nhất</span></li>
+      <li>Chưa có AI hỗ trợ, hiệu suất lên bài và hiệu suất ra bài win thấp: <span class="fill">… bài lên/ngày</span>, <span class="fill">… bài win/tháng</span></li></ul></td></tr>
+    <tr><td class="lab">3. Mục tiêu<small>coachee tự nhận ra / tự đề xuất</small></td><td><ul style="padding-left:17px">
+      <li>MKT tự nhận ra: chỉ dựa vào Douyin thì bị động; năng lực tự viết kịch bản mới quyết định số bài win và doanh số</li>
+      <li>MKT tự đề xuất cách luyện content vẫn bám kịp content hot, kèm lịch và chỉ số theo dõi</li></ul></td></tr>
+    <tr><td class="lab">4. Các gợi ý khả thi<small>giả thiết của Coach, dự phòng</small></td><td><ul style="padding-left:17px">
+      <li>Xây phần mềm luyện content có AI để tăng hiệu suất lên bài và ra bài win</li>
+      <li>Lấy chính content hot mỗi ngày làm đề bài luyện → luyện cũng là bắt trend</li>
+      <li>Khung luyện ngắn, cố định (vd 30 phút/ngày), không cắt vào giờ lên bài</li>
+      <li>Thử 2 tuần với 1–2 bạn, so số bài và bài win trước/sau rồi mới nhân rộng</li></ul></td></tr>
+    <tr><td class="lab">5. Quan điểm của Coachee<small>MKT có thể nói gì</small></td><td><ul style="padding-left:17px">
+      <li>Tốn thời gian làm trên phần mềm</li>
+      <li>Có thể bỏ lỡ các content hot hiện hành</li>
+      <li>Lấy Douyin vẫn đang ra bài được, cần gì phải tự viết</li>
+      <li>Phần mềm là việc thêm do cấp trên giao, không phải công cụ của mình</li></ul></td></tr>
+  </table></div>
+
+  <div class="sub">Áp vào GROW — chị hỏi gì, cần chạm tới đâu</div>
+  <div class="gw">
+    <div><div class="h" style="background:#E3262E"><b>G</b><span>GOAL<br>Mục tiêu</span></div><div class="qq" style="color:#D7262E">Từ phiếu: Mục 1 + 3</div>
+      <ul><li>"Em muốn content của team tháng tới đạt được điều gì?"</li><li>"Nếu làm tốt, 3 tháng nữa em muốn thấy bao nhiêu bài win do team tự viết?"</li></ul>
+      <div class="cc"><span class="k">CẦN CHẠM TỚI</span>Mục tiêu là <b>của MKT</b>, đo được. Chị không đặt sẵn "phải dùng phần mềm" — nếu đặt thì thành giao việc.</div></div>
+    <div><div class="h" style="background:#C8202A"><b>R</b><span>REALITY<br>Thực tế</span></div><div class="qq" style="color:#C8202A">Từ phiếu: Mục 2 + 5</div>
+      <ul><li>"Em tự đánh giá tháng vừa rồi team lên bao nhiêu bài, bao nhiêu bài win?"</li><li>"Trong đó bao nhiêu bài từ Douyin, bao nhiêu tự viết?"</li><li>"Bài tự viết gần nhất chưa ra đơn là bài nào, vì sao?"</li><li>"Còn gì nữa không?"</li></ul>
+      <div class="cc"><span class="k">CẦN CHẠM TỚI</span>MKT <b>tự nói ra</b> việc phụ thuộc Douyin bằng số liệu của chính mình — không phải chị nói "các em kém".</div></div>
+    <div><div class="h" style="background:#3A3A3A"><b>O</b><span>OPTIONS<br>Phương án</span></div><div class="qq">Từ phiếu: Mục 4 (dự phòng)</div>
+      <ul><li>"Em nghĩ có những cách nào để tự viết tốt hơn?"</li><li>"Có cách nào vừa bắt kịp content hot vừa luyện được tay nghề?"</li><li>"Nếu dùng phần mềm thì làm sao để không tốn thời gian?"</li><li>"Em chọn cách nào?"</li></ul>
+      <div class="cc"><span class="k">CẦN CHẠM TỚI</span>MKT <b>đề xuất trước</b>; chị chỉ gợi ý phần mềm khi các bạn bí; cuối cùng <b>chọn ra 1 giải pháp</b>.</div></div>
+    <div><div class="h" style="background:#7D716C"><b>W</b><span>WAY FORWARD<br>Bước tiếp theo</span></div><div class="qq" style="color:#6b5f5a">Hành động MKT chọn</div>
+      <ul><li>"Việc đầu tiên em làm là gì, khi nào?"</li><li>"Ai trong team thử trước?"</li><li>"Điều gì có thể cản trở?"</li><li>"Em cần chị hỗ trợ gì?"</li></ul>
+      <div class="cc"><span class="k">CẦN CHẠM TỚI</span>MKT cam kết, có thứ tự và hạn; chị thống nhất cách hỗ trợ và hẹn ngày cùng xem kết quả.</div></div>
+  </div>
+
+  <div class="sub">Tiến trình hỏi từng lượt (áp dụng thêm kiến thức buổi 3)</div>
+  <figure><img loading="lazy" style="max-width:100%" src="slides/bai-tap-tien-trinh-hoi-content-mkt.png" alt="Tiến trình hỏi của Coach - tình huống content MKT"><figcaption><b>Tiến trình hỏi của Coach · tình huống content MKT</b> — 14 lượt, mỗi lượt gắn nấc hội thoại + bước GROW + kiến thức áp dụng; mở đầu bằng Cổng vào (buổi 3). Câu coachee đáp là <b>dự kiến</b>, dựa trên 4 quan điểm đã chốt. "Tầng 1–2–3" của R là suy theo flipchart Facts → Pattern → Mental model <span class="unsure">(chưa chắc — slide gốc chỉ ghi "R · tầng 1")</span>.</figcaption></figure>
+  <div class="grid g2">
+    <div class="card red"><h3>Bài học từ bài tập</h3><ul>
+      <li><b>Quan sát (mục 2) là của coach, quan điểm (mục 5) là của coachee</b> — không trộn "MKT kém" vào lời của MKT.</li>
+      <li><b>Phần mềm là gợi ý của coach (O), không phải mục tiêu (G)</b> — mục tiêu là bài win, doanh số do MKT tự đặt.</li></ul></div>
+    <div class="card red"><h3>Bài học từ bài tập (tiếp)</h3><ul>
+      <li><b>Ở bước R</b>, để MKT tự nói số liệu; chị không phán "kém" mà hỏi "ví dụ bài gần nhất?".</li>
+      <li><b>Nỗi lo "lỡ content hot"</b> là cửa để MKT tự nghĩ ra cách luyện bằng chính trend.</li></ul></div>
+  </div>
+  <div class="rutlabel">Ghi chú bài tập của tôi<small>Điền số liệu thật (ô vàng), câu MKT thực sự đã nói khi đóng vai, điều chị muốn hỏi khác đi lần sau.</small></div>
+  <div class="myrut" contenteditable="true" data-key="nldhl-buoi-2-baitap" data-ph="Bấm vào đây ghi số liệu thật / kết quả đóng vai bài tập content MKT…"></div>
+
+  <div class="rutlabel">Đúc rút của tôi — Buổi 2<small>Bấm vào ô bên dưới và gõ suy nghĩ/đúc rút của bạn. Nội dung tự lưu trên trình duyệt này. Muốn đưa lên bản chung cho mọi người xem, bấm nút "Tải bản đã sửa" (góc phải dưới) rồi gửi lại cho trợ lý.</small></div>
+  <div class="myrut" contenteditable="true" data-key="nldhl-buoi-2-rut" data-ph="Bấm vào đây và gõ đúc rút của bạn cho Buổi 2…"></div>
+
+  <div class="nav" style="margin-top:22px"><a class="home" href="ban-do-tong.html">&larr; Bản đồ tổng</a><a href="buoi-1.html">&larr; Buổi 1: Vì sao &amp; chẩn đoán</a><a href="buoi-3.html">Buổi 3: Khi nào &amp; hỏi vào đâu &rarr;</a></div>
+  <footer><span class="b">XLEADER ACADEMY</span><span>Buổi 2 — Nói thế nào</span><span>Nhà Lãnh đạo Huấn luyện</span></footer>
+</div>
+<div class="savebar">
+  <button class="g" onclick="rutClear()">Xóa đúc rút</button>
+  <button onclick="rutDownload()">&darr; Tải bản đã sửa</button>
+</div>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('.myrut');
+  boxes.forEach(function(b){
+    var k=b.getAttribute('data-key');
+    try{var v=localStorage.getItem(k); if(v!==null) b.innerHTML=v;}catch(e){}
+    b.addEventListener('input',function(){try{localStorage.setItem(k,b.innerHTML);}catch(e){}});
+  });
+  window.rutClear=function(){ if(confirm('Xóa toàn bộ đúc rút của bạn trên trang này?')){ boxes.forEach(function(b){ b.innerHTML=''; try{localStorage.removeItem(b.getAttribute('data-key'));}catch(e){} }); } };
+  window.rutDownload=function(){
+    var clone=document.documentElement.cloneNode(true);
+    var sb=clone.querySelector('.savebar'); if(sb) sb.remove();
+    var sc=clone.querySelector('script'); if(sc) sc.remove();
+    clone.querySelectorAll('.myrut').forEach(function(b){ b.setAttribute('data-saved','1'); });
+    var html='<!DOCTYPE html>\n'+clone.outerHTML;
+    var blob=new Blob([html],{type:'text/html;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download='Buoi-2 (da them duc rut).html';
+    document.body.appendChild(a); a.click(); setTimeout(function(){a.remove();URL.revokeObjectURL(a.href);},100);
+  };
+})();
+</script>
+</body>
+</html>
